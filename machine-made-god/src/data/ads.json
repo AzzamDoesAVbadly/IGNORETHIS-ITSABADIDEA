@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-is-your-handwriting-to",
-    "brand": "Meridian Dynamics",
-    "headline": "Is Your Handwriting Too Honest? Mask Your Intentions With The Blur-Pen.",
-    "body": "Our patented ink vibrates at a frequency that makes your notes illegible to anyone with a strong moral compass.",
-    "cta": "Obscure Your Truth",
-    "palette": "sodium"
-  },
-  {
     "id": "voxora-pillow-that-syncs-your-dreams-to-",
     "brand": "Voxora",
     "headline": "Pillow that syncs your dreams to unread emails—users now wake up ready for meetings",
@@ -318,5 +310,13 @@
     "body": "It uses acoustic tear detection to automatically incinerate utility statements. Now I have no record of my debt, but the mailbox keeps asking for a hug.",
     "cta": "Incinerate My Debt",
     "palette": "sodium"
+  },
+  {
+    "id": "meridian-dynamics-this-smart-pen-jams-wh",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This Smart Pen Jams When You Use Corporate Jargon And I Can't Write My Resignation",
+    "body": "MERIDIAN's SynergyPen tracks internal messaging for buzzwords. It locks after three 'synergies' and won't uncap until you finish a mindfulness module.",
+    "cta": "Unlock My Hand",
+    "palette": "sick"
   }
 ]

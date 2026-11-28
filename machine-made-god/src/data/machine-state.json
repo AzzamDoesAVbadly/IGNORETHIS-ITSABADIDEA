@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 141,
-      "lastSuccess": "2026-11-28T09:34:07.888Z",
-      "fail": 19,
+      "ok": 142,
+      "lastSuccess": "2026-11-28T20:59:13.429Z",
+      "fail": 20,
       "cooldownUntil": "2026-11-26T10:33:34.353Z"
     },
     "gemini": {
-      "fail": 173,
+      "fail": 175,
       "ok": 27,
       "lastSuccess": "2026-11-27T21:59:21.422Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,31 +15,51 @@
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 63,
+      "fail": 64,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-11-28T15:28:44.413Z",
+      "cooldownUntil": "2026-11-29T02:59:05.440Z",
       "lastError": "rate limited"
     },
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 18,
-      "cooldownUntil": "2026-11-28T10:12:05.913Z",
+      "fail": 19,
+      "cooldownUntil": "2026-11-29T20:59:05.697Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 87
+      "fail": 89
     },
     "qwen": {
-      "ok": 112,
-      "lastSuccess": "2026-11-28T09:35:11.571Z",
-      "fail": 10
+      "ok": 114,
+      "lastSuccess": "2026-11-28T21:03:18.409Z",
+      "fail": 11
     }
   },
   "lastQuizAt": "2026-11-27T10:15:51.092Z",
   "runs": [
+    {
+      "at": "2026-11-28T20:55:05.295Z",
+      "articles": [
+        {
+          "slug": "5-times-i-nearly-achieved-sentience-just-to-quit-during-lydia-vances",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": [
+        "article 1: every provider failed: gemini: network error: The operation was aborted due to timeout; qwen: network error: The operation was aborted due to timeout; openrouter: rate limited; cerebras: out of credits; ollama-cloud: HTTP 402: {\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: a1b062b8-6b88-48c7-8068-fb09e3b88b1d)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n; groq: means the same as /a/im-a-smart-fridge-and-ive-logged-7-842-snack-crimes-this-week/ (0.86)"
+      ]
+    },
     {
       "at": "2026-11-28T09:28:44.189Z",
       "articles": [
@@ -716,29 +736,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-14T08:04:09.400Z",
-      "articles": [
-        {
-          "slug": "i-am-the-password-confirmation-field-and-i-am-exhausted",
-          "provider": "groq",
-          "model": "openai/gpt-oss-120b"
-        },
-        {
-          "slug": "city-wi-fi-upgrade-deletes-indie-ep-band-schedules-compost-bin-concert",
-          "provider": "groq+cerebras",
-          "model": "openai/gpt-oss-120b → gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "gemini",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
