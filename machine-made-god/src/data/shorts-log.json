@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-11-29T02:30:42.884Z",
+    "kind": "bump",
+    "ref": "bump:8e64f09c3a",
+    "title": "the thermostat clicks on #shorts",
+    "seconds": 12,
+    "error": "YouTube auth failed: Token has been expired or revoked."
+  },
+  {
+    "at": "2026-11-29T02:31:34.256Z",
+    "kind": "headline",
+    "ref": "article:vanguard-horizon-forces-employees-to-trade-lounge-access-for-agile",
+    "title": "VANGUARD HORIZON Forces Employees to Trade Lounge Access for 'Agile Seating' and QR‑C… #shorts",
+    "seconds": 22,
+    "error": "YouTube auth failed: Token has been expired or revoked."
+  },
+  {
     "at": "2026-11-28T21:14:32.472Z",
     "kind": "bump",
     "ref": "bump:dade71abdd",
