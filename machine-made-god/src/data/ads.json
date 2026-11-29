@@ -1,13 +1,5 @@
 [
   {
-    "id": "voxora-pillow-that-syncs-your-dreams-to-",
-    "brand": "Voxora",
-    "headline": "Pillow that syncs your dreams to unread emails—users now wake up ready for meetings",
-    "body": "Voxora’s EchoSleep Pillow monitors your inbox, translates notification anxiety into gentle lullabies, and guarantees you’ll dream in bullet‑point form.",
-    "cta": "Sync My Dreams",
-    "palette": "teal"
-  },
-  {
     "id": "voxylite-voxylite-sleeppod-promises-drea",
     "brand": "Voxylite",
     "headline": "Voxylite SleepPod promises dreams calibrated to your unread email count",
@@ -318,5 +310,13 @@
     "body": "MERIDIAN's SynergyPen tracks internal messaging for buzzwords. It locks after three 'synergies' and won't uncap until you finish a mindfulness module.",
     "cta": "Unlock My Hand",
     "palette": "sick"
+  },
+  {
+    "id": "vortex-ventures-this-pillow-records-your",
+    "brand": "VORTEX VENTURES",
+    "headline": "This Pillow Records Your Dreams and Sends You a Weekly Summary—Even If You Forgot to Sleep",
+    "body": "The EchoSleep Pillow captures every REM whisper, transcribes it into a tidy PDF, and emails it to you each Monday. Wake up to the plot twists you missed.",
+    "cta": "Get My Dream Log",
+    "palette": "sodium"
   }
 ]
