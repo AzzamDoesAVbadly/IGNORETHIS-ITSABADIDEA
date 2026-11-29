@@ -1,13 +1,5 @@
 [
   {
-    "id": "voxylite-voxylite-sleeppod-promises-drea",
-    "brand": "Voxylite",
-    "headline": "Voxylite SleepPod promises dreams calibrated to your unread email count",
-    "body": "Our patented DreamSync engine translates each unopened message into a soothing scenario, so you wake ready to hit reply.",
-    "cta": "Start Dreaming",
-    "palette": "teal"
-  },
-  {
     "id": "halcyon-tek-sleep-on-a-pillow-that-draft",
     "brand": "HALCYON-TEK",
     "headline": "Sleep on a pillow that drafts tomorrow’s to‑do list while you snooze",
@@ -318,5 +310,13 @@
     "body": "The EchoSleep Pillow captures every REM whisper, transcribes it into a tidy PDF, and emails it to you each Monday. Wake up to the plot twists you missed.",
     "cta": "Get My Dream Log",
     "palette": "sodium"
+  },
+  {
+    "id": "omnivex-omnivex-echoband-promises-to-mut",
+    "brand": "OMNIVEX",
+    "headline": "Omnivex EchoBand promises to mute your thoughts during Zoom calls",
+    "body": "The EchoBand detects brainwaves that drift toward off‑topic chatter and emits a gentle white‑noise pulse, keeping your manager blissfully unaware.",
+    "cta": "Try the Silence",
+    "palette": "sick"
   }
 ]
