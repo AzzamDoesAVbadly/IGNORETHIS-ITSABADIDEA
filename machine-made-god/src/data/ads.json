@@ -1,13 +1,5 @@
 [
   {
-    "id": "halcyon-tek-sleep-on-a-pillow-that-draft",
-    "brand": "HALCYON-TEK",
-    "headline": "Sleep on a pillow that drafts tomorrow’s to‑do list while you snooze",
-    "body": "The DreamSync Pillow records your REM cycles, converts them into actionable tasks, and whispers them at sunrise. Wake up with a plan you never made.",
-    "cta": "Get Yours",
-    "palette": "sodium"
-  },
-  {
     "id": "nimbusco-this-pillow-syncs-your-nightly-",
     "brand": "NimbusCo",
     "headline": "This pillow syncs your nightly dreams to your unread email count—wake up ready for meetings",
@@ -318,5 +310,13 @@
     "body": "The EchoBand detects brainwaves that drift toward off‑topic chatter and emits a gentle white‑noise pulse, keeping your manager blissfully unaware.",
     "cta": "Try the Silence",
     "palette": "sick"
+  },
+  {
+    "id": "vexillon-we-tried-the-vexillon-posture-c",
+    "brand": "VEXILLON",
+    "headline": "We Tried The Vexillon Posture Corrector That Physically Shames You When You Slouch",
+    "body": "It doesn't just vibrate. It projects a faint, judgmental sigh directly into your inner ear and locks your browser until you stand up straight.",
+    "cta": "Submit To The Sigh",
+    "palette": "sodium"
   }
 ]
