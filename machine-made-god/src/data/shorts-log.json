@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-01T10:07:34.318Z",
+    "kind": "bump",
+    "ref": "bump:b901ef0650",
+    "title": "the refrigerator compressor kicks on #shorts",
+    "seconds": 14,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-01T10:08:47.984Z",
+    "kind": "headline",
+    "ref": "article:spokane-city-council-passes-emergency-ordinance-after-local-sludge",
+    "title": "Spokane City Council Passes Emergency Ordinance After Local Sludge Band Accidentally … #shorts",
+    "seconds": 26,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-01T04:06:48.227Z",
     "kind": "bump",
     "ref": "bump:d6843cec84",
