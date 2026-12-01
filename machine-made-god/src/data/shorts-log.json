@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-01T04:06:48.227Z",
+    "kind": "bump",
+    "ref": "bump:d6843cec84",
+    "title": "the digital clock skips from 2:14 to 2:16 #shorts",
+    "seconds": 15,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-01T04:07:45.740Z",
+    "kind": "headline",
+    "ref": "article:the-blue-pending-review-stamps-manifesto-from-the-county-assessors",
+    "title": "The Blue ‘Pending Review’ Stamp’s Manifesto from the County Assessor’s Office #shorts",
+    "seconds": 20,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-11-30T02:53:35.679Z",
     "kind": "bump",
     "ref": "bump:5df1ff7b1b",
