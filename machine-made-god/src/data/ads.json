@@ -1,13 +1,5 @@
 [
   {
-    "id": "voxylite-sleeppod-3000-syncs-your-dreams",
-    "brand": "Voxylite",
-    "headline": "SleepPod 3000 syncs your dreams to your unread email count - wake up ready for meetings",
-    "body": "The Voxylite SleepPod monitors your inbox, translates the stress level into a lullaby, and delivers a sunrise schedule you'll actually follow.",
-    "cta": "Sync Now",
-    "palette": "teal"
-  },
-  {
     "id": "nexora-this-pillow-syncs-your-dreams-to-",
     "brand": "NEXORA",
     "headline": "This Pillow Syncs Your Dreams To Unread Emails—Wake Up Ready For Meetings",
@@ -317,6 +309,14 @@
     "headline": "This Ergonomic Mouse Measures Your Cursor Jerks To Calculate Your Impending Burnout",
     "body": "Meridian Dynamics' new peripheral tracks micro-hesitations in your clicks. It doesn't just optimize your workflow; it emails your manager when you stall.",
     "cta": "Optimize My Grip",
+    "palette": "teal"
+  },
+  {
+    "id": "vexillon-this-pillow-syncs-your-dreams-w",
+    "brand": "VEXILLON",
+    "headline": "This Pillow Syncs Your Dreams With Your Calendar So You Never Miss a Nap",
+    "body": "VEXILLON's SleepSync Pillow tracks REM cycles and nudges your agenda, waking you exactly when the next meeting starts. Comfort meets corporate compliance.",
+    "cta": "Sync My Sleep",
     "palette": "teal"
   }
 ]

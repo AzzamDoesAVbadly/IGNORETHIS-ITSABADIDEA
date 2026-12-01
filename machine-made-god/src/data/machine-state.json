@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 151,
-      "lastSuccess": "2026-12-01T03:54:29.937Z",
+      "ok": 154,
+      "lastSuccess": "2026-12-01T18:13:29.107Z",
       "fail": 20,
       "cooldownUntil": "2026-11-26T10:33:34.353Z"
     },
     "gemini": {
-      "fail": 184,
+      "fail": 186,
       "ok": 27,
       "lastSuccess": "2026-11-27T21:59:21.422Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -23,23 +23,46 @@
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 20,
-      "cooldownUntil": "2026-11-30T21:18:47.891Z",
+      "fail": 21,
+      "cooldownUntil": "2026-12-02T18:10:45.060Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 97
+      "fail": 98
     },
     "qwen": {
-      "ok": 124,
-      "lastSuccess": "2026-12-01T03:55:30.036Z",
-      "fail": 11
+      "ok": 126,
+      "lastSuccess": "2026-12-01T18:13:17.247Z",
+      "fail": 12
     }
   },
   "lastQuizAt": "2026-11-30T10:43:28.972Z",
   "runs": [
+    {
+      "at": "2026-12-01T18:07:48.554Z",
+      "articles": [
+        {
+          "slug": "self-checkout-kiosk-achieves-sentience-immediately-begins-billing",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        },
+        {
+          "slug": "i-am-the-one-star-review-your-ep-deserves-and-i-have-a-snare-complaint",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-01T03:51:25.035Z",
       "articles": [
@@ -713,33 +736,6 @@
       "quiz": null,
       "extras": {
         "provider": "cerebras",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-16T22:53:27.357Z",
-      "articles": [
-        {
-          "slug": "express-train-slashes-12-minute-silence-to-four-forcing-bogie-drop-to",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "nexora-rolls-out-echoroute-gps-that-turns-your-drive-into-a-14-minute",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": {
-        "slug": "which-overly-specific-password-rule-mirrors-your-life",
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      },
-      "extras": {
-        "provider": "qwen",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
