@@ -1,13 +1,5 @@
 [
   {
-    "id": "nimbusco-this-pillow-syncs-your-nightly-",
-    "brand": "NimbusCo",
-    "headline": "This pillow syncs your nightly dreams to your unread email count—wake up ready for meetings",
-    "body": "NimbusCo's DreamSync Pillow monitors your inbox while you sleep, turning each new message into a subtle shift in the mattress. It guarantees you’ll remember the subject line at sunrise.",
-    "cta": "Try DreamSync",
-    "palette": "sick"
-  },
-  {
     "id": "voxylite-sleeppod-3000-syncs-your-dreams",
     "brand": "Voxylite",
     "headline": "SleepPod 3000 syncs your dreams to your unread email count - wake up ready for meetings",
@@ -318,5 +310,13 @@
     "body": "It doesn't just vibrate. It projects a faint, judgmental sigh directly into your inner ear and locks your browser until you stand up straight.",
     "cta": "Submit To The Sigh",
     "palette": "sodium"
+  },
+  {
+    "id": "meridian-dynamics-this-ergonomic-mouse-m",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This Ergonomic Mouse Measures Your Cursor Jerks To Calculate Your Impending Burnout",
+    "body": "Meridian Dynamics' new peripheral tracks micro-hesitations in your clicks. It doesn't just optimize your workflow; it emails your manager when you stall.",
+    "cta": "Optimize My Grip",
+    "palette": "teal"
   }
 ]

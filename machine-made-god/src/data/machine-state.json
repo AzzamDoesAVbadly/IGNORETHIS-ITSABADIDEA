@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 149,
-      "lastSuccess": "2026-11-30T10:41:42.140Z",
+      "ok": 151,
+      "lastSuccess": "2026-12-01T03:54:29.937Z",
       "fail": 20,
       "cooldownUntil": "2026-11-26T10:33:34.353Z"
     },
     "gemini": {
-      "fail": 183,
+      "fail": 184,
       "ok": 27,
       "lastSuccess": "2026-11-27T21:59:21.422Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,9 +15,9 @@
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 67,
+      "fail": 68,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-11-30T16:43:29.371Z",
+      "cooldownUntil": "2026-12-01T09:51:30.412Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -33,13 +33,36 @@
       "fail": 97
     },
     "qwen": {
-      "ok": 121,
-      "lastSuccess": "2026-11-30T10:44:43.175Z",
+      "ok": 124,
+      "lastSuccess": "2026-12-01T03:55:30.036Z",
       "fail": 11
     }
   },
   "lastQuizAt": "2026-11-30T10:43:28.972Z",
   "runs": [
+    {
+      "at": "2026-12-01T03:51:25.035Z",
+      "articles": [
+        {
+          "slug": "spokane-city-council-passes-emergency-ordinance-after-local-sludge",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        },
+        {
+          "slug": "the-blue-pending-review-stamps-manifesto-from-the-county-assessors",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-11-30T10:38:55.938Z",
       "articles": [
@@ -718,29 +741,6 @@
       "extras": {
         "provider": "qwen",
         "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-16T08:37:12.497Z",
-      "articles": [
-        {
-          "slug": "10-ways-a-hotel-room-key-card-denies-you-entry-ranked-by-degree-of",
-          "provider": "qwen",
-          "model": "qwen3.7-plus"
-        },
-        {
-          "slug": "synapse-sync-mandates-biometric-coffee-mugs-to-track-pre-meeting",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
-        "ticker": 3,
         "bumps": 2,
         "ads": 1
       },
