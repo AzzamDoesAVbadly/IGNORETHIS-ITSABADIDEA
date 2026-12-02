@@ -1,13 +1,5 @@
 [
   {
-    "id": "nexora-this-pillow-syncs-your-dreams-to-",
-    "brand": "NEXORA",
-    "headline": "This Pillow Syncs Your Dreams To Unread Emails—Wake Up Ready For Meetings",
-    "body": "The EchoSleep Pillow monitors your inbox while you nap, converting each unread message into a narrative that nudges you awake just before the first meeting.",
-    "cta": "Sync Your Dreams",
-    "palette": "teal"
-  },
-  {
     "id": "omnivex-omnivexs-new-desk-mat-converts-y",
     "brand": "OMNIVEX",
     "headline": "OMNIVEX’s New Desk Mat Converts Your Micro-Sighs Into Billable Corporate Synergy",
@@ -317,6 +309,14 @@
     "headline": "This Pillow Syncs Your Dreams With Your Calendar So You Never Miss a Nap",
     "body": "VEXILLON's SleepSync Pillow tracks REM cycles and nudges your agenda, waking you exactly when the next meeting starts. Comfort meets corporate compliance.",
     "cta": "Sync My Sleep",
+    "palette": "teal"
+  },
+  {
+    "id": "meridian-dynamics-this-automated-desk-pa",
+    "brand": "Meridian Dynamics",
+    "headline": "This Automated Desk Partition Only Lowers When You Say The Right Password",
+    "body": "The Meridian Dynamics CubicleWall Pro 4000 measures your vocal stress levels. If you sound too confident, it stays locked until 5 PM.",
+    "cta": "Upgrade My Isolation",
     "palette": "teal"
   }
 ]
