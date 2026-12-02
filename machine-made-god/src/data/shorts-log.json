@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-02T17:00:07.012Z",
+    "kind": "bump",
+    "ref": "bump:3619123132",
+    "title": "the router blinks its steady green eye #shorts",
+    "seconds": 14,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-02T17:01:13.715Z",
+    "kind": "headline",
+    "ref": "article:i-am-the-bluetooth-speaker-and-im-overloaded-with-your-relationship",
+    "title": "I Am the Bluetooth Speaker, and I’m Overloaded With Your Relationship Advice #shorts",
+    "seconds": 18,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-02T12:03:17.827Z",
     "kind": "bump",
     "ref": "bump:c838bdc2b3",
