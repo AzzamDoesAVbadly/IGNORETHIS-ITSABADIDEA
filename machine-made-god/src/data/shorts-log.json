@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-03T21:08:31.340Z",
+    "kind": "bump",
+    "ref": "bump:77984d9841",
+    "title": "you've just paused the world #shorts",
+    "seconds": 12,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-03T21:10:02.523Z",
+    "kind": "headline",
+    "ref": "article:noise-rock-quartet-cable-machine-declares-gyms-functional-training",
+    "title": "Noise‑Rock Quartet ‘Cable Machine’ Declares Gym’s Functional Training Zone Its Offici… #shorts",
+    "seconds": 25,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-03T16:07:35.168Z",
     "kind": "bump",
     "ref": "bump:d8bfece8bb",
