@@ -1,13 +1,5 @@
 [
   {
-    "id": "halcyon-tek-introducing-the-whisperdesk-",
-    "brand": "HALCYON-TEK",
-    "headline": "Introducing the WhisperDesk: a desk that files your thoughts before you think them",
-    "body": "The WhisperDesk uses patented QuietSync™ to translate idle brainwaves into neatly organized to‑do lists, so your coffee can finally stay warm.",
-    "cta": "Get Quiet Now",
-    "palette": "teal"
-  },
-  {
     "id": "vexil-corp-this-smart-water-bottle-legal",
     "brand": "VEXIL CORP",
     "headline": "This Smart Water Bottle Legally Subpoenas You To Drink When You're Clearly Dehydrated",
@@ -317,6 +309,14 @@
     "headline": "This Wearable Choker Stops Your Sighs Before They Ruin The Vibe",
     "body": "OmniVex Sigh-Catcher gently inflates to compress your larynx when your lungs prepare for a heavy exhale. Keep your frustration safely trapped inside you.",
     "cta": "Trap My Breath",
+    "palette": "sodium"
+  },
+  {
+    "id": "viralux-this-desk-lamp-adjusts-its-brigh",
+    "brand": "VIRALUX",
+    "headline": "This Desk Lamp Adjusts Its Brightness Based on Your Unread Email Count",
+    "body": "VIRALUX's AmbientFlux lamp glows brighter with each new message, dimming only when you finally archive. It’s the only light that judges your inbox.",
+    "cta": "Get Your Lamp",
     "palette": "sodium"
   }
 ]

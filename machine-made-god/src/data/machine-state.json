@@ -1,14 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 155,
-      "lastSuccess": "2026-12-02T11:47:52.043Z",
-      "fail": 21,
-      "cooldownUntil": "2026-12-03T11:47:54.896Z",
-      "lastError": "out of credits"
+      "ok": 158,
+      "lastSuccess": "2026-12-03T15:57:11.950Z",
+      "fail": 23,
+      "cooldownUntil": "2026-12-03T11:47:54.896Z"
     },
     "gemini": {
-      "fail": 193,
+      "fail": 197,
       "ok": 27,
       "lastSuccess": "2026-11-27T21:59:21.422Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -16,9 +15,9 @@
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 70,
+      "fail": 71,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-03T05:26:02.567Z",
+      "cooldownUntil": "2026-12-03T21:54:08.004Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -31,16 +30,43 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 107
+      "fail": 109
     },
     "qwen": {
-      "ok": 133,
-      "lastSuccess": "2026-12-02T23:30:02.101Z",
+      "ok": 136,
+      "lastSuccess": "2026-12-03T15:57:07.143Z",
       "fail": 12
     }
   },
-  "lastQuizAt": "2026-11-30T10:43:28.972Z",
+  "lastQuizAt": "2026-12-03T15:57:07.279Z",
   "runs": [
+    {
+      "at": "2026-12-03T15:52:34.127Z",
+      "articles": [
+        {
+          "slug": "noise-rock-quartet-cable-machine-declares-gyms-functional-training",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "how-my-quality-time-calendar-event-became-a-kpi-and-is-drowning-in",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": {
+        "slug": "which-hyper-specific-tax-software-add-on-are-you",
+        "provider": "qwen",
+        "model": "qwen3.7-plus"
+      },
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-02T23:23:56.480Z",
       "articles": [
@@ -709,29 +735,6 @@
           "slug": "corporate-wellness-app-now-requires-employees-to-submit-romantic",
           "provider": "groq+qwen",
           "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-18T09:12:45.494Z",
-      "articles": [
-        {
-          "slug": "echoloft-launches-living-from-the-void-a-life-coach-that-has-never",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        },
-        {
-          "slug": "review-halcyon-teks-snackshame-cooler-door-wont-let-you-grab-a-diet",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
         }
       ],
       "quiz": null,

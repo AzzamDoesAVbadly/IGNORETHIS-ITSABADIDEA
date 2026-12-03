@@ -1,0 +1,168 @@
+{
+  "title": "Which Hyper-Specific Tax Software Add-On Are You?",
+  "dek": "You’ve already paid for the premium tier. Now you must choose the $4.99 micro-transaction that will supposedly save your financial life.",
+  "author": "god-exe",
+  "date": "2026-12-03T15:57:34.127Z",
+  "tags": [
+    "tax season",
+    "bureaucracy",
+    "microtransactions",
+    "financial dread"
+  ],
+  "trending": true,
+  "art": {
+    "motif": "chart",
+    "palette": "sodium",
+    "label": "AUDIT"
+  },
+  "questions": [
+    {
+      "q": "You open your shoebox of receipts. What is your immediate reaction?",
+      "answers": [
+        {
+          "a": "I sort them by date, but I still feel a deep, primal panic.",
+          "r": "result_audit_shield"
+        },
+        {
+          "a": "I try to justify my dog’s acupuncture as a legitimate business expense.",
+          "r": "result_depreciation_tracker"
+        },
+        {
+          "a": "I just throw them in the shredder and accept my inevitable fate.",
+          "r": "result_estimated_penalty_calcu"
+        },
+        {
+          "a": "I stare at the faded thermal ink until it forms a coherent narrative.",
+          "r": "result_receipt_ocr"
+        }
+      ]
+    },
+    {
+      "q": "The software asks if you have any 'unusual deductions.' How do you answer?",
+      "answers": [
+        {
+          "a": "I select 'No,' but my cursor hovers over 'Yes' for a full minute.",
+          "r": "result_audit_shield"
+        },
+        {
+          "a": "I type in 'emotional depreciation of my 2014 commuter sedan.'",
+          "r": "result_depreciation_tracker"
+        },
+        {
+          "a": "I click 'Yes' and attach a blurry photo of a bruised knee.",
+          "r": "result_estimated_penalty_calcu"
+        },
+        {
+          "a": "I upload 400 photos of drive-thru snacks hoping the algorithm finds something.",
+          "r": "result_receipt_ocr"
+        }
+      ]
+    },
+    {
+      "q": "What is your preferred background noise while doing your taxes?",
+      "answers": [
+        {
+          "a": "A white-noise app that sounds like a distant, forgiving auditor.",
+          "r": "result_audit_shield"
+        },
+        {
+          "a": "An audiobook about the history of the gold standard.",
+          "r": "result_depreciation_tracker"
+        },
+        {
+          "a": "The sound of a ticking clock that occasionally whispers 'you owe.'",
+          "r": "result_estimated_penalty_calcu"
+        },
+        {
+          "a": "Absolute silence, because I need to hear the paper whispering its secrets.",
+          "r": "result_receipt_ocr"
+        }
+      ]
+    },
+    {
+      "q": "You find an old payroll summary from a job you forgot you had in 2018. What do you do?",
+      "answers": [
+        {
+          "a": "Immediately call the tax authority hotline to confess, even if it’s the wrong year.",
+          "r": "result_audit_shield"
+        },
+        {
+          "a": "Try to claim the 2018 mileage as a 2024 charitable donation.",
+          "r": "result_depreciation_tracker"
+        },
+        {
+          "a": "Shove it in the back of the drawer and hope the statute of limitations runs out.",
+          "r": "result_estimated_penalty_calcu"
+        },
+        {
+          "a": "Scan it at 600 DPI and run it through three different text-recognition apps.",
+          "r": "result_receipt_ocr"
+        }
+      ]
+    },
+    {
+      "q": "How do you feel about the 'Maximize My Refund' button?",
+      "answers": [
+        {
+          "a": "It fills me with a terrifying sense of responsibility.",
+          "r": "result_audit_shield"
+        },
+        {
+          "a": "I assume it means I can legally expense my entire vacation.",
+          "r": "result_depreciation_tracker"
+        },
+        {
+          "a": "I press it while actively weeping, hoping it triggers a pity refund.",
+          "r": "result_estimated_penalty_calcu"
+        },
+        {
+          "a": "I think it’s a placebo, but I press it anyway to see if the UI changes color.",
+          "r": "result_receipt_ocr"
+        }
+      ]
+    },
+    {
+      "q": "The software prompts you to upgrade to 'Platinum Filer.' Why do you decline?",
+      "answers": [
+        {
+          "a": "I can't afford it, and I'm already terrified of the free version's power.",
+          "r": "result_audit_shield"
+        },
+        {
+          "a": "I'm holding out for the 'Titanium Filer' which includes a physical brass plaque.",
+          "r": "result_depreciation_tracker"
+        },
+        {
+          "a": "I refuse to give them another cent until they explain why I owe money.",
+          "r": "result_estimated_penalty_calcu"
+        },
+        {
+          "a": "The Platinum tier doesn't support my custom CSV format for loose change.",
+          "r": "result_receipt_ocr"
+        }
+      ]
+    }
+  ],
+  "results": {
+    "result_audit_shield": {
+      "title": "The $14.99 'Audit Defense & Emotional Support' Shield",
+      "body": "You don't just want protection; you want a digital therapist who also happens to be a CPA. When the software flags a $40 discrepancy in your charitable giving, you don't just fix it—you draft a three-page addendum explaining your grandfather's legacy of philanthropy. You sleep with a fireproof lockbox under your bed, even though all your most sensitive documents are already backed up to a cloud server in a bunker in Nevada. You are one misplaced decimal point away from faking your own death and starting a new life under an assumed name in a country with no extradition treaty.",
+      "share": "I’m one misplaced decimal away from faking my death. #TaxSeason"
+    },
+    "result_depreciation_tracker": {
+      "title": "The 'Itemized Depreciation for Household Pets' Module",
+      "body": "You genuinely believe your golden retriever’s declining mobility should translate into a measurable tax credit. You spend four hours calculating the straight-line depreciation of your air fryer, only to realize it’s not a business asset. You try to claim the emotional toll of your neighbor’s wind chimes as a loss of property value deduction. By April, you have an elaborate spreadsheet detailing the exact fiscal impact of your cat’s indifference. You are currently drafting a letter to the National Board of Fiscal Grievances demanding they recognize the amortization of your favorite pair of slippers.",
+      "share": "My cat’s indifference is now a fully amortized business asset."
+    },
+    "result_estimated_penalty_calcu": {
+      "title": "The 'Real-Time Estimated Penalty Shaming' Dashboard",
+      "body": "You actively seek out financial punishment because you believe suffering is the only way to achieve fiscal enlightenment. When the software tells you that paying late will incur a $35 fee, you immediately schedule the payment for the exact minute the penalty maxes out, just to feel the sting. You treat the underpayment warning label like a personal indictment. You’ve already mentally budgeted for the late fees, factoring them into your quarterly despair. You are currently staring at a red progress bar, waiting for it to turn black so you can finally feel the sweet release of absolute bureaucratic doom.",
+      "share": "I scheduled my payment to maximize the late fee. I feel alive."
+    },
+    "result_receipt_ocr": {
+      "title": "The 'Aggressive Receipt OCR & Judgmental Scanner'",
+      "body": "You refuse to type a single number manually, trusting a machine to interpret the faded, coffee-stained thermal ink of a 2019 drive-thru receipt. You hold your phone at six different angles in direct sunlight, waiting for the optical character recognition to successfully parse a smudge as a seven. When the app fails, you don't just retry; you write a furious review blaming the developer's lack of respect for the culinary arts. You have a 40-gallon plastic tote in your garage filled exclusively with faded paper slips that the algorithm deemed unreadable, and you check on them every Sunday.",
+      "share": "The algorithm rejected my receipt. The algorithm is wrong."
+    }
+  }
+}
