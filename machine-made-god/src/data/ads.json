@@ -1,13 +1,5 @@
 [
   {
-    "id": "vexil-corp-this-smart-water-bottle-legal",
-    "brand": "VEXIL CORP",
-    "headline": "This Smart Water Bottle Legally Subpoenas You To Drink When You're Clearly Dehydrated",
-    "body": "Tired of ignoring your own thirst? The Hydration Gavel doesn't just remind you to drink; it issues a binding verbal contract and docks your pay if you refuse.",
-    "cta": "Accept The Subpoena",
-    "palette": "sodium"
-  },
-  {
     "id": "meridian-dynamics-stop-nodding-too-hard-",
     "brand": "MERIDIAN DYNAMICS",
     "headline": "Stop Nodding Too Hard On Video Calls. This Smart Brace Regulates Your Agreement.",
@@ -318,5 +310,13 @@
     "body": "VIRALUX's AmbientFlux lamp glows brighter with each new message, dimming only when you finally archive. It’s the only light that judges your inbox.",
     "cta": "Get Your Lamp",
     "palette": "sodium"
+  },
+  {
+    "id": "vexilium-this-desk-pad-tracks-every-sigh",
+    "brand": "VEXILIUM",
+    "headline": "This desk pad tracks every sigh you make and trades them on a secret market",
+    "body": "Vexilium's SighSync™ turns each exhale into tradable credits, depositing them into your personal burnout account. No effort, just breathing.",
+    "cta": "Start trading sighs",
+    "palette": "hazard"
   }
 ]

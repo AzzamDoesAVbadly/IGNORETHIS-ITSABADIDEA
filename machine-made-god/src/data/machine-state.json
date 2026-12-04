@@ -1,23 +1,23 @@
 {
   "providers": {
     "groq": {
-      "ok": 158,
-      "lastSuccess": "2026-12-03T15:57:11.950Z",
+      "ok": 160,
+      "lastSuccess": "2026-12-04T02:39:47.818Z",
       "fail": 23,
       "cooldownUntil": "2026-12-03T11:47:54.896Z"
     },
     "gemini": {
-      "fail": 197,
-      "ok": 27,
-      "lastSuccess": "2026-11-27T21:59:21.422Z",
+      "fail": 199,
+      "ok": 28,
+      "lastSuccess": "2026-12-04T02:39:43.280Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 71,
+      "fail": 72,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-03T21:54:08.004Z",
+      "cooldownUntil": "2026-12-04T08:35:56.870Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 109
+      "fail": 111
     },
     "qwen": {
-      "ok": 136,
-      "lastSuccess": "2026-12-03T15:57:07.143Z",
+      "ok": 137,
+      "lastSuccess": "2026-12-04T02:39:17.102Z",
       "fail": 12
     }
   },
   "lastQuizAt": "2026-12-03T15:57:07.279Z",
   "runs": [
+    {
+      "at": "2026-12-04T02:33:49.936Z",
+      "articles": [
+        {
+          "slug": "9-pointlessly-quantifiable-activities-no-one-should-rank-ranked",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b"
+        },
+        {
+          "slug": "town-zoning-board-unveils-fall-docket-as-three-day-festival-lineup",
+          "provider": "qwen+gemini",
+          "model": "qwen3.7-plus → gemini-flash-latest"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-03T15:52:34.127Z",
       "articles": [
@@ -717,29 +740,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-18T21:26:08.667Z",
-      "articles": [
-        {
-          "slug": "4-times-i-the-towns-red-tape-roll-was-stretched-to-the-point-of",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        },
-        {
-          "slug": "corporate-wellness-app-now-requires-employees-to-submit-romantic",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
