@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-stop-nodding-too-hard-",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "Stop Nodding Too Hard On Video Calls. This Smart Brace Regulates Your Agreement.",
-    "body": "Maintains a polite, noncommittal 4-degree head tilt during budget reviews. Prevents accidental promotions.",
-    "cta": "Calibrate Posture",
-    "palette": "sodium"
-  },
-  {
     "id": "vellum-dynamics-this-smart-mirror-tracks",
     "brand": "VELLUM DYNAMICS",
     "headline": "This Smart Mirror Tracks Your Slouching And Drafts Apology Emails To Your Spine",
@@ -318,5 +310,13 @@
     "body": "Vexilium's SighSync™ turns each exhale into tradable credits, depositing them into your personal burnout account. No effort, just breathing.",
     "cta": "Start trading sighs",
     "palette": "hazard"
+  },
+  {
+    "id": "vexilon-vexilon-sleepsync-pillow-promise",
+    "brand": "VEXILON",
+    "headline": "VEXILON SleepSync Pillow Promises to Log Your Dreams and Schedule Your Meetings",
+    "body": "the pillow records each REM cycle, cross‑references calendar invites, and emails you a concise agenda for the next nap. no dream left unmanaged.",
+    "cta": "sync your snooze",
+    "palette": "sodium"
   }
 ]
