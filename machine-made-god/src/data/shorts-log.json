@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-04T21:44:37.068Z",
+    "kind": "bump",
+    "ref": "bump:4212a5ca61",
+    "title": "you've closed the last tab #shorts",
+    "seconds": 11,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-04T21:45:38.048Z",
+    "kind": "headline",
+    "ref": "article:9-pointlessly-quantifiable-activities-no-one-should-rank-ranked",
+    "title": "9 Pointlessly Quantifiable Activities No One Should Rank, Ranked #shorts",
+    "seconds": 16,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-04T10:46:39.319Z",
     "kind": "bump",
     "ref": "bump:3391c0ba35",
