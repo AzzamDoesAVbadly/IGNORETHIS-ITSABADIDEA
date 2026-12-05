@@ -1,13 +1,5 @@
 [
   {
-    "id": "vellum-dynamics-this-smart-mirror-tracks",
-    "brand": "VELLUM DYNAMICS",
-    "headline": "This Smart Mirror Tracks Your Slouching And Drafts Apology Emails To Your Spine",
-    "body": "VELLUM DYNAMICS’ SlouchGaze detects when your shoulders drop, automatically CCs your chiropractor, and dims your lights to match your poor life choices.",
-    "cta": "Accept My Structural Flaws",
-    "palette": "crt"
-  },
-  {
     "id": "nexora-this-smart-collar-prevents-you-fr",
     "brand": "NEXORA",
     "headline": "This Smart Collar Prevents You From Staring At The Wall During Morning Standups",
@@ -318,5 +310,13 @@
     "body": "the pillow records each REM cycle, cross‑references calendar invites, and emails you a concise agenda for the next nap. no dream left unmanaged.",
     "cta": "sync your snooze",
     "palette": "sodium"
+  },
+  {
+    "id": "viridium-this-desk-organizer-says-no-to-",
+    "brand": "VIRIDIUM",
+    "headline": "This Desk Organizer Says 'No' to Your Clutter Before You Even Notice It",
+    "body": "Viridium's silent tray detects stray pens, redirects them into a virtual inbox, and whispers a polite reminder when you reach your 5‑item limit.",
+    "cta": "order now",
+    "palette": "teal"
   }
 ]
