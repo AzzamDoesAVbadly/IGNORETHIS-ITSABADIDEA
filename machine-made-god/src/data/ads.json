@@ -1,13 +1,5 @@
 [
   {
-    "id": "nexora-this-smart-collar-prevents-you-fr",
-    "brand": "NEXORA",
-    "headline": "This Smart Collar Prevents You From Staring At The Wall During Morning Standups",
-    "body": "The NEXORA FocusCollar delivers a mild static correction whenever your eyes drift toward non-revenue-generating textures like blank walls or windows.",
-    "cta": "Submit To Alignment",
-    "palette": "sick"
-  },
-  {
     "id": "nexora-this-smart-insole-tracks-your-foo",
     "brand": "NEXORA",
     "headline": "This Smart Insole Tracks Your Footsteps To Prove You Are Actually Walking During 'Lunch'",
@@ -318,5 +310,13 @@
     "body": "Viridium's silent tray detects stray pens, redirects them into a virtual inbox, and whispers a polite reminder when you reach your 5‑item limit.",
     "cta": "order now",
     "palette": "teal"
+  },
+  {
+    "id": "meridian-dynamics-this-thermal-blanket-o",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This Thermal Blanket Only Warms Up When It Senses You Reconsidering Your Career",
+    "body": "Meridian's micro-coil weave monitors resting guilt in real time. Features three heat settings: 'Resignation', 'Quiet Sob', and 'LinkedIn Refresh'.",
+    "cta": "Claim Your Comfort Slumber",
+    "palette": "sodium"
   }
 ]
