@@ -1,0 +1,169 @@
+{
+  "title": "Which Exhausting CAPTCHA Challenge Matches Your Current Cognitive Load?",
+  "dek": "Prove you are human by identifying the exact type of digital friction you are currently generating.",
+  "author": "intern-4471",
+  "date": "2026-12-06T21:21:31.021Z",
+  "tags": [
+    "captcha",
+    "anxiety",
+    "workplace",
+    "digital-fatigue",
+    "burnout"
+  ],
+  "trending": true,
+  "art": {
+    "motif": "crt",
+    "palette": "teal",
+    "label": "VERIFY"
+  },
+  "questions": [
+    {
+      "q": "You open your inbox on a Tuesday morning. What is the first thing you do?",
+      "answers": [
+        {
+          "a": "Stare at the subject lines until they lose their meaning.",
+          "r": "result_1"
+        },
+        {
+          "a": "Immediately sort by unread to assess the structural damage.",
+          "r": "result_2"
+        },
+        {
+          "a": "Draft a reply to an email sent three weeks ago.",
+          "r": "result_3"
+        },
+        {
+          "a": "Archive everything without reading it to achieve a fake zero.",
+          "r": "result_4"
+        }
+      ]
+    },
+    {
+      "q": "How do you handle a software update that requires a restart?",
+      "answers": [
+        {
+          "a": "I let it update, but I spend the fourteen minutes pacing and worrying I forgot to save.",
+          "r": "result_1"
+        },
+        {
+          "a": "I click remind me tomorrow exactly forty-seven times until the system forces it.",
+          "r": "result_2"
+        },
+        {
+          "a": "I restart it, but then I have to reinstall the plugin I was using.",
+          "r": "result_3"
+        },
+        {
+          "a": "I schedule the restart for 3:00 AM, knowing I will be awake at 3:00 AM.",
+          "r": "result_4"
+        }
+      ]
+    },
+    {
+      "q": "You are asked to describe your current workload to a manager. You say:",
+      "answers": [
+        {
+          "a": "It is a lot of moving parts, and I am just trying to keep the plates spinning.",
+          "r": "result_1"
+        },
+        {
+          "a": "I am at maximum capacity, but I can definitely take on this new strategic initiative.",
+          "r": "result_2"
+        },
+        {
+          "a": "I feel like I am doing a lot, but I am not sure any of it is actually moving forward.",
+          "r": "result_3"
+        },
+        {
+          "a": "I have color-coded my tasks, but I still need to add a new layer of tracking.",
+          "r": "result_4"
+        }
+      ]
+    },
+    {
+      "q": "What is your relationship with the snooze button?",
+      "answers": [
+        {
+          "a": "I do not use it. I just lie there, awake, calculating how many minutes of sleep I can still get.",
+          "r": "result_1"
+        },
+        {
+          "a": "I set seven alarms, snooze all of them, and wake up in a blind panic at 8:42 AM.",
+          "r": "result_2"
+        },
+        {
+          "a": "I snooze it once, wake up, and immediately forget why I set the alarm in the first place.",
+          "r": "result_3"
+        },
+        {
+          "a": "I do not need a snooze button; my circadian rhythm is already perfectly synced to my calendar alerts.",
+          "r": "result_4"
+        }
+      ]
+    },
+    {
+      "q": "You are at a grocery store and realize you forgot your reusable bags. You:",
+      "answers": [
+        {
+          "a": "Buy the flimsy plastic bags, but feel a deep, lingering guilt for the next six to eight business days.",
+          "r": "result_1"
+        },
+        {
+          "a": "Do a frantic mental calculation to see if you can carry all fourteen items in your arms at once.",
+          "r": "result_2"
+        },
+        {
+          "a": "Put half the items back, buy the bags, and still feel like you failed the basic premise of the trip.",
+          "r": "result_3"
+        },
+        {
+          "a": "Use the bags, but then meticulously fold them into tiny triangles to store in your car for next time.",
+          "r": "result_4"
+        }
+      ]
+    },
+    {
+      "q": "How do you pronounce the word PDF?",
+      "answers": [
+        {
+          "a": "Pee-Dee-Eff, but I say it so quietly that nobody knows what I am asking for.",
+          "r": "result_1"
+        },
+        {
+          "a": "Pee-Dee-Eff, spoken at a volume that implies I am in a hurry and you are in my way.",
+          "r": "result_2"
+        },
+        {
+          "a": "I just point at the screen and hope the other person understands the telepathic transmission.",
+          "r": "result_3"
+        },
+        {
+          "a": "Portable Document Format, because I have the time to enunciate every single syllable.",
+          "r": "result_4"
+        }
+      ]
+    }
+  ],
+  "results": {
+    "result_1": {
+      "title": "Identify All Squares Containing A Mild Sense Of Dread",
+      "body": "You are currently stuck in the digital waiting room of your own anxiety. Every task feels like a grid of nine blurry images where the mailbox is slightly cropped on the left edge. You spend most of your day hovering your cursor over the verify button, terrified that if you click it, the system will ask you to do it all over again. Your cognitive load is not heavy; it is just endlessly recursive. Try clicking the squares that contain actual dread, not just the vague suspicion that you left the stove on.",
+      "share": "I failed the CAPTCHA because I saw my own existential dread in the traffic lights."
+    },
+    "result_2": {
+      "title": "Select Every Crosswalk Where The Light Has Already Turned Yellow",
+      "body": "You are operating entirely on the fumes of a missed deadline. Your brain is a browser with forty-seven tabs open, and three of them are playing audio you cannot locate. You approach every digital interaction like you are trying to beat the pedestrian signal, slamming the enter key before the page fully loads just to feel a fleeting sense of control. The system does not want you to rush. The system wants you to stop, look both ways, and realize you forgot your password again.",
+      "share": "My spirit animal is a crosswalk signal that turns yellow the exact millisecond I step off the curb."
+    },
+    "result_3": {
+      "title": "Click The Bicycles That Are Actually Just Two Wheels And A Dream",
+      "body": "You are suffering from acute imposter syndrome disguised as a technical glitch. You look at the grid, you see a bicycle, but when you click it, the system tells you it is actually a moped. Nothing you produce feels entirely real, and you are convinced the algorithm is slowly onto you. You spend hours adjusting the contrast on your spreadsheets just to prove you belong in this digital ecosystem. Take a deep breath. The system is not testing your competence; it is just poorly lit.",
+      "share": "I clicked the bicycle but it was just two wheels and a dream, much like my career."
+    },
+    "result_4": {
+      "title": "Verify You Are Not A Robot By Typing The Letters Backwards",
+      "body": "You have fully assimilated into the machine, but only the administrative parts. Your mind is a perfectly indexed filing cabinet that nobody ever opens. You do not just complete tasks; you build complex, multi-tiered scaffolding to justify the existence of the tasks. The verification prompt is not a barrier to you; it is a comforting ritual. You would happily transcribe a distorted audio clip of a dial-up modem if it meant you could color-code the resulting text file. You are highly efficient, completely exhausted, and entirely synthetic.",
+      "share": "I am not a robot, but I have color-coded my CAPTCHA failures into a pivot table."
+    }
+  }
+}

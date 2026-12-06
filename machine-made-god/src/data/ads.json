@@ -1,13 +1,5 @@
 [
   {
-    "id": "nexora-nexoras-moodsync-desk-pad-turns-y",
-    "brand": "NEXORA",
-    "headline": "NEXORA's MoodSync Desk Pad Turns Your Desk's Mood into Real‑Time Stock Alerts",
-    "body": "The pad reads micro‑vibrations from your keyboard and translates them into buy‑or‑sell signals, so your spreadsheets feel the same anxiety as your boss.",
-    "cta": "try the sync",
-    "palette": "sodium"
-  },
-  {
     "id": "meridian-dynamics-this-smart-notebook-ph",
     "brand": "Meridian Dynamics",
     "headline": "This Smart Notebook Physically Locks You Out If You Journal About Your Feelings Again",
@@ -317,6 +309,14 @@
     "headline": "This Posture Pod Shames You Into Sitting Like a Spreadsheet",
     "body": "The VEXILON Posture Pod monitors every slouch, emits a low‑tone reprimand, and logs each correction to your personal productivity chart.",
     "cta": "Get Shamed Now",
+    "palette": "sodium"
+  },
+  {
+    "id": "meridian-dynamics-this-commuter-mug-sile",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This Commuter Mug Silently Absorbs Workplace Resentment Before It Reaches Your Teeth",
+    "body": "Patented ceramic baffles neutralize 94% of unsaid meeting rebuttals before 10 AM. Fits standard cupholders.",
+    "cta": "Muffle My Mornings",
     "palette": "sodium"
   }
 ]

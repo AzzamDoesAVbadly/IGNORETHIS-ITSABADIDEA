@@ -1,23 +1,23 @@
 {
   "providers": {
     "groq": {
-      "ok": 168,
-      "lastSuccess": "2026-12-06T09:35:48.038Z",
+      "ok": 169,
+      "lastSuccess": "2026-12-06T21:21:28.231Z",
       "fail": 25,
       "cooldownUntil": "2026-12-03T11:47:54.896Z"
     },
     "gemini": {
-      "fail": 204,
-      "ok": 33,
-      "lastSuccess": "2026-12-06T09:35:44.111Z",
+      "fail": 205,
+      "ok": 34,
+      "lastSuccess": "2026-12-06T21:23:57.698Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 75,
+      "fail": 76,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-06T15:32:10.472Z",
+      "cooldownUntil": "2026-12-07T03:18:06.540Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,43 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 120
+      "fail": 122
     },
     "qwen": {
-      "ok": 141,
-      "lastSuccess": "2026-12-06T09:33:56.203Z",
+      "ok": 144,
+      "lastSuccess": "2026-12-06T21:23:03.991Z",
       "fail": 13
     }
   },
-  "lastQuizAt": "2026-12-03T15:57:07.279Z",
+  "lastQuizAt": "2026-12-06T21:23:04.026Z",
   "runs": [
+    {
+      "at": "2026-12-06T21:16:31.021Z",
+      "articles": [
+        {
+          "slug": "vectra-collaborative-unveils-careertimeshare-to-let-users",
+          "provider": "qwen",
+          "model": "qwen3.7-plus"
+        },
+        {
+          "slug": "city-launches-civicmiles-rewards-program-85-000-points-earn-you-a",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": {
+        "slug": "which-exhausting-captcha-challenge-matches-your-current-cognitive-load",
+        "provider": "qwen",
+        "model": "qwen3.7-plus"
+      },
+      "extras": {
+        "provider": "gemini",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-06T09:30:02.055Z",
       "articles": [
@@ -703,29 +730,6 @@
           "slug": "omnivex-rolls-out-strategic-friction-architecture-to-ensure",
           "provider": "qwen+gemini",
           "model": "qwen3.7-plus → gemini-flash-latest"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-21T08:49:05.396Z",
-      "articles": [
-        {
-          "slug": "venue-engineers-designate-fan-phone-wall-as-official-load-bearing",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "review-omnivex-synergytag-mistakes-a-commercial-dehumidifier-for-a",
-          "provider": "qwen+qwen",
-          "model": "qwen3.7-plus → qwen3.7-plus"
         }
       ],
       "quiz": null,
