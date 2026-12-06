@@ -1,13 +1,5 @@
 [
   {
-    "id": "nexora-this-smart-insole-tracks-your-foo",
-    "brand": "NEXORA",
-    "headline": "This Smart Insole Tracks Your Footsteps To Prove You Are Actually Walking During 'Lunch'",
-    "body": "Stop faking lunch breaks. NEXORA StepAudit insoles sync with HR to verify your walking pace. Stroll under 2 mph and it auto-deducts the time from your PTO.",
-    "cta": "Audit My Stride",
-    "palette": "crt"
-  },
-  {
     "id": "nexora-nexoras-moodsync-desk-pad-turns-y",
     "brand": "NEXORA",
     "headline": "NEXORA's MoodSync Desk Pad Turns Your Desk's Mood into Real‑Time Stock Alerts",
@@ -317,6 +309,14 @@
     "headline": "This Thermal Blanket Only Warms Up When It Senses You Reconsidering Your Career",
     "body": "Meridian's micro-coil weave monitors resting guilt in real time. Features three heat settings: 'Resignation', 'Quiet Sob', and 'LinkedIn Refresh'.",
     "cta": "Claim Your Comfort Slumber",
+    "palette": "sodium"
+  },
+  {
+    "id": "vexilon-this-posture-pod-shames-you-into",
+    "brand": "VEXILON",
+    "headline": "This Posture Pod Shames You Into Sitting Like a Spreadsheet",
+    "body": "The VEXILON Posture Pod monitors every slouch, emits a low‑tone reprimand, and logs each correction to your personal productivity chart.",
+    "cta": "Get Shamed Now",
     "palette": "sodium"
   }
 ]
