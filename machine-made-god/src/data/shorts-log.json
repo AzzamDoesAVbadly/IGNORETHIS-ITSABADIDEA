@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-06T21:33:34.382Z",
+    "kind": "bump",
+    "ref": "bump:4924c93260",
+    "title": "that humming sound in the kitchen is just the refrigerator #shorts",
+    "seconds": 13,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-06T21:34:59.613Z",
+    "kind": "headline",
+    "ref": "article:city-launches-civicmiles-rewards-program-85-000-points-earn-you-a",
+    "title": "City Launches 'CivicMiles' Rewards Program, 85,000 Points Earn You a Seat at the Poin… #shorts",
+    "seconds": 23,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-06T02:37:19.753Z",
     "kind": "bump",
     "ref": "bump:24fc8b38b1",
