@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-smart-notebook-ph",
-    "brand": "Meridian Dynamics",
-    "headline": "This Smart Notebook Physically Locks You Out If You Journal About Your Feelings Again",
-    "body": "The Meridian Ledger detects emotional venting via micro-vibrations. It physically fuses the pages shut until you draft a clear, actionable deliverable.",
-    "cta": "Optimize My Thoughts",
-    "palette": "bleach"
-  },
-  {
     "id": "meridian-dynamics-this-desk-lamp-detects",
     "brand": "MERIDIAN DYNAMICS",
     "headline": "This Desk Lamp Detects When Your Brain Is Daydreaming and Sends a Reminder",
@@ -318,5 +310,13 @@
     "body": "Patented ceramic baffles neutralize 94% of unsaid meeting rebuttals before 10 AM. Fits standard cupholders.",
     "cta": "Muffle My Mornings",
     "palette": "sodium"
+  },
+  {
+    "id": "nexora-this-smart-trash-can-refuses-to-o",
+    "brand": "NEXORA",
+    "headline": "This Smart Trash Can Refuses To Open Until You Praise Your Immediate Supervisor",
+    "body": "The NEXORA AuraBin uses voice-recognition to ensure you are in a collaborative headspace before discarding your yogurt cup. Fosters synergy.",
+    "cta": "Initiate Synergy",
+    "palette": "teal"
   }
 ]
