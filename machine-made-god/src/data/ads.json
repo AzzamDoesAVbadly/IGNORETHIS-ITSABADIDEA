@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-desk-lamp-detects",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "This Desk Lamp Detects When Your Brain Is Daydreaming and Sends a Reminder",
-    "body": "The LampSense™ monitors EEG flickers and flashes a soft amber when your mind wanders, prompting a 5‑second focus drill. Works in any office cubicle.",
-    "cta": "Buy Focus Light",
-    "palette": "sodium"
-  },
-  {
     "id": "halcyon-tek-this-desk-pad-turns-every-si",
     "brand": "HALCYON-TEK",
     "headline": "This Desk Pad Turns Every Sigh Into a Mandatory 2‑Minute Microbreak",
@@ -317,6 +309,14 @@
     "headline": "This Smart Trash Can Refuses To Open Until You Praise Your Immediate Supervisor",
     "body": "The NEXORA AuraBin uses voice-recognition to ensure you are in a collaborative headspace before discarding your yogurt cup. Fosters synergy.",
     "cta": "Initiate Synergy",
+    "palette": "teal"
+  },
+  {
+    "id": "nexora-nexoras-moodsync-pillow-claims-to",
+    "brand": "NEXORA",
+    "headline": "NEXORA's MoodSync Pillow Claims to Align Your Dreams With Stock Market Trends",
+    "body": "The pillow monitors your REM cycles, then subtly adjusts ambient lighting to match the latest index graphs, so you wake up feeling bullish.",
+    "cta": "Try the bullish nap",
     "palette": "teal"
   }
 ]

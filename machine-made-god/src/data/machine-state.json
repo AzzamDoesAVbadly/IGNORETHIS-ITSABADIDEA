@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 170,
-      "lastSuccess": "2026-12-07T10:33:36.425Z",
-      "fail": 25,
+      "ok": 171,
+      "lastSuccess": "2026-12-08T03:02:29.797Z",
+      "fail": 26,
       "cooldownUntil": "2026-12-03T11:47:54.896Z"
     },
     "gemini": {
-      "fail": 209,
+      "fail": 213,
       "ok": 34,
       "lastSuccess": "2026-12-06T21:23:57.698Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,31 +15,54 @@
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 77,
+      "fail": 78,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-07T16:36:18.129Z",
+      "cooldownUntil": "2026-12-08T08:59:59.857Z",
       "lastError": "rate limited"
     },
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 24,
-      "cooldownUntil": "2026-12-07T09:32:09.897Z",
+      "fail": 25,
+      "cooldownUntil": "2026-12-09T02:59:59.118Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 124
+      "fail": 126
     },
     "qwen": {
-      "ok": 147,
-      "lastSuccess": "2026-12-07T10:37:14.937Z",
+      "ok": 149,
+      "lastSuccess": "2026-12-08T03:02:18.947Z",
       "fail": 13
     }
   },
   "lastQuizAt": "2026-12-06T21:23:04.026Z",
   "runs": [
+    {
+      "at": "2026-12-08T02:58:37.643Z",
+      "articles": [
+        {
+          "slug": "local-man-convinced-towns-decorative-brick-planters-are-actually",
+          "provider": "qwen",
+          "model": "qwen3.7-plus"
+        },
+        {
+          "slug": "review-halcyon-teks-taptip-lets-your-family-tip-you-for-making-dinner",
+          "provider": "qwen",
+          "model": "qwen3.7-plus"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 1,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-07T10:33:29.551Z",
       "articles": [
@@ -712,29 +735,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-22T08:53:25.085Z",
-      "articles": [
-        {
-          "slug": "8-metrics-your-smart-fridge-uses-to-quantify-its-disgust-with-you",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        },
-        {
-          "slug": "i-am-the-spam-folder-and-i-am-exhausted-by-your-important-emails",
-          "provider": "groq",
-          "model": "openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
