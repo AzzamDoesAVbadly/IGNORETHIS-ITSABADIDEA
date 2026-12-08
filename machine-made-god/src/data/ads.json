@@ -1,13 +1,5 @@
 [
   {
-    "id": "halcyon-tek-this-desk-pad-turns-every-si",
-    "brand": "HALCYON-TEK",
-    "headline": "This Desk Pad Turns Every Sigh Into a Mandatory 2‑Minute Microbreak",
-    "body": "HALCYON‑TEK’s PausePad reads the frequency of your exhale and automatically blocks your calendar for a short stretch, so you finally move.",
-    "cta": "Add a Break",
-    "palette": "teal"
-  },
-  {
     "id": "luminex-luminex-night-shift-lamp-promise",
     "brand": "LUMINEX",
     "headline": "LUMINEX Night-Shift Lamp Promises to Dim Your Thoughts Before They Spark",
@@ -318,5 +310,13 @@
     "body": "The pillow monitors your REM cycles, then subtly adjusts ambient lighting to match the latest index graphs, so you wake up feeling bullish.",
     "cta": "Try the bullish nap",
     "palette": "teal"
+  },
+  {
+    "id": "meridian-dynamics-this-acoustic-mousepad",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This Acoustic Mousepad Muffles The Sound Of You Realizing It's Only Tuesday",
+    "body": "Patented micro-foam traps silent despair and converts it into mild kinetic warmth for your wrist. Ergonomic compliance guaranteed.",
+    "cta": "DAMPEN TUESDAY NOW",
+    "palette": "sodium"
   }
 ]
