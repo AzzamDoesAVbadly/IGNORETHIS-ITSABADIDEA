@@ -1,14 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 172,
-      "lastSuccess": "2026-12-08T12:25:17.830Z",
+      "ok": 175,
+      "lastSuccess": "2026-12-09T13:45:42.154Z",
       "fail": 27,
-      "cooldownUntil": "2026-12-09T12:25:20.380Z",
-      "lastError": "out of credits"
+      "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 216,
+      "fail": 219,
       "ok": 37,
       "lastSuccess": "2026-12-09T00:09:53.396Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -31,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 131
+      "fail": 133
     },
     "qwen": {
-      "ok": 155,
-      "lastSuccess": "2026-12-09T00:12:29.443Z",
+      "ok": 157,
+      "lastSuccess": "2026-12-09T13:45:26.337Z",
       "fail": 13
     }
   },
   "lastQuizAt": "2026-12-06T21:23:04.026Z",
   "runs": [
+    {
+      "at": "2026-12-09T13:41:56.612Z",
+      "articles": [
+        {
+          "slug": "nexora-swaps-cloud-servers-for-6-foot-lobby-merch-table-in-fleece",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "im-the-check-engine-light-stuck-on-window-down-since-2019",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-09T00:06:00.644Z",
       "articles": [
@@ -712,33 +734,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-24T00:50:25.593Z",
-      "articles": [
-        {
-          "slug": "reunion-sludge-band-requires-parking-app-validation-for-every-riff",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "civicore-unveils-echoaudit-a-webcam-overlay-that-automatically",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        }
-      ],
-      "quiz": {
-        "slug": "which-passive-aggressive-smart-home-routine-are-you-secretly-running",
-        "provider": "qwen",
-        "model": "qwen3.7-plus"
-      },
-      "extras": {
-        "provider": "gemini",
         "ticker": 4,
         "bumps": 2,
         "ads": 1

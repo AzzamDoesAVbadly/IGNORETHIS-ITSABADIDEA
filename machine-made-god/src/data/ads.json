@@ -1,13 +1,5 @@
 [
   {
-    "id": "vortexia-this-desk-mat-reads-your-stress",
-    "brand": "VORTEXIA",
-    "headline": "This desk mat reads your stress levels and orders a latte for your chair",
-    "body": "VORTEXIA's SmartSurface detects micro‑tremors, auto‑generates a coffee order, and sends a polite apology to your ergonomics coach. No more jittery meetings.",
-    "cta": "Get Your Latte",
-    "palette": "sodium"
-  },
-  {
     "id": "omnirest-pro-this-weighted-blanket-activ",
     "brand": "OMNIREST PRO",
     "headline": "This Weighted Blanket Actively Judges Your REM Cycle And Files a Report To HR",
@@ -318,5 +310,13 @@
     "body": "It syncs with your schedule to deny you sips during low-impact meetings. Features a built-in disappointment chime when you skip leg day.",
     "cta": "Request A Sip",
     "palette": "bleach"
+  },
+  {
+    "id": "vexilite-this-desk-pad-turns-every-sigh-",
+    "brand": "VEXILITE",
+    "headline": "This Desk Pad Turns Every Sigh Into a Sellable Stock—Your Boss Won’t Believe It",
+    "body": "Place the pad under your keyboard; each exhale fuels a micro‑fund that buys you a minute of uninterrupted coffee. No app required, just breathing.",
+    "cta": "Start Breathing",
+    "palette": "sodium"
   }
 ]
