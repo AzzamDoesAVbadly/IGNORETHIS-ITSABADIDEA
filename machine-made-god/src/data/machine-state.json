@@ -9,16 +9,16 @@
     },
     "gemini": {
       "fail": 216,
-      "ok": 35,
-      "lastSuccess": "2026-12-08T12:29:46.655Z",
+      "ok": 37,
+      "lastSuccess": "2026-12-09T00:09:53.396Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 79,
+      "fail": 80,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-08T18:25:20.671Z",
+      "cooldownUntil": "2026-12-09T06:09:53.668Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -31,16 +31,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 129
+      "fail": 131
     },
     "qwen": {
-      "ok": 152,
-      "lastSuccess": "2026-12-08T12:28:26.158Z",
+      "ok": 155,
+      "lastSuccess": "2026-12-09T00:12:29.443Z",
       "fail": 13
     }
   },
   "lastQuizAt": "2026-12-06T21:23:04.026Z",
   "runs": [
+    {
+      "at": "2026-12-09T00:06:00.644Z",
+      "articles": [
+        {
+          "slug": "facilities-accused-of-hiding-14-square-feet-of-linoleum-behind",
+          "provider": "gemini+qwen",
+          "model": "gemini-flash-latest → qwen3.7-plus"
+        },
+        {
+          "slug": "nexora-retires-terms-of-service-will-now-just-assume-you-agree-with",
+          "provider": "gemini+qwen",
+          "model": "gemini-flash-latest → qwen3.7-plus"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-08T12:23:56.000Z",
       "articles": [
@@ -721,26 +744,6 @@
         "ads": 1
       },
       "failures": []
-    },
-    {
-      "at": "2026-11-23T09:50:49.442Z",
-      "articles": [
-        {
-          "slug": "friends-breakup-gets-one-star-review-on-lifescore-app-critic-calls-it",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": [
-        "article 2: every provider failed: groq: body contains links, handles or hashtags; cerebras: out of credits; gemini: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]; ollama-cloud: HTTP 402: {\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: 79e2342f-6ed2-43d2-ba2e-592f926a0bd3)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n; qwen: draft: contains banned phrase \"i cannot\""
-      ]
     }
   ]
 }

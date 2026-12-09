@@ -1,13 +1,5 @@
 [
   {
-    "id": "luminex-luminex-night-shift-lamp-promise",
-    "brand": "LUMINEX",
-    "headline": "LUMINEX Night-Shift Lamp Promises to Dim Your Thoughts Before They Spark",
-    "body": "The lamp uses patented ambient-silence sensors to detect when your brain is over-thinking and automatically lowers brightness to a level that feels like a polite nap.",
-    "cta": "Buy Quiet Light",
-    "palette": "sick"
-  },
-  {
     "id": "vortexia-this-desk-mat-reads-your-stress",
     "brand": "VORTEXIA",
     "headline": "This desk mat reads your stress levels and orders a latte for your chair",
@@ -318,5 +310,13 @@
     "body": "Patented micro-foam traps silent despair and converts it into mild kinetic warmth for your wrist. Ergonomic compliance guaranteed.",
     "cta": "DAMPEN TUESDAY NOW",
     "palette": "sodium"
+  },
+  {
+    "id": "meridian-dynamics-this-water-bottle-lock",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This Water Bottle Locks Its Lid If Your Calendar Is Free But You Are Not",
+    "body": "It syncs with your schedule to deny you sips during low-impact meetings. Features a built-in disappointment chime when you skip leg day.",
+    "cta": "Request A Sip",
+    "palette": "bleach"
   }
 ]
