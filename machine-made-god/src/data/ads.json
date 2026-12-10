@@ -1,13 +1,5 @@
 [
   {
-    "id": "omnirest-pro-this-weighted-blanket-activ",
-    "brand": "OMNIREST PRO",
-    "headline": "This Weighted Blanket Actively Judges Your REM Cycle And Files a Report To HR",
-    "body": "Stop resting like it's 2014. The OmniRest Pro monitors your heart rate and vibrates gently whenever your subconscious starts thinking about unpaid invoices.",
-    "cta": "Upgrade My Sleep Audit",
-    "palette": "crt"
-  },
-  {
     "id": "somnexis-this-smart-pillow-records-your-",
     "brand": "SOMNEXIS",
     "headline": "This Smart Pillow Records Your Night Terrors And Plays Them Back At 1.5x Speed",
@@ -317,6 +309,14 @@
     "headline": "This Desk Pad Turns Every Sigh Into a Sellable Stock—Your Boss Won’t Believe It",
     "body": "Place the pad under your keyboard; each exhale fuels a micro‑fund that buys you a minute of uninterrupted coffee. No app required, just breathing.",
     "cta": "Start Breathing",
+    "palette": "sodium"
+  },
+  {
+    "id": "meridian-dynamics-this-noise-canceling-m",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This Noise-Canceling Mug Muffles The Sound Of You Swallowing Your Pride",
+    "body": "Patented acoustic insulation absorbs regretful gulps and heavy sighs. Keeps lukewarm office drip at exactly 64°F.",
+    "cta": "Suppress Your Next Sip",
     "palette": "sodium"
   }
 ]

@@ -1,15 +1,15 @@
 {
   "providers": {
     "groq": {
-      "ok": 175,
-      "lastSuccess": "2026-12-09T13:45:42.154Z",
+      "ok": 177,
+      "lastSuccess": "2026-12-10T04:15:42.942Z",
       "fail": 27,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 219,
-      "ok": 37,
-      "lastSuccess": "2026-12-09T00:09:53.396Z",
+      "fail": 220,
+      "ok": 40,
+      "lastSuccess": "2026-12-10T04:16:51.295Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
@@ -30,16 +30,43 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 133
+      "fail": 135
     },
     "qwen": {
-      "ok": 157,
-      "lastSuccess": "2026-12-09T13:45:26.337Z",
-      "fail": 13
+      "ok": 158,
+      "lastSuccess": "2026-12-10T04:10:21.066Z",
+      "fail": 14
     }
   },
-  "lastQuizAt": "2026-12-06T21:23:04.026Z",
+  "lastQuizAt": "2026-12-10T04:15:43.066Z",
   "runs": [
+    {
+      "at": "2026-12-10T04:08:54.996Z",
+      "articles": [
+        {
+          "slug": "meridian-dynamics-consolidates-all-internal-communication-into-single",
+          "provider": "qwen+gemini",
+          "model": "qwen3.7-plus → gemini-flash-latest"
+        },
+        {
+          "slug": "parks-department-investigates-new-motivafount-stations-after-water",
+          "provider": "groq+gemini",
+          "model": "openai/gpt-oss-120b → gemini-flash-latest"
+        }
+      ],
+      "quiz": {
+        "slug": "which-influencer-apology-template-are-you",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      },
+      "extras": {
+        "provider": "gemini",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-09T13:41:56.612Z",
       "articles": [
@@ -706,29 +733,6 @@
           "slug": "omnivex-unveils-checkout-terminal-that-adjusts-suggested-tip-based-on",
           "provider": "qwen+gemini",
           "model": "qwen3.7-plus → gemini-flash-latest"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-24T11:39:50.659Z",
-      "articles": [
-        {
-          "slug": "i-am-the-resume-playback-button-and-ive-been-holding-your-place-in-a",
-          "provider": "qwen",
-          "model": "qwen3.7-plus"
-        },
-        {
-          "slug": "reply-all-chain-hits-14-months-declares-corporate-caste-system-based",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
         }
       ],
       "quiz": null,

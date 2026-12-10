@@ -1,0 +1,168 @@
+{
+  "title": "Which Influencer Apology Template Are You?",
+  "dek": "Take this quiz to find out whether your sorry looks like a meme, a manifesto, a mini‑film, or a full‑blown press conference.",
+  "author": "god-exe",
+  "date": "2026-12-10T04:13:54.996Z",
+  "tags": [
+    "quiz",
+    "influencer",
+    "apology",
+    "satire"
+  ],
+  "trending": true,
+  "art": {
+    "motif": "badge",
+    "palette": "sodium",
+    "label": "Apology"
+  },
+  "questions": [
+    {
+      "q": "When your sponsored post gets called out for misrepresenting the product, your first instinct is to…",
+      "answers": [
+        {
+          "a": "Post a one‑sentence caption saying 'I'm sorry' with a sad face emoji.",
+          "r": "r1"
+        },
+        {
+          "a": "Write a 300‑word essay about how 'life is chaotic' and you 'didn't mean to mislead'.",
+          "r": "r2"
+        },
+        {
+          "a": "Release a 45‑second montage of you meditating while the brand logo fades in.",
+          "r": "r3"
+        },
+        {
+          "a": "Upload a professionally edited video with a lawyer, a therapist, and a pet cameo.",
+          "r": "r4"
+        }
+      ]
+    },
+    {
+      "q": "Your brand manager suggests a timeline for the apology. You…",
+      "answers": [
+        {
+          "a": "Tell them you'll figure it out whenever you feel inspired.",
+          "r": "r2"
+        },
+        {
+          "a": "Draft a 2‑page PDF titled 'Apology Framework v2.1'.",
+          "r": "r3"
+        },
+        {
+          "a": "Suggest a 5‑second TikTok clip of you looking away.",
+          "r": "r4"
+        },
+        {
+          "a": "Agree to a single‑sentence Instagram caption and call it a day.",
+          "r": "r1"
+        }
+      ]
+    },
+    {
+      "q": "You notice the comment section is blowing up. You…",
+      "answers": [
+        {
+          "a": "Create a split‑screen video where you read every angry comment in a calm voice.",
+          "r": "r3"
+        },
+        {
+          "a": "Hire a crisis‑PR agency to draft a 12‑minute documentary response.",
+          "r": "r4"
+        },
+        {
+          "a": "Delete the post, hope it disappears, and post a generic 'oops' emoji.",
+          "r": "r1"
+        },
+        {
+          "a": "Write a vague tweet about 'learning and growing' and no further comment.",
+          "r": "r2"
+        }
+      ]
+    },
+    {
+      "q": "Your followers ask for proof you’ve changed. You…",
+      "answers": [
+        {
+          "a": "Produce a full‑length vlog showing your daily routine, complete with timestamps and receipts.",
+          "r": "r4"
+        },
+        {
+          "a": "Post a blurry selfie with the caption 'new me'.",
+          "r": "r1"
+        },
+        {
+          "a": "Reply with a cryptic meme that says 'the journey is the destination.'",
+          "r": "r2"
+        },
+        {
+          "a": "Release a 30‑second timelapse of you reading a self‑help book while sipping tea.",
+          "r": "r3"
+        }
+      ]
+    },
+    {
+      "q": "When the brand sends you a revised contract for future collaborations, you…",
+      "answers": [
+        {
+          "a": "Sign it with a smiley face and a doodle.",
+          "r": "r1"
+        },
+        {
+          "a": "Add a footnote about 'future growth opportunities' and send it back.",
+          "r": "r2"
+        },
+        {
+          "a": "Create a PowerPoint slide deck titled 'Mutual Trust' and present it over Zoom.",
+          "r": "r3"
+        },
+        {
+          "a": "Schedule a press conference, invite journalists, and release a PDF press kit.",
+          "r": "r4"
+        }
+      ]
+    },
+    {
+      "q": "Your next sponsored campaign is about a standing desk. Your apology content will…",
+      "answers": [
+        {
+          "a": "Be a short caption: 'Oops, I didn't realize this desk was ergonomic.'",
+          "r": "r2"
+        },
+        {
+          "a": "Feature a 1‑minute reel of you assembling the desk, narrating your 'mistake.'",
+          "r": "r3"
+        },
+        {
+          "a": "Include a 5‑minute behind‑the‑scenes documentary with expert interviews on posture.",
+          "r": "r4"
+        },
+        {
+          "a": "Just post a single photo of the desk with a 'sorry not sorry' sticker.",
+          "r": "r1"
+        }
+      ]
+    }
+  ],
+  "results": {
+    "r1": {
+      "title": "The One‑Sentence ‘I’m Sorry’ Apology",
+      "body": "You think an apology should be as short as a tweet and as cheap as a sticker. When the backlash hits, you drop a single sentence—'I’m sorry'—paired with a sad emoji, then move on to the next brand deal. You trust that your followers will forgive you because you’ve already posted three more sponsored posts that day. In your mind, brevity equals sincerity, and the fewer details you give, the less you have to defend later.",
+      "share": "I’m the one‑sentence apology influencer. #SorryNotSorry"
+    },
+    "r2": {
+      "title": "The Vague ‘Life Happens’ Apology",
+      "body": "You like to cloak your missteps in the language of self‑growth. Your apologies read like a motivational quote: vague, inspirational, and utterly non‑committal. You’ll say things like ‘I’m learning every day’ and sprinkle in a sunrise emoji, hoping the abstract vibe will drown out the concrete criticism. You avoid specifics because the fewer facts you acknowledge, the easier it is to spin the incident into a personal development story. In your head, every error is just a stepping stone toward ‘better content.’",
+      "share": "My apologies are motivational memes. #LifeHappens"
+    },
+    "r3": {
+      "title": "The Over‑Edited ‘I’m Learning’ Apology",
+      "body": "You treat an apology like a content piece—carefully edited, timed, and branded. You’ll spend hours selecting the perfect filter, writing a script that includes a sigh, a deep‑breathing moment, and a subtle product placement. Your videos often feature a soft‑focus background, a calming soundtrack, and a caption that reads ‘Growth in progress.’ You believe that the more polished the apology, the more your audience will perceive you as professional and trustworthy, even if the original mistake was a missing hashtag.",
+      "share": "I edit my apologies like brand content. #PolishedSorry"
+    },
+    "r4": {
+      "title": "The Full‑Blown Crisis‑Management Video",
+      "body": "You see a scandal as an opportunity for a full‑scale media event. Your apology becomes a press‑ready package: a 5‑minute video with a professional director, a written statement vetted by three lawyers, a custom hashtag, and a scheduled live Q&A. You’ll send out a press release, coordinate with a crisis‑management firm, and even commission a graphic designer to create an infographic timeline of your ‘redemption.’ In your playbook, every misstep is a chance to reinforce your brand’s narrative of transparency and resilience.",
+      "share": "I turn scandals into press conferences. #FullScaleApology"
+    }
+  }
+}
