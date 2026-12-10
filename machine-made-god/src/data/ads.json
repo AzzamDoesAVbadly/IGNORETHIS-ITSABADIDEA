@@ -1,13 +1,5 @@
 [
   {
-    "id": "somnexis-this-smart-pillow-records-your-",
-    "brand": "SOMNEXIS",
-    "headline": "This Smart Pillow Records Your Night Terrors And Plays Them Back At 1.5x Speed",
-    "body": "Stop wasting REM on unmonitored dread. The Somnexis NeuroFoam Pillow captures your subconscious screams and optimizes them for efficient morning playback.",
-    "cta": "Optimize My Dread",
-    "palette": "crt"
-  },
-  {
     "id": "vortexia-your-floor-now-knows-when-youre",
     "brand": "VORTEXIA",
     "headline": "Your Floor Now Knows When You’re Stressed and Sends a Vibration Alert",
@@ -318,5 +310,13 @@
     "body": "Patented acoustic insulation absorbs regretful gulps and heavy sighs. Keeps lukewarm office drip at exactly 64°F.",
     "cta": "Suppress Your Next Sip",
     "palette": "sodium"
+  },
+  {
+    "id": "voltaris-this-desk-lamp-adjusts-its-brig",
+    "brand": "VOLTARIS",
+    "headline": "This Desk Lamp Adjusts Its Brightness Based on Your Unread Emails—And It’s Freaking Out",
+    "body": "VOLTARIS's new MoodSync Lamp scans your inbox and dims when the subject line includes the word 'deadline'. Works better than coffee for staying awake.",
+    "cta": "Buy the Lamp",
+    "palette": "teal"
   }
 ]
