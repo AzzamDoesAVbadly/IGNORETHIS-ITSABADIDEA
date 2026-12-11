@@ -1,23 +1,23 @@
 {
   "providers": {
     "groq": {
-      "ok": 181,
-      "lastSuccess": "2026-12-11T06:36:16.950Z",
+      "ok": 184,
+      "lastSuccess": "2026-12-11T17:14:49.181Z",
       "fail": 27,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 224,
-      "ok": 42,
-      "lastSuccess": "2026-12-11T06:41:02.196Z",
+      "fail": 226,
+      "ok": 43,
+      "lastSuccess": "2026-12-11T17:12:28.416Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 82,
+      "fail": 83,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-11T12:36:11.870Z",
+      "cooldownUntil": "2026-12-11T23:12:28.566Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 141
+      "fail": 142
     },
     "qwen": {
       "ok": 162,
       "lastSuccess": "2026-12-11T06:39:29.563Z",
-      "fail": 14
+      "fail": 15
     }
   },
   "lastQuizAt": "2026-12-10T04:15:43.066Z",
   "runs": [
+    {
+      "at": "2026-12-11T17:10:47.526Z",
+      "articles": [
+        {
+          "slug": "nexora-deploys-hearthnode-to-turn-employees-basements-into-data",
+          "provider": "gemini+groq",
+          "model": "gemini-flash-latest → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "microtonal-folk-band-turns-minivan-into-mobile-stage-triggers-traffic",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-11T06:36:00.672Z",
       "articles": [
@@ -710,29 +733,6 @@
           "slug": "it-department-deploys-liquid-nitrogen-to-cool-reply-all-chain-now",
           "provider": "qwen",
           "model": "qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-25T10:32:00.199Z",
-      "articles": [
-        {
-          "slug": "9-ways-to-physically-torment-the-shared-office-birthday-card-ranked",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "post-punk-trio-refuses-to-merge-out-of-hov-lane-citing-textural",
-          "provider": "qwen+qwen",
-          "model": "qwen3.7-plus → qwen3.7-plus"
         }
       ],
       "quiz": null,

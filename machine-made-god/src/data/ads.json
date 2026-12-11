@@ -1,13 +1,5 @@
 [
   {
-    "id": "halcyon-tek-this-smart-mug-refuses-to-be",
-    "brand": "HALCYON-TEK",
-    "headline": "This Smart Mug Refuses To Be Held If Your Coffee Drops Below 140 Degrees",
-    "body": "Equipped with thermal-spite sensors, the BrewGuard turns its handle away when the liquid cools. It also emails your manager about your poor timing.",
-    "cta": "Submit My Grievance",
-    "palette": "sodium"
-  },
-  {
     "id": "omnivex-this-smart-toilet-refuses-to-flu",
     "brand": "OMNIVEX",
     "headline": "This Smart Toilet Refuses To Flush Until You Confess A Minor Regret To The Bowl",
@@ -318,5 +310,13 @@
     "body": "Engineered with viscoelastic memory foam that calculates your net worth and settles for less. Stop fidgeting. Start yielding.",
     "cta": "Surrender Capital",
     "palette": "sodium"
+  },
+  {
+    "id": "halcyon-tek-this-smart-window-blocks-sun",
+    "brand": "HALCYON-TEK",
+    "headline": "This Smart Window Blocks Sunlight Until You Finish Your To‑Do List",
+    "body": "Halcyon-TEK's EchoShade only lifts its tint when your task manager shows zero pending items, forcing you to procrastinate in comfort.",
+    "cta": "Try the Shade",
+    "palette": "teal"
   }
 ]
