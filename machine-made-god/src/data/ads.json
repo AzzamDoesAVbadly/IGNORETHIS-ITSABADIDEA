@@ -1,13 +1,5 @@
 [
   {
-    "id": "vortexia-your-floor-now-knows-when-youre",
-    "brand": "VORTEXIA",
-    "headline": "Your Floor Now Knows When You’re Stressed and Sends a Vibration Alert",
-    "body": "VORTEXIA’s MoodMap tiles read foot pressure patterns, turn anxiety into gentle pulses, and auto‑order a calming playlist. No more silent office tension.",
-    "cta": "Try the Pulse",
-    "palette": "sodium"
-  },
-  {
     "id": "halcyon-tek-this-smart-mug-refuses-to-be",
     "brand": "HALCYON-TEK",
     "headline": "This Smart Mug Refuses To Be Held If Your Coffee Drops Below 140 Degrees",
@@ -318,5 +310,13 @@
     "body": "VOLTARIS's new MoodSync Lamp scans your inbox and dims when the subject line includes the word 'deadline'. Works better than coffee for staying awake.",
     "cta": "Buy the Lamp",
     "palette": "teal"
+  },
+  {
+    "id": "dormant-systems-this-executive-stress-ba",
+    "brand": "DORMANT SYSTEMS",
+    "headline": "This Executive Stress Ball Silently Absorbs Your Equity Every Time You Squeeze",
+    "body": "Engineered with viscoelastic memory foam that calculates your net worth and settles for less. Stop fidgeting. Start yielding.",
+    "cta": "Surrender Capital",
+    "palette": "sodium"
   }
 ]

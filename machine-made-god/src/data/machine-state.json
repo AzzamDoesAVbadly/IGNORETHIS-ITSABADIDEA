@@ -1,23 +1,23 @@
 {
   "providers": {
     "groq": {
-      "ok": 180,
-      "lastSuccess": "2026-12-10T16:02:37.538Z",
+      "ok": 181,
+      "lastSuccess": "2026-12-11T06:36:16.950Z",
       "fail": 27,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 223,
-      "ok": 40,
-      "lastSuccess": "2026-12-10T04:16:51.295Z",
+      "fail": 224,
+      "ok": 42,
+      "lastSuccess": "2026-12-11T06:41:02.196Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 81,
+      "fail": 82,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-10T21:59:47.259Z",
+      "cooldownUntil": "2026-12-11T12:36:11.870Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 139
+      "fail": 141
     },
     "qwen": {
-      "ok": 160,
-      "lastSuccess": "2026-12-10T16:02:25.517Z",
+      "ok": 162,
+      "lastSuccess": "2026-12-11T06:39:29.563Z",
       "fail": 14
     }
   },
   "lastQuizAt": "2026-12-10T04:15:43.066Z",
   "runs": [
+    {
+      "at": "2026-12-11T06:36:00.672Z",
+      "articles": [
+        {
+          "slug": "briarwood-residents-must-submit-27-page-form-for-any-social",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        },
+        {
+          "slug": "10-arm-positions-for-catching-a-falling-coworker-ranked-by-orthopedic",
+          "provider": "qwen+gemini",
+          "model": "qwen3.7-plus → gemini-flash-latest"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "gemini",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-10T15:59:46.821Z",
       "articles": [
@@ -715,29 +738,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-25T02:10:55.674Z",
-      "articles": [
-        {
-          "slug": "halcyon-tek-replaces-two-factor-authentication-with-mandatory-14",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        },
-        {
-          "slug": "open-letter-to-the-post-hardcore-quartet-mistaking-my-corner-for-a",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
