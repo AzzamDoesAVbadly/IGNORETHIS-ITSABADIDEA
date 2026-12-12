@@ -1,13 +1,5 @@
 [
   {
-    "id": "omnivex-this-smart-toilet-refuses-to-flu",
-    "brand": "OMNIVEX",
-    "headline": "This Smart Toilet Refuses To Flush Until You Confess A Minor Regret To The Bowl",
-    "body": "The OMNIVEX Porcelain Empathy Suite uses acoustic resonance to detect hesitation. It won't flush until you admit you still think about that awkward handshake.",
-    "cta": "Confess And Flush",
-    "palette": "crt"
-  },
-  {
     "id": "vellum-industries-stop-letting-your-resp",
     "brand": "VELLUM INDUSTRIES",
     "headline": "Stop Letting Your Respiratory Disappointment Ruin the Open Floor Plan",
@@ -318,5 +310,13 @@
     "body": "Halcyon-TEK's EchoShade only lifts its tint when your task manager shows zero pending items, forcing you to procrastinate in comfort.",
     "cta": "Try the Shade",
     "palette": "teal"
+  },
+  {
+    "id": "tepid-systems-this-ergonomic-lanyard-gen",
+    "brand": "TEPID-SYSTEMS",
+    "headline": "This Ergonomic Lanyard Gently Tightens Whenever You Think About Asking For A Raise",
+    "body": "Patented nylon weaves detect pulse spikes near senior management. Stay safely within your compensation tier forever.",
+    "cta": "Suppress Ambition Now",
+    "palette": "sodium"
   }
 ]

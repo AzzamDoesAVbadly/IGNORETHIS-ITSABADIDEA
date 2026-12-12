@@ -1,15 +1,15 @@
 {
   "providers": {
     "groq": {
-      "ok": 184,
-      "lastSuccess": "2026-12-11T17:14:49.181Z",
+      "ok": 185,
+      "lastSuccess": "2026-12-12T06:34:54.275Z",
       "fail": 27,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
       "fail": 226,
-      "ok": 43,
-      "lastSuccess": "2026-12-11T17:12:28.416Z",
+      "ok": 45,
+      "lastSuccess": "2026-12-12T06:37:30.732Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 142
+      "fail": 143
     },
     "qwen": {
-      "ok": 162,
-      "lastSuccess": "2026-12-11T06:39:29.563Z",
+      "ok": 164,
+      "lastSuccess": "2026-12-12T06:37:10.581Z",
       "fail": 15
     }
   },
   "lastQuizAt": "2026-12-10T04:15:43.066Z",
   "runs": [
+    {
+      "at": "2026-12-12T06:32:59.797Z",
+      "articles": [
+        {
+          "slug": "8-levels-of-the-cold-plunge-ranked-by-how-fast-you-say-yes-to-anything",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "i-am-index-card-3-in-the-best-mans-pocket-and-i-am-begging-you-to",
+          "provider": "gemini+qwen",
+          "model": "gemini-flash-latest → qwen3.7-plus"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "gemini",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-11T17:10:47.526Z",
       "articles": [
@@ -710,29 +733,6 @@
           "slug": "meridian-dynamics-unveils-museum-gift-shop-where-the-exit-sign-is",
           "provider": "qwen+qwen",
           "model": "qwen3.7-plus → qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-25T22:31:14.182Z",
-      "articles": [
-        {
-          "slug": "review-nexora-binhider-smart-enclosure-refuses-to-open-unless-you-use",
-          "provider": "qwen",
-          "model": "qwen3.7-plus"
-        },
-        {
-          "slug": "it-department-deploys-liquid-nitrogen-to-cool-reply-all-chain-now",
-          "provider": "qwen",
-          "model": "qwen3.7-plus"
         }
       ],
       "quiz": null,
