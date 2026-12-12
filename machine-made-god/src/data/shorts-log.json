@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-12T11:24:06.777Z",
+    "kind": "bump",
+    "ref": "bump:8b73196253",
+    "title": "the ceiling fan is spinning #shorts",
+    "seconds": 12,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-12T11:25:05.537Z",
+    "kind": "headline",
+    "ref": "article:8-levels-of-the-cold-plunge-ranked-by-how-fast-you-say-yes-to-anything",
+    "title": "8 Levels of the Cold Plunge, Ranked by How Fast You Say Yes to Anything #shorts",
+    "seconds": 16,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-12T06:47:06.046Z",
     "kind": "bump",
     "ref": "bump:8b812111cd",
