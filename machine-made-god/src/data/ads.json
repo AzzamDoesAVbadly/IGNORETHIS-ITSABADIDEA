@@ -1,13 +1,5 @@
 [
   {
-    "id": "vellum-industries-stop-letting-your-resp",
-    "brand": "VELLUM INDUSTRIES",
-    "headline": "Stop Letting Your Respiratory Disappointment Ruin the Open Floor Plan",
-    "body": "The VELLUM Sigh-Baffle neutralizes heavy breathing in a 4-foot radius using proprietary compressed foam. Reclaim your cubicle dignity today.",
-    "cta": "Muffle My Disappointment",
-    "palette": "sodium"
-  },
-  {
     "id": "nexora-this-sleep-mask-turns-your-nightm",
     "brand": "NEXORA",
     "headline": "This Sleep Mask Turns Your Nightmares into Office Memes",
@@ -317,6 +309,14 @@
     "headline": "This Ergonomic Lanyard Gently Tightens Whenever You Think About Asking For A Raise",
     "body": "Patented nylon weaves detect pulse spikes near senior management. Stay safely within your compensation tier forever.",
     "cta": "Suppress Ambition Now",
+    "palette": "sodium"
+  },
+  {
+    "id": "meridian-dynamics-this-smart-stapler-ref",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This Smart Stapler Refuses To Pierce Paper Until You Validate Its Existential Dread",
+    "body": "Equipped with a proprietary empathy sensor, it only fires when you type \"per my last email.\" Save your wrists and your soul. Order now before it unionizes.",
+    "cta": "Acknowledge Its Feelings",
     "palette": "sodium"
   }
 ]
