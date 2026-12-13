@@ -8,8 +8,8 @@
     },
     "gemini": {
       "fail": 228,
-      "ok": 47,
-      "lastSuccess": "2026-12-13T05:16:56.059Z",
+      "ok": 49,
+      "lastSuccess": "2026-12-13T15:07:47.822Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 146
+      "fail": 147
     },
     "qwen": {
-      "ok": 167,
-      "lastSuccess": "2026-12-13T05:15:27.128Z",
+      "ok": 170,
+      "lastSuccess": "2026-12-13T15:10:02.634Z",
       "fail": 16
     }
   },
   "lastQuizAt": "2026-12-13T05:16:20.275Z",
   "runs": [
+    {
+      "at": "2026-12-13T15:03:55.162Z",
+      "articles": [
+        {
+          "slug": "i-am-529-814-and-we-need-to-talk-about-your-three-digit-chunking",
+          "provider": "gemini+qwen",
+          "model": "gemini-flash-latest → qwen3.7-plus"
+        },
+        {
+          "slug": "city-council-moves-public-comment-to-municipal-drive-thru-now-serving",
+          "provider": "gemini+qwen",
+          "model": "gemini-flash-latest → qwen3.7-plus"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-13T05:13:09.666Z",
       "articles": [
@@ -715,33 +738,6 @@
       "quiz": null,
       "extras": {
         "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-27T10:09:49.909Z",
-      "articles": [
-        {
-          "slug": "man-says-oak-creek-turns-parking-tickets-into-fault-line-foam-city",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "open-letter-from-the-lift-column-that-holds-up-the-deputy-clerks",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": {
-        "slug": "which-minor-changelog-entry-from-a-discontinued-app-matches-your",
-        "provider": "qwen",
-        "model": "qwen3.7-plus"
-      },
-      "extras": {
-        "provider": "qwen",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
