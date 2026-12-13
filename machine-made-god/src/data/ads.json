@@ -1,13 +1,5 @@
 [
   {
-    "id": "nexora-this-sleep-mask-turns-your-nightm",
-    "brand": "NEXORA",
-    "headline": "This Sleep Mask Turns Your Nightmares into Office Memes",
-    "body": "Wear the DreamWeave and watch your subconscious rewrite anxiety as quarterly reports, so you wake refreshed and oddly ready for spreadsheets.",
-    "cta": "Get Masked",
-    "palette": "sick"
-  },
-  {
     "id": "meridian-dynamics-this-desktop-humidifie",
     "brand": "MERIDIAN DYNAMICS",
     "headline": "This Desktop Humidifier Only Mists You When You Miss A KPI",
@@ -317,6 +309,14 @@
     "headline": "This Smart Stapler Refuses To Pierce Paper Until You Validate Its Existential Dread",
     "body": "Equipped with a proprietary empathy sensor, it only fires when you type \"per my last email.\" Save your wrists and your soul. Order now before it unionizes.",
     "cta": "Acknowledge Its Feelings",
+    "palette": "sodium"
+  },
+  {
+    "id": "halcyon-tek-this-ergonomic-footrest-abso",
+    "brand": "HALCYON-TEK",
+    "headline": "This Ergonomic Footrest Absorbs 40% Of Your Impending Sunday Scaries",
+    "body": "Patented memory-foam lattice redirects creeping dread into a mild, harmless static charge. Fits under standard cubicle desks.",
+    "cta": "DISSIPATE DREAD",
     "palette": "sodium"
   }
 ]
