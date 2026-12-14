@@ -1,13 +1,5 @@
 [
   {
-    "id": "halcyon-tek-this-ergonomic-chair-resigns",
-    "brand": "HALCYON-TEK",
-    "headline": "This Ergonomic Chair Resigns On Your Behalf If You Slouch Past 3 PM",
-    "body": "Crafted from memory foam that refuses to support quiet despair. Features automated Slack notifications and immediate lumbar detachment.",
-    "cta": "Pre-Order Your Release",
-    "palette": "bleach"
-  },
-  {
     "id": "halo-statics-we-tested-the-desk-lamp-tha",
     "brand": "HALO-STATICS",
     "headline": "We Tested The Desk Lamp That Dims When You Procrastinate And It Ruined My Life",
@@ -318,5 +310,13 @@
     "body": "Features 12 distinct soundscapes, from 'Aggressive Slack Typing' to 'Sighing Over Spreadsheets.' Fall asleep out of sheer peer pressure.",
     "cta": "Induce Guilt Now",
     "palette": "sodium"
+  },
+  {
+    "id": "nexora-nexoras-chrono-cup-keeps-your-cof",
+    "brand": "NEXORA",
+    "headline": "NEXORA's Chrono‑Cup Keeps Your Coffee at the Exact Moment You Remember It",
+    "body": "The Chrono‑Cup syncs with your calendar, delivering a sip precisely when a meeting reminder pops up—so you never waste caffeine on idle thoughts.",
+    "cta": "Get Your Sync",
+    "palette": "hazard"
   }
 ]

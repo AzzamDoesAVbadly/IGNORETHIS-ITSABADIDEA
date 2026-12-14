@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 191,
-      "lastSuccess": "2026-12-14T04:25:51.135Z",
+      "ok": 194,
+      "lastSuccess": "2026-12-14T16:29:14.344Z",
       "fail": 28,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 228,
+      "fail": 231,
       "ok": 52,
       "lastSuccess": "2026-12-14T04:26:29.321Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,31 +15,54 @@
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 86,
+      "fail": 87,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-14T10:23:33.472Z",
+      "cooldownUntil": "2026-12-14T22:23:45.904Z",
       "lastError": "rate limited"
     },
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 27,
-      "cooldownUntil": "2026-12-13T16:08:44.426Z",
+      "fail": 28,
+      "cooldownUntil": "2026-12-15T16:23:46.096Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 148
+      "fail": 152
     },
     "qwen": {
-      "ok": 171,
-      "lastSuccess": "2026-12-14T04:24:45.263Z",
+      "ok": 173,
+      "lastSuccess": "2026-12-14T16:29:11.653Z",
       "fail": 16
     }
   },
   "lastQuizAt": "2026-12-13T05:16:20.275Z",
   "runs": [
+    {
+      "at": "2026-12-14T16:23:36.979Z",
+      "articles": [
+        {
+          "slug": "post-rock-quintets-47-minute-rental-condo-soundtrack-forces-audience",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "4-accidental-confessions-in-the-october-hoa-newsletter-regarding-the",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-14T04:23:33.254Z",
       "articles": [
@@ -720,29 +743,6 @@
       "failures": [
         "article 1: every provider failed: gemini: network error: The operation was aborted due to timeout; qwen: network error: The operation was aborted due to timeout; openrouter: rate limited; cerebras: out of credits; ollama-cloud: HTTP 402: {\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: a1b062b8-6b88-48c7-8068-fb09e3b88b1d)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n; groq: means the same as /a/im-a-smart-fridge-and-ive-logged-7-842-snack-crimes-this-week/ (0.86)"
       ]
-    },
-    {
-      "at": "2026-11-28T09:28:44.189Z",
-      "articles": [
-        {
-          "slug": "review-nexora-echomail-smart-post-it-dispenser-has-decided-my-joy-is",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        },
-        {
-          "slug": "vanguard-horizon-forces-employees-to-trade-lounge-access-for-agile",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
     }
   ]
 }
