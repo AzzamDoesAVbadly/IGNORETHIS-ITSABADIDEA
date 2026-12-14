@@ -1,13 +1,5 @@
 [
   {
-    "id": "halcyon-tek-this-desk-pad-changes-its-co",
-    "brand": "HALCYON-TEK",
-    "headline": "This Desk Pad Changes Its Color Based on Your Unspoken Stress Levels",
-    "body": "The pad reads micro‑vibrations from your keyboard, then shifts from teal to crimson, letting coworkers guess your mood without a meeting.",
-    "cta": "Try the Mood Pad",
-    "palette": "teal"
-  },
-  {
     "id": "halcyon-tek-this-ergonomic-chair-resigns",
     "brand": "HALCYON-TEK",
     "headline": "This Ergonomic Chair Resigns On Your Behalf If You Slouch Past 3 PM",
@@ -318,5 +310,13 @@
     "body": "Featuring tear-salinity sensors, the Hygro-Core detects emotional dampness and deploys a calming mist to preserve your bathroom drywall and personal dignity.",
     "cta": "Shield My Drywall",
     "palette": "teal"
+  },
+  {
+    "id": "meridian-sound-labs-this-white-noise-mac",
+    "brand": "MERIDIAN SOUND LABS",
+    "headline": "This White Noise Machine Emits The Faint Clacking Of People Working Harder Than You",
+    "body": "Features 12 distinct soundscapes, from 'Aggressive Slack Typing' to 'Sighing Over Spreadsheets.' Fall asleep out of sheer peer pressure.",
+    "cta": "Induce Guilt Now",
+    "palette": "sodium"
   }
 ]
