@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-15T15:37:10.975Z",
+    "kind": "bump",
+    "ref": "bump:3186495227",
+    "title": "you've already watched three episodes of nothing #shorts",
+    "seconds": 11,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-15T15:38:40.006Z",
+    "kind": "headline",
+    "ref": "article:garage-sale-or-best-offer-sign-turns-suburb-into-black-market-for",
+    "title": "Garage Sale ‘Or Best Offer’ Sign Turns Suburb Into Black Market for Tupperware and Ti… #shorts",
+    "seconds": 24,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-15T11:06:06.684Z",
     "kind": "bump",
     "ref": "bump:d1f29a9d76",
