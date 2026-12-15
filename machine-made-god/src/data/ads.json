@@ -1,13 +1,5 @@
 [
   {
-    "id": "crisp-logic-we-bought-the-smart-toaster-",
-    "brand": "CRISP-LOGIC",
-    "headline": "We Bought The Smart Toaster That Judges Your Carb Intake And It Refused To Toast My Bagel",
-    "body": "The CRISP-LOGIC Air-Scorn 4000 uses optical sensors to analyze your bread. If it detects sourdough, it unplugs itself out of sheer dietary disappointment.",
-    "cta": "Apologize To My Bread Now",
-    "palette": "bleach"
-  },
-  {
     "id": "halcyon-tek-this-smart-pillow-refuses-to",
     "brand": "HALCYON-TEK",
     "headline": "This Smart Pillow Refuses to Sleep Until You Finish Your To‑Do List",
@@ -318,5 +310,13 @@
     "body": "The pillow’s sensors detect stress spikes from pending messages and subtly inflate to remind you that even sleep needs a deadline.",
     "cta": "Try the RestShift",
     "palette": "teal"
+  },
+  {
+    "id": "obol-dynamics-this-smart-mug-keeps-your-",
+    "brand": "OBOL DYNAMICS",
+    "headline": "This Smart Mug Keeps Your Coffee At The Exact Temperature Of Your Disappointment",
+    "body": "Crafted from aerospace-grade ceramic, the Obol Dynamics thermal vessel monitors your sip rate and cools your beverage to match your declining morale.",
+    "cta": "Drink My Sorrows",
+    "palette": "sodium"
   }
 ]

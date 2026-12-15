@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 196,
-      "lastSuccess": "2026-12-15T10:56:33.000Z",
-      "fail": 28,
+      "ok": 198,
+      "lastSuccess": "2026-12-15T21:01:42.009Z",
+      "fail": 29,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 233,
+      "fail": 236,
       "ok": 53,
       "lastSuccess": "2026-12-15T10:56:30.278Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,31 +15,54 @@
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 88,
+      "fail": 89,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-15T16:50:26.436Z",
+      "cooldownUntil": "2026-12-16T02:54:49.846Z",
       "lastError": "rate limited"
     },
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 28,
-      "cooldownUntil": "2026-12-15T16:23:46.096Z",
+      "fail": 29,
+      "cooldownUntil": "2026-12-16T20:54:49.982Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 155
+      "fail": 158
     },
     "qwen": {
-      "ok": 175,
-      "lastSuccess": "2026-12-15T10:55:52.113Z",
+      "ok": 178,
+      "lastSuccess": "2026-12-15T21:02:39.546Z",
       "fail": 16
     }
   },
   "lastQuizAt": "2026-12-13T05:16:20.275Z",
   "runs": [
+    {
+      "at": "2026-12-15T20:54:49.213Z",
+      "articles": [
+        {
+          "slug": "the-basement-gfci-outlet-is-the-only-thing-stopping-your-band-from",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "review-halcyon-tek-pulseyield-bike-pays-crypto-then-fines-your-spine",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-15T10:48:25.862Z",
       "articles": [
@@ -711,29 +734,6 @@
         },
         {
           "slug": "8-unnecessary-workplace-metrics-ranked-by-the-interim-facilities",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-29T09:29:38.095Z",
-      "articles": [
-        {
-          "slug": "vibrant-harmonix-announces-sonic-commune-initiative-to-turn-indie",
-          "provider": "groq",
-          "model": "openai/gpt-oss-120b"
-        },
-        {
-          "slug": "i-am-the-standing-desk-in-cubicle-4b-and-i-need-you-to-stop-adjusting",
           "provider": "groq+qwen",
           "model": "openai/gpt-oss-120b → qwen3.7-plus"
         }
