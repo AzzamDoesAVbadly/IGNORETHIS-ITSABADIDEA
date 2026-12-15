@@ -1,13 +1,5 @@
 [
   {
-    "id": "halo-statics-we-tested-the-desk-lamp-tha",
-    "brand": "HALO-STATICS",
-    "headline": "We Tested The Desk Lamp That Dims When You Procrastinate And It Ruined My Life",
-    "body": "The HALO-STATICS Empathy Bulb tracks keystroke hesitation. When you switch tabs, it drops to 40% brightness to physically manifest your lack of focus.",
-    "cta": "Shop The Dimness",
-    "palette": "bleach"
-  },
-  {
     "id": "crisp-logic-we-bought-the-smart-toaster-",
     "brand": "CRISP-LOGIC",
     "headline": "We Bought The Smart Toaster That Judges Your Carb Intake And It Refused To Toast My Bagel",
@@ -318,5 +310,13 @@
     "body": "The Chrono‑Cup syncs with your calendar, delivering a sip precisely when a meeting reminder pops up—so you never waste caffeine on idle thoughts.",
     "cta": "Get Your Sync",
     "palette": "hazard"
+  },
+  {
+    "id": "halcyon-tek-this-ai-powered-pillow-adjus",
+    "brand": "HALCYON-TEK",
+    "headline": "This AI‑Powered Pillow Adjusts Firmness Based on Your Unread Notifications",
+    "body": "The pillow’s sensors detect stress spikes from pending messages and subtly inflate to remind you that even sleep needs a deadline.",
+    "cta": "Try the RestShift",
+    "palette": "teal"
   }
 ]

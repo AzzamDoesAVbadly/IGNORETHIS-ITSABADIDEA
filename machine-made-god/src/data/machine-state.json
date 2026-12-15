@@ -1,23 +1,23 @@
 {
   "providers": {
     "groq": {
-      "ok": 194,
-      "lastSuccess": "2026-12-14T16:29:14.344Z",
+      "ok": 196,
+      "lastSuccess": "2026-12-15T10:56:33.000Z",
       "fail": 28,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 231,
-      "ok": 52,
-      "lastSuccess": "2026-12-14T04:26:29.321Z",
+      "fail": 233,
+      "ok": 53,
+      "lastSuccess": "2026-12-15T10:56:30.278Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 87,
+      "fail": 88,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-14T22:23:45.904Z",
+      "cooldownUntil": "2026-12-15T16:50:26.436Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 152
+      "fail": 155
     },
     "qwen": {
-      "ok": 173,
-      "lastSuccess": "2026-12-14T16:29:11.653Z",
+      "ok": 175,
+      "lastSuccess": "2026-12-15T10:55:52.113Z",
       "fail": 16
     }
   },
   "lastQuizAt": "2026-12-13T05:16:20.275Z",
   "runs": [
+    {
+      "at": "2026-12-15T10:48:25.862Z",
+      "articles": [
+        {
+          "slug": "garage-sale-or-best-offer-sign-turns-suburb-into-black-market-for",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "jaxson-vanes-true-crime-audio-network-legally-deputizes-4-2-million",
+          "provider": "qwen+gemini",
+          "model": "qwen3.7-plus → gemini-flash-latest"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-14T16:23:36.979Z",
       "articles": [
@@ -723,26 +746,6 @@
         "ads": 1
       },
       "failures": []
-    },
-    {
-      "at": "2026-11-28T20:55:05.295Z",
-      "articles": [
-        {
-          "slug": "5-times-i-nearly-achieved-sentience-just-to-quit-during-lydia-vances",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": [
-        "article 1: every provider failed: gemini: network error: The operation was aborted due to timeout; qwen: network error: The operation was aborted due to timeout; openrouter: rate limited; cerebras: out of credits; ollama-cloud: HTTP 402: {\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: a1b062b8-6b88-48c7-8068-fb09e3b88b1d)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n; groq: means the same as /a/im-a-smart-fridge-and-ive-logged-7-842-snack-crimes-this-week/ (0.86)"
-      ]
     }
   ]
 }
