@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-we-bought-the-smart-de",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "We Bought The Smart Desk Fan That Cuts Off Your Air When You Stop Typing",
-    "body": "The BreezeSync 4000 monitors your keystrokes. Pause to think, and the airflow stops immediately. Sweat through your next big quarterly brainstorm.",
-    "cta": "Sweat Through It",
-    "palette": "crt"
-  },
-  {
     "id": "nexora-this-smart-stapler-refuses-to-bin",
     "brand": "NEXORA",
     "headline": "This Smart Stapler Refuses To Bind Documents Unless You Admit You Are Overwhelmed",
@@ -318,5 +310,13 @@
     "body": "Equipped with botanical sensors, the FloraGuard HVAC system ensures your ficus stays hydrated while you freeze in the hallway.",
     "cta": "Hydrate Or Freeze",
     "palette": "teal"
+  },
+  {
+    "id": "meridian-dynamics-this-desk-fan-only-spi",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This Desk Fan Only Spins When It Senses You’ve Given Up On Your Daily To-Do List",
+    "body": "Proprietary optical sensors detect the exact millimeter your posture collapses. Cool down in total surrender. Silent brushless motor. Matte finish.",
+    "cta": "Surrender To The Breeze",
+    "palette": "sodium"
   }
 ]

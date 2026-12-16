@@ -1,15 +1,15 @@
 {
   "providers": {
     "groq": {
-      "ok": 202,
-      "lastSuccess": "2026-12-16T12:55:05.668Z",
+      "ok": 204,
+      "lastSuccess": "2026-12-16T21:47:09.821Z",
       "fail": 30,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 238,
-      "ok": 56,
-      "lastSuccess": "2026-12-16T12:57:20.205Z",
+      "fail": 239,
+      "ok": 57,
+      "lastSuccess": "2026-12-16T21:47:57.531Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
@@ -23,23 +23,46 @@
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 29,
-      "cooldownUntil": "2026-12-16T20:54:49.982Z",
+      "fail": 30,
+      "cooldownUntil": "2026-12-17T21:47:06.035Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 164
+      "fail": 165
     },
     "qwen": {
-      "ok": 182,
-      "lastSuccess": "2026-12-16T12:58:07.431Z",
+      "ok": 184,
+      "lastSuccess": "2026-12-16T21:47:05.919Z",
       "fail": 17
     }
   },
   "lastQuizAt": "2026-12-16T12:57:20.289Z",
   "runs": [
+    {
+      "at": "2026-12-16T21:43:42.861Z",
+      "articles": [
+        {
+          "slug": "cortexia-to-begin-harvesting-employees-living-room-arguments-for-q3",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        },
+        {
+          "slug": "the-small-shirt-stuck-in-a-box-since-2019-is-watching-you-cry-over",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "gemini",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-16T12:54:19.654Z",
       "articles": [
@@ -720,29 +743,6 @@
       "quiz": null,
       "extras": {
         "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-01T03:51:25.035Z",
-      "articles": [
-        {
-          "slug": "spokane-city-council-passes-emergency-ordinance-after-local-sludge",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        },
-        {
-          "slug": "the-blue-pending-review-stamps-manifesto-from-the-county-assessors",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
