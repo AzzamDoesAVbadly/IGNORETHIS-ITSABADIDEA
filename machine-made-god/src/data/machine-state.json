@@ -1,15 +1,15 @@
 {
   "providers": {
     "groq": {
-      "ok": 200,
-      "lastSuccess": "2026-12-16T06:35:29.366Z",
+      "ok": 202,
+      "lastSuccess": "2026-12-16T12:55:05.668Z",
       "fail": 30,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 237,
-      "ok": 54,
-      "lastSuccess": "2026-12-16T06:36:34.873Z",
+      "fail": 238,
+      "ok": 56,
+      "lastSuccess": "2026-12-16T12:57:20.205Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
@@ -30,16 +30,43 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 162
+      "fail": 164
     },
     "qwen": {
-      "ok": 180,
-      "lastSuccess": "2026-12-16T06:41:44.167Z",
+      "ok": 182,
+      "lastSuccess": "2026-12-16T12:58:07.431Z",
       "fail": 17
     }
   },
-  "lastQuizAt": "2026-12-13T05:16:20.275Z",
+  "lastQuizAt": "2026-12-16T12:57:20.289Z",
   "runs": [
+    {
+      "at": "2026-12-16T12:54:19.654Z",
+      "articles": [
+        {
+          "slug": "my-24-800-smart-fridge-is-overwhelmed-by-soren-karrs-wellness",
+          "provider": "gemini+groq",
+          "model": "gemini-flash-latest → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "bug-bounty-hunters-accidentally-trigger-office-buildings-aggressive",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        }
+      ],
+      "quiz": {
+        "slug": "which-specific-fake-technical-difficulty-are-you-weaponizing-today",
+        "provider": "gemini",
+        "model": "gemini-flash-latest"
+      },
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-16T06:33:28.396Z",
       "articles": [
@@ -714,33 +741,6 @@
         }
       ],
       "quiz": null,
-      "extras": {
-        "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-30T10:38:55.938Z",
-      "articles": [
-        {
-          "slug": "parkminder-app-officially-reclassifies-your-idling-vehicle-as-a",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        },
-        {
-          "slug": "omnivex-deploys-114-year-old-sourdough-starter-as-core-service",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": {
-        "slug": "which-fictional-artisanal-food-truck-are-you-inventing-to-avoid-your",
-        "provider": "qwen",
-        "model": "qwen3.7-plus"
-      },
       "extras": {
         "provider": "qwen",
         "ticker": 4,

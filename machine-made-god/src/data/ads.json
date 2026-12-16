@@ -1,13 +1,5 @@
 [
   {
-    "id": "hydra-statics-this-smart-coaster-seals-y",
-    "brand": "HYDRA-STATICS",
-    "headline": "This Smart Coaster Seals Your Glass If You Fail To Meet Your Daily Hydration Quota",
-    "body": "The HYDRA-STATICS Coaster clamps your glass shut when your water intake drops. It instantly files a formal grievance with your doctor.",
-    "cta": "Enforce Hydration",
-    "palette": "sodium"
-  },
-  {
     "id": "meridian-dynamics-we-bought-the-smart-de",
     "brand": "MERIDIAN DYNAMICS",
     "headline": "We Bought The Smart Desk Fan That Cuts Off Your Air When You Stop Typing",
@@ -318,5 +310,13 @@
     "body": "Equipped with micro-sensors, it tracks your keystroke velocity and gently increases its own mass when you browse social media. Buy yours today.",
     "cta": "Submit To The Paperweight",
     "palette": "crt"
+  },
+  {
+    "id": "meridian-dynamics-this-smart-thermostat-",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This Smart Thermostat Locks You Out If You Forget To Water The Office Fern.",
+    "body": "Equipped with botanical sensors, the FloraGuard HVAC system ensures your ficus stays hydrated while you freeze in the hallway.",
+    "cta": "Hydrate Or Freeze",
+    "palette": "teal"
   }
 ]
