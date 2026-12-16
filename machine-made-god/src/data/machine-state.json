@@ -1,23 +1,23 @@
 {
   "providers": {
     "groq": {
-      "ok": 198,
-      "lastSuccess": "2026-12-15T21:01:42.009Z",
-      "fail": 29,
+      "ok": 200,
+      "lastSuccess": "2026-12-16T06:35:29.366Z",
+      "fail": 30,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 236,
-      "ok": 53,
-      "lastSuccess": "2026-12-15T10:56:30.278Z",
+      "fail": 237,
+      "ok": 54,
+      "lastSuccess": "2026-12-16T06:36:34.873Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 89,
+      "fail": 90,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-16T02:54:49.846Z",
+      "cooldownUntil": "2026-12-16T12:35:29.631Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,41 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 158
+      "fail": 162
     },
     "qwen": {
-      "ok": 178,
-      "lastSuccess": "2026-12-15T21:02:39.546Z",
-      "fail": 16
+      "ok": 180,
+      "lastSuccess": "2026-12-16T06:41:44.167Z",
+      "fail": 17
     }
   },
   "lastQuizAt": "2026-12-13T05:16:20.275Z",
   "runs": [
+    {
+      "at": "2026-12-16T06:33:28.396Z",
+      "articles": [
+        {
+          "slug": "8-ways-an-escape-room-gamemaster-sabotages-your-marriage-ranked-by",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "lyra-vance-debuts-commuter-loyalty-app-where-90-000-points-unlock-a",
+          "provider": "groq+gemini",
+          "model": "openai/gpt-oss-120b → gemini-flash-latest"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": [
+        "quiz: every provider failed: ollama-cloud: HTTP 402: {\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: c873b962-23a6-4adf-96be-de7475561860)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n; qwen: network error: The operation was aborted due to timeout; gemini: network error: The operation was aborted due to timeout; groq: means the same as /quiz/which-overengineered-sleep-tracker-perk-matches-your-nighttime-persona/ (0.83)"
+      ]
+    },
     {
       "at": "2026-12-15T20:54:49.213Z",
       "articles": [
@@ -718,29 +743,6 @@
       },
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-11-29T21:17:27.408Z",
-      "articles": [
-        {
-          "slug": "kaelen-cross-replaces-entire-award-campaign-with-a-47-minute-voice",
-          "provider": "qwen",
-          "model": "qwen3.7-plus"
-        },
-        {
-          "slug": "8-unnecessary-workplace-metrics-ranked-by-the-interim-facilities",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
