@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-17T18:39:48.443Z",
+    "kind": "bump",
+    "ref": "bump:94fd194328",
+    "title": "the clock stopped ticking because it ran out of things to count #shorts",
+    "seconds": 11,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-17T18:41:02.140Z",
+    "kind": "headline",
+    "ref": "article:we-are-the-sourdough-starter-in-your-fridge-door-and-we-have-decoded",
+    "title": "We Are the Sourdough Starter in Your Fridge Door, and We Have Decoded the Copper Wire #shorts",
+    "seconds": 19,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-17T01:53:49.258Z",
     "kind": "bump",
     "ref": "bump:a0e4ea2e22",
