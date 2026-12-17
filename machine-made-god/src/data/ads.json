@@ -1,13 +1,5 @@
 [
   {
-    "id": "voxyl-this-mug-changes-color-when-your-b",
-    "brand": "Voxyl",
-    "headline": "This Mug Changes Color When Your Boss Sends a Passive‑Aggressive Email",
-    "body": "The mug’s thermochrome surface shifts from calm teal to alarm red the instant your inbox flags a passive‑aggressive note. Sip sanity, watch the drama.",
-    "cta": "Buy the Mug",
-    "palette": "teal"
-  },
-  {
     "id": "nexora-this-weighted-blanket-replicates-",
     "brand": "NEXORA",
     "headline": "This Weighted Blanket Replicates The Exact Weight Of Unmet Q3 Expectations",
@@ -318,5 +310,13 @@
     "body": "Crafted from ethically sourced beige pebbles, the OmniRake lets you physically smooth away the memory of that email you sent to the wrong thread.",
     "cta": "Smooth The Pebbles",
     "palette": "sodium"
+  },
+  {
+    "id": "viridian-gear-this-desk-lamp-turns-your-",
+    "brand": "VIRIDIAN GEAR",
+    "headline": "This Desk Lamp Turns Your Procrastination Into Ambient Light",
+    "body": "When you stare at the blinking cursor for hours, the lamp dims to match your motivation level, then gently flashes ‘break’ at 2 am.",
+    "cta": "try the glow",
+    "palette": "teal"
   }
 ]
