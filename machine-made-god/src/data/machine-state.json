@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 204,
-      "lastSuccess": "2026-12-16T21:47:09.821Z",
+      "ok": 206,
+      "lastSuccess": "2026-12-17T07:53:44.360Z",
       "fail": 30,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 239,
+      "fail": 242,
       "ok": 57,
       "lastSuccess": "2026-12-16T21:47:57.531Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,9 +15,9 @@
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 90,
+      "fail": 91,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-16T12:35:29.631Z",
+      "cooldownUntil": "2026-12-17T13:50:06.413Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 165
+      "fail": 169
     },
     "qwen": {
-      "ok": 184,
-      "lastSuccess": "2026-12-16T21:47:05.919Z",
-      "fail": 17
+      "ok": 186,
+      "lastSuccess": "2026-12-17T07:55:04.553Z",
+      "fail": 18
     }
   },
   "lastQuizAt": "2026-12-16T12:57:20.289Z",
   "runs": [
+    {
+      "at": "2026-12-17T07:47:59.181Z",
+      "articles": [
+        {
+          "slug": "i-am-a-cassette-tape-and-my-band-still-records-on-reel-to-reel",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b"
+        },
+        {
+          "slug": "conspiracy-theorist-claims-lobby-protein-bars-are-recycled-drywall",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-16T21:43:42.861Z",
       "articles": [
@@ -720,29 +743,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-01T18:07:48.554Z",
-      "articles": [
-        {
-          "slug": "self-checkout-kiosk-achieves-sentience-immediately-begins-billing",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        },
-        {
-          "slug": "i-am-the-one-star-review-your-ep-deserves-and-i-have-a-snare-complaint",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
