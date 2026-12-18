@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-mug-changes-color",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "This Mug Changes Color When Your Boss Extends a Meeting—And It’s Not Happy",
-    "body": "The Chrono‑Cup watches calendar invites and flips from calm teal to angry amber the instant a meeting runs over. A silent protest for your schedule.",
-    "cta": "Get Yours Now",
-    "palette": "teal"
-  },
-  {
     "id": "apex-home-this-smart-mailbox-shreds-your",
     "brand": "APEX HOME",
     "headline": "This Smart Mailbox Shreds Your Bills If You Cry Near It And It Ruined My Credit Score",
@@ -318,5 +310,13 @@
     "body": "The Omni-Snooze 4000 detects calls from extended family and instantly deploys 40 pounds of memory foam onto your chest. Just let it go to voicemail.",
     "cta": "Surrender To The Foam",
     "palette": "sick"
+  },
+  {
+    "id": "glomex-chrono-cup-keeps-your-coffee-at-t",
+    "brand": "GLOMEX",
+    "headline": "Chrono‑Cup Keeps Your Coffee at the Exact Moment You Remember It",
+    "body": "GLOMEX’s Chrono‑Cup syncs with your brain’s nostalgic flashbacks, heating the brew to the temperature you felt when you first thought about it.",
+    "cta": "order now",
+    "palette": "sodium"
   }
 ]

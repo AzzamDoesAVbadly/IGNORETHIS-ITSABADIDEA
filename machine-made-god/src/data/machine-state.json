@@ -1,23 +1,23 @@
 {
   "providers": {
     "groq": {
-      "ok": 210,
-      "lastSuccess": "2026-12-18T07:21:06.804Z",
+      "ok": 213,
+      "lastSuccess": "2026-12-18T18:11:13.940Z",
       "fail": 31,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 246,
-      "ok": 59,
-      "lastSuccess": "2026-12-17T18:28:28.595Z",
+      "fail": 247,
+      "ok": 60,
+      "lastSuccess": "2026-12-18T18:09:38.831Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 92,
+      "fail": 93,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-18T13:16:10.563Z",
+      "cooldownUntil": "2026-12-19T00:11:02.886Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 173
+      "fail": 174
     },
     "qwen": {
-      "ok": 190,
-      "lastSuccess": "2026-12-18T07:23:59.245Z",
+      "ok": 191,
+      "lastSuccess": "2026-12-18T18:11:02.762Z",
       "fail": 18
     }
   },
   "lastQuizAt": "2026-12-16T12:57:20.289Z",
   "runs": [
+    {
+      "at": "2026-12-18T18:07:43.359Z",
+      "articles": [
+        {
+          "slug": "cedar-creek-hoa-quarantines-43-garden-gnomes-following-suspicious-2",
+          "provider": "groq+gemini",
+          "model": "openai/gpt-oss-120b → gemini-flash-latest"
+        },
+        {
+          "slug": "open-letter-from-the-manila-envelope-that-holds-your-20-merch-cut",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-18T07:16:09.985Z",
       "articles": [
@@ -714,33 +737,6 @@
         }
       ],
       "quiz": null,
-      "extras": {
-        "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-03T15:52:34.127Z",
-      "articles": [
-        {
-          "slug": "noise-rock-quartet-cable-machine-declares-gyms-functional-training",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "how-my-quality-time-calendar-event-became-a-kpi-and-is-drowning-in",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": {
-        "slug": "which-hyper-specific-tax-software-add-on-are-you",
-        "provider": "qwen",
-        "model": "qwen3.7-plus"
-      },
       "extras": {
         "provider": "groq",
         "ticker": 4,
