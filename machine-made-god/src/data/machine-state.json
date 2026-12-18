@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 208,
-      "lastSuccess": "2026-12-17T18:30:12.629Z",
-      "fail": 30,
+      "ok": 210,
+      "lastSuccess": "2026-12-18T07:21:06.804Z",
+      "fail": 31,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
-      "fail": 242,
+      "fail": 246,
       "ok": 59,
       "lastSuccess": "2026-12-17T18:28:28.595Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,31 +15,54 @@
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 91,
+      "fail": 92,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-17T13:50:06.413Z",
+      "cooldownUntil": "2026-12-18T13:16:10.563Z",
       "lastError": "rate limited"
     },
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 30,
-      "cooldownUntil": "2026-12-17T21:47:06.035Z",
+      "fail": 31,
+      "cooldownUntil": "2026-12-19T07:16:15.753Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 170
+      "fail": 173
     },
     "qwen": {
-      "ok": 187,
-      "lastSuccess": "2026-12-17T18:30:08.628Z",
+      "ok": 190,
+      "lastSuccess": "2026-12-18T07:23:59.245Z",
       "fail": 18
     }
   },
   "lastQuizAt": "2026-12-16T12:57:20.289Z",
   "runs": [
+    {
+      "at": "2026-12-18T07:16:09.985Z",
+      "articles": [
+        {
+          "slug": "nexora-to-cool-quantum-servers-by-submerging-sub-basement-in-40-000",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        },
+        {
+          "slug": "the-tentative-rsvp-button-is-the-only-one-who-actually-knows-how-much",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-17T18:26:08.072Z",
       "articles": [
@@ -720,29 +743,6 @@
       },
       "extras": {
         "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-02T23:23:56.480Z",
-      "articles": [
-        {
-          "slug": "conspiracy-theorist-convinced-dog-influencers-are-actually-just-a",
-          "provider": "qwen",
-          "model": "qwen3.7-plus"
-        },
-        {
-          "slug": "8-nocturnal-phases-of-the-omnivex-fridge-ice-maker-ranked-by-exact",
-          "provider": "qwen+qwen",
-          "model": "qwen3.7-plus → qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
