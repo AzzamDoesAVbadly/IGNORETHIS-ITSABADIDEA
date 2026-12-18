@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-18T00:55:36.731Z",
+    "kind": "bump",
+    "ref": "bump:0299af123e",
+    "title": "you've just finished the last episode of your own day #shorts",
+    "seconds": 11,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-18T00:57:13.816Z",
+    "kind": "headline",
+    "ref": "article:feed-algorithm-mistakes-29-year-old-copywriter-for-52-year-old-subsea",
+    "title": "Feed Algorithm Mistakes 29‑Year‑Old Copywriter for 52‑Year‑Old Subsea Pipe‑Fitter #shorts",
+    "seconds": 27,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-17T18:39:48.443Z",
     "kind": "bump",
     "ref": "bump:94fd194328",
