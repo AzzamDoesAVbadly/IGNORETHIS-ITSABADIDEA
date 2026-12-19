@@ -1,0 +1,168 @@
+{
+  "title": "Which Background Extra In A Local News Broadcast Are You?",
+  "dek": "Action News 7 is reporting live from an auto body parking lot, and you are trapped in their telephoto frame forever.",
+  "author": "intern-4471",
+  "date": "2026-12-19T17:42:26.288Z",
+  "tags": [
+    "local news",
+    "quizzes",
+    "b-roll",
+    "civic despair"
+  ],
+  "trending": true,
+  "art": {
+    "motif": "crt",
+    "palette": "hazard",
+    "label": "LIVE AT 5"
+  },
+  "questions": [
+    {
+      "q": "A field reporter thrusts an oversized foam microphone into your personal space at 7:14 AM. What is your immediate reflex?",
+      "answers": [
+        {
+          "a": "Freeze completely, clutch whatever grocery item is in my arms, and nod like a village elder hearing bad harvest news.",
+          "r": "soil"
+        },
+        {
+          "a": "Clear my throat, point aggressively toward the tree line, and ask if they are ready to discuss property line infractions.",
+          "r": "fence"
+        },
+        {
+          "a": "Execute an abrupt 90-degree pivot into a brick wall while pretending to inspect an exterior fire alarm box.",
+          "r": "walkaway"
+        },
+        {
+          "a": "Do high-knees past their key light and yell 'Can't stop, my target heart rate zone will collapse!'",
+          "r": "jogger"
+        }
+      ]
+    },
+    {
+      "q": "What is your natural habitat for an unplanned live broadcast?",
+      "answers": [
+        {
+          "a": "The windy entrance of an independent garden center that closes inexplicably at 3:15 PM.",
+          "r": "soil"
+        },
+        {
+          "a": "Standing in front of an unpainted wooden partition that has been contested in municipal civil court since 1998.",
+          "r": "fence"
+        },
+        {
+          "a": "A bleak pedestrian crosswalk where my jacket catches the exhaust of a kneeling city bus.",
+          "r": "walkaway"
+        },
+        {
+          "a": "The blurred, ominous horizon directly behind two layers of yellow emergency perimeter tape.",
+          "r": "jogger"
+        }
+      ]
+    },
+    {
+      "q": "What object are you physically holding when the news van deploys its satellite dish?",
+      "answers": [
+        {
+          "a": "A gallon of two-percent milk and a twenty-pound sack of sunflower seeds held against my ribcage.",
+          "r": "soil"
+        },
+        {
+          "a": "A frayed manila folder stuffed with laminated parcel surveys and hand-drawn neighborhood diagrams.",
+          "r": "fence"
+        },
+        {
+          "a": "My smartphone, held firmly against my ear even though the screen is currently displaying a stopwatch timer.",
+          "r": "walkaway"
+        },
+        {
+          "a": "A squeeze bottle containing twelve ounces of lukewarm neon electrolyte paste.",
+          "r": "jogger"
+        }
+      ]
+    },
+    {
+      "q": "The station runs your lower-third chyron. What does your graphic say?",
+      "answers": [
+        {
+          "a": "\"CONCERNED SHOPPER / FEARS REGIONAL MULCH SHORTAGE\"",
+          "r": "soil"
+        },
+        {
+          "a": "\"AREA RESIDENT / CLAIMS CULVERT DISPUTE CAUSED CURRENT CRISIS\"",
+          "r": "fence"
+        },
+        {
+          "a": "\"UNIDENTIFIED COMMUTER / REFUSED TO MAKE EYE CONTACT\"",
+          "r": "walkaway"
+        },
+        {
+          "a": "\"UNSTOPPABLE RUNNER / IGNORED EVACUATION DIRECTIVE\"",
+          "r": "jogger"
+        }
+      ]
+    },
+    {
+      "q": "How do your coworkers discover you were featured on the 6:00 PM broadcast?",
+      "answers": [
+        {
+          "a": "My supervisor asks why I looked so spiritually broken outside a strip mall while holding potting soil.",
+          "r": "soil"
+        },
+        {
+          "a": "A screenshot circulates of me gesturing wildly at a retaining wall with the caption 'Who let him talk?'",
+          "r": "fence"
+        },
+        {
+          "a": "Someone pauses the feed on my panicked sideways crab-walk and sets it as the office intranet banner.",
+          "r": "walkaway"
+        },
+        {
+          "a": "Nobody can verify my identity because the high-visibility stripes on my running shorts blew out the camera's sensor.",
+          "r": "jogger"
+        }
+      ]
+    },
+    {
+      "q": "What is your sacred civic function in the greater metropolitan viewing area?",
+      "answers": [
+        {
+          "a": "Lending solemn, nonverbal gravitas to thirty seconds of voiceover regarding egg price inflation.",
+          "r": "soil"
+        },
+        {
+          "a": "Reminding the town council that I have thirty-four years of documentation regarding illicit drainage ditches.",
+          "r": "fence"
+        },
+        {
+          "a": "Serving as a cautionary monument to what happens when you make brief eye contact with a cameraman.",
+          "r": "walkaway"
+        },
+        {
+          "a": "Maintaining a steady nine-minute mile regardless of structural sinkholes or municipal collapse.",
+          "r": "jogger"
+        }
+      ]
+    }
+  ],
+  "results": {
+    "soil": {
+      "title": "The Bystander Nodding Solemnly While Holding a Bag of Soil",
+      "body": "You didn't ask for this, but the eyewitness desk needed b-roll to accompany a segment on retail inventory bottlenecks, and your posture projected unimpeachable civic grief. You stood between an asphalt curb and an automated sliding door, clutching twenty pounds of enriched topsoil against your sternum with the tragic stoicism of a nineteenth-century prairie farmer. The broadcast lingered on your canvas bucket hat for four agonizing seconds. Your family group chat has spent twenty minutes debating whether you were arrested or simply exhausted.",
+      "share": "I got: The Bystander Nodding Solemnly While Holding a Bag of Soil on the 6 o'clock news."
+    },
+    "fence": {
+      "title": "The Neighbor Who Diverts Any Crisis Into a Zoning Dispute",
+      "body": "The field reporter asked you for your perspective on an overnight water main rupture, and you immediately seized the live feed to explain that the property at 414 Elm has maintained an unlicensed garden shed since 2003. You produced an accordion file of laminated property surveys from your vehicle with terrifying speed. The broadcast station cut your remarks to six seconds of audio where you shout 'drainage is an unearned privilege,' but deep down, you know the municipal code enforcement officer heard every syllable.",
+      "share": "I got: The Neighbor Who Diverts Any Crisis Into a Zoning Dispute on Action News."
+    },
+    "walkaway": {
+      "title": "The Commuter Doing the Awkward Stride-Swivel to Avoid On-Air Eye Contact",
+      "body": "You spotted the windscreen on the station's boom microphone thirty yards away, calculated an evasive diagonal route, and accidentally accelerated directly into the anchor's primary line of sight. For two commercial sweeps, you are the municipal avatar of evasive guilt. Viewers across three neighboring counties watched you pretend to take an urgent telephone call on a rolled-up magazine while shuffling sideways past a transit ticket kiosk. You will take the alternate highway overpass on foot until this news cycle concludes.",
+      "share": "I got: The Commuter Doing the Awkward Stride-Swivel to Avoid On-Air Eye Contact."
+    },
+    "jogger": {
+      "title": "The Distant Silhouette Jogging Straight Through Crime Scene Tape",
+      "body": "You have your noise-canceling earbuds set to maximum transparency mode and your compression sleeves tightened to tournament specifications. No municipal event—not an overturned hazardous-waste tanker, not four emergency response vehicles, not a field producer waving her clipboard in frantic circles—will disrupt your training schedule. You exist only as a blurred, neon streak in the lower third of the frame while the desk anchor discusses local bridge decay. You are an unstoppable monument to cardiovascular routine over civic emergency.",
+      "share": "I got: The Distant Silhouette Jogging Straight Through Crime Scene Tape on live TV."
+    }
+  }
+}

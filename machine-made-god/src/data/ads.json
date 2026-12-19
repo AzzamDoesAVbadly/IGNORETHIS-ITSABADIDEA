@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-smart-pen-jams-wh",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "This Smart Pen Jams When You Use Corporate Jargon And I Can't Write My Resignation",
-    "body": "MERIDIAN's SynergyPen tracks internal messaging for buzzwords. It locks after three 'synergies' and won't uncap until you finish a mindfulness module.",
-    "cta": "Unlock My Hand",
-    "palette": "sick"
-  },
-  {
     "id": "vortex-ventures-this-pillow-records-your",
     "brand": "VORTEX VENTURES",
     "headline": "This Pillow Records Your Dreams and Sends You a Weekly Summary—Even If You Forgot to Sleep",
@@ -318,5 +310,13 @@
     "body": "Place the EchoPod on your desk; it records every low‑key comment and plays it back as soothing rain, coffee steam, or the distant hum of a printer in love.",
     "cta": "Try the hush",
     "palette": "hazard"
+  },
+  {
+    "id": "halcyon-tek-this-ambient-wall-panel-abso",
+    "brand": "HALCYON-TEK",
+    "headline": "This Ambient Wall Panel Absorbs The Uncomfortable Pauses In Your Marriage",
+    "body": "Engineered foam translates 4.2 seconds of dead silence into the faint hiss of an idling dishwasher. Backed by science.",
+    "cta": "Muffle The Room",
+    "palette": "sodium"
   }
 ]
