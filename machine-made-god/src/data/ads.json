@@ -1,13 +1,5 @@
 [
   {
-    "id": "apex-home-this-smart-mailbox-shreds-your",
-    "brand": "APEX HOME",
-    "headline": "This Smart Mailbox Shreds Your Bills If You Cry Near It And It Ruined My Credit Score",
-    "body": "It uses acoustic tear detection to automatically incinerate utility statements. Now I have no record of my debt, but the mailbox keeps asking for a hug.",
-    "cta": "Incinerate My Debt",
-    "palette": "sodium"
-  },
-  {
     "id": "meridian-dynamics-this-smart-pen-jams-wh",
     "brand": "MERIDIAN DYNAMICS",
     "headline": "This Smart Pen Jams When You Use Corporate Jargon And I Can't Write My Resignation",
@@ -318,5 +310,13 @@
     "body": "GLOMEX’s Chrono‑Cup syncs with your brain’s nostalgic flashbacks, heating the brew to the temperature you felt when you first thought about it.",
     "cta": "order now",
     "palette": "sodium"
+  },
+  {
+    "id": "nexora-nexoras-echopod-turns-your-office",
+    "brand": "NEXORA",
+    "headline": "NEXORA's EchoPod Turns Your Office Whispers into Ambient Soundscapes",
+    "body": "Place the EchoPod on your desk; it records every low‑key comment and plays it back as soothing rain, coffee steam, or the distant hum of a printer in love.",
+    "cta": "Try the hush",
+    "palette": "hazard"
   }
 ]

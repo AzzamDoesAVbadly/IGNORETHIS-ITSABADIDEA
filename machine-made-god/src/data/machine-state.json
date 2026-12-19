@@ -1,23 +1,23 @@
 {
   "providers": {
     "groq": {
-      "ok": 213,
-      "lastSuccess": "2026-12-18T18:11:13.940Z",
+      "ok": 215,
+      "lastSuccess": "2026-12-19T07:03:53.909Z",
       "fail": 31,
       "cooldownUntil": "2026-12-09T12:25:20.380Z"
     },
     "gemini": {
       "fail": 247,
-      "ok": 60,
-      "lastSuccess": "2026-12-18T18:09:38.831Z",
+      "ok": 61,
+      "lastSuccess": "2026-12-19T07:02:30.642Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 93,
+      "fail": 94,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-19T00:11:02.886Z",
+      "cooldownUntil": "2026-12-19T13:01:54.065Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 174
+      "fail": 177
     },
     "qwen": {
-      "ok": 191,
-      "lastSuccess": "2026-12-18T18:11:02.762Z",
+      "ok": 193,
+      "lastSuccess": "2026-12-19T07:03:49.889Z",
       "fail": 18
     }
   },
   "lastQuizAt": "2026-12-16T12:57:20.289Z",
   "runs": [
+    {
+      "at": "2026-12-19T07:00:06.334Z",
+      "articles": [
+        {
+          "slug": "sentientia-unveils-hearthbeat-thermostat-that-adjusts-room",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        },
+        {
+          "slug": "8-ring-light-reflections-in-a-regional-logistics-coordinators-glasses",
+          "provider": "gemini+qwen",
+          "model": "gemini-flash-latest → qwen3.7-plus"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-18T18:07:43.359Z",
       "articles": [
@@ -721,29 +744,6 @@
       "failures": [
         "article 2: every provider failed: gemini: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]; groq: means the same as /a/9-pointlessly-quantifiable-activities-no-one-should-rank-ranked/ (0.86); openrouter: rate limited; qwen: network error: The operation was aborted due to timeout; cerebras: out of credits; ollama-cloud: HTTP 402: {\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: e62fa44b-f368-448d-89e7-ccc9c7579644)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n"
       ]
-    },
-    {
-      "at": "2026-12-04T02:33:49.936Z",
-      "articles": [
-        {
-          "slug": "9-pointlessly-quantifiable-activities-no-one-should-rank-ranked",
-          "provider": "groq",
-          "model": "openai/gpt-oss-120b"
-        },
-        {
-          "slug": "town-zoning-board-unveils-fall-docket-as-three-day-festival-lineup",
-          "provider": "qwen+gemini",
-          "model": "qwen3.7-plus → gemini-flash-latest"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
     }
   ]
 }
