@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-19T17:53:35.592Z",
+    "kind": "bump",
+    "ref": "bump:d8cb95b40b",
+    "title": "your shadow has been off the clock since ten #shorts",
+    "seconds": 13,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-19T17:54:34.163Z",
+    "kind": "headline",
+    "ref": "article:hardcore-band-pauses-breakdown-for-42-minutes-while-mosh-pit",
+    "title": "Hardcore Band Pauses Breakdown For 42 Minutes While Mosh Pit Generates 16-Character P… #shorts",
+    "seconds": 22,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-19T00:51:29.451Z",
     "kind": "bump",
     "ref": "bump:38ae8900bf",
