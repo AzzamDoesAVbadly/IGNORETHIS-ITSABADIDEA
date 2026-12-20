@@ -8,17 +8,17 @@
       "lastError": "out of credits"
     },
     "gemini": {
-      "fail": 247,
-      "ok": 65,
-      "lastSuccess": "2026-12-19T17:43:35.303Z",
+      "fail": 248,
+      "ok": 66,
+      "lastSuccess": "2026-12-20T07:08:27.675Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 95,
+      "fail": 96,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-19T23:37:26.680Z",
+      "cooldownUntil": "2026-12-20T13:12:13.297Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -31,16 +31,36 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 179
+      "fail": 180
     },
     "qwen": {
-      "ok": 194,
-      "lastSuccess": "2026-12-19T17:41:48.592Z",
-      "fail": 18
+      "ok": 196,
+      "lastSuccess": "2026-12-20T07:13:14.236Z",
+      "fail": 19
     }
   },
   "lastQuizAt": "2026-12-19T17:42:34.894Z",
   "runs": [
+    {
+      "at": "2026-12-20T07:07:11.145Z",
+      "articles": [
+        {
+          "slug": "apex-travel-plaza-clarifies-that-roller-grill-kielbasas-are-not",
+          "provider": "gemini+qwen",
+          "model": "gemini-flash-latest → qwen3.7-plus"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": [
+        "article 2: every provider failed: qwen: draft: contains banned phrase \"i cannot\"; gemini: draft: contains banned phrase \"in conclusion\"; ollama-cloud: HTTP 402: {\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: 58899d70-38b7-40bd-915e-cbfafa6bf0fd)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n; openrouter: rate limited"
+      ]
+    },
     {
       "at": "2026-12-19T17:37:26.288Z",
       "articles": [
@@ -724,29 +744,6 @@
       "quiz": null,
       "extras": {
         "provider": "gemini",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-05T09:49:43.469Z",
-      "articles": [
-        {
-          "slug": "the-more-link-that-refuses-to-let-you-escape-the-post-melt",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "8-stages-of-bargaining-at-minute-75-of-a-theme-park-standby-line",
-          "provider": "qwen+gemini",
-          "model": "qwen3.7-plus → gemini-flash-latest"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
         "ticker": 4,
         "bumps": 2,
         "ads": 1

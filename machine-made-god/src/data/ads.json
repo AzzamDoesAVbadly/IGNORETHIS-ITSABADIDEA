@@ -1,13 +1,5 @@
 [
   {
-    "id": "vortex-ventures-this-pillow-records-your",
-    "brand": "VORTEX VENTURES",
-    "headline": "This Pillow Records Your Dreams and Sends You a Weekly Summary—Even If You Forgot to Sleep",
-    "body": "The EchoSleep Pillow captures every REM whisper, transcribes it into a tidy PDF, and emails it to you each Monday. Wake up to the plot twists you missed.",
-    "cta": "Get My Dream Log",
-    "palette": "sodium"
-  },
-  {
     "id": "omnivex-omnivex-echoband-promises-to-mut",
     "brand": "OMNIVEX",
     "headline": "Omnivex EchoBand promises to mute your thoughts during Zoom calls",
@@ -318,5 +310,13 @@
     "body": "Engineered foam translates 4.2 seconds of dead silence into the faint hiss of an idling dishwasher. Backed by science.",
     "cta": "Muffle The Room",
     "palette": "sodium"
+  },
+  {
+    "id": "halcyon-tek-this-smart-coaster-will-lock",
+    "brand": "HALCYON-TEK",
+    "headline": "This Smart Coaster Will Lock Your Drink If You Haven't Met Your Screen Time Goals",
+    "body": "The HALCYON-TEK HydrateBlocker syncs with your calendar to gently heat your coffee to an undrinkable 180°F whenever you schedule another useless sync.",
+    "cta": "Pre-Order My Beverage Prison",
+    "palette": "bleach"
   }
 ]
