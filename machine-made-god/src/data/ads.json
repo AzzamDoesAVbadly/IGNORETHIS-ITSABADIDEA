@@ -1,13 +1,5 @@
 [
   {
-    "id": "omnivex-omnivex-echoband-promises-to-mut",
-    "brand": "OMNIVEX",
-    "headline": "Omnivex EchoBand promises to mute your thoughts during Zoom calls",
-    "body": "The EchoBand detects brainwaves that drift toward off‑topic chatter and emits a gentle white‑noise pulse, keeping your manager blissfully unaware.",
-    "cta": "Try the Silence",
-    "palette": "sick"
-  },
-  {
     "id": "vexillon-we-tried-the-vexillon-posture-c",
     "brand": "VEXILLON",
     "headline": "We Tried The Vexillon Posture Corrector That Physically Shames You When You Slouch",
@@ -318,5 +310,13 @@
     "body": "The HALCYON-TEK HydrateBlocker syncs with your calendar to gently heat your coffee to an undrinkable 180°F whenever you schedule another useless sync.",
     "cta": "Pre-Order My Beverage Prison",
     "palette": "bleach"
+  },
+  {
+    "id": "halcyon-tek-this-desk-mat-adjusts-its-te",
+    "brand": "HALCYON‑TEK",
+    "headline": "This Desk Mat Adjusts Its Texture to Match Your Daily Mood Swings",
+    "body": "The mat senses your keystroke tempo and subtly shifts firmness, so you feel a gentle hug when emails pile up and a cool breeze when meetings drag.",
+    "cta": "try the hug",
+    "palette": "teal"
   }
 ]

@@ -1,24 +1,23 @@
 {
   "providers": {
     "groq": {
-      "ok": 216,
-      "lastSuccess": "2026-12-19T17:39:14.539Z",
+      "ok": 219,
+      "lastSuccess": "2026-12-20T17:47:43.190Z",
       "fail": 32,
-      "cooldownUntil": "2026-12-20T17:39:14.901Z",
-      "lastError": "out of credits"
+      "cooldownUntil": "2026-12-20T17:39:14.901Z"
     },
     "gemini": {
       "fail": 248,
-      "ok": 66,
-      "lastSuccess": "2026-12-20T07:08:27.675Z",
+      "ok": 67,
+      "lastSuccess": "2026-12-20T17:47:37.176Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 96,
+      "fail": 97,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-20T13:12:13.297Z",
+      "cooldownUntil": "2026-12-20T23:46:54.118Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -31,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 180
+      "fail": 182
     },
     "qwen": {
-      "ok": 196,
-      "lastSuccess": "2026-12-20T07:13:14.236Z",
+      "ok": 197,
+      "lastSuccess": "2026-12-20T17:46:53.956Z",
       "fail": 19
     }
   },
   "lastQuizAt": "2026-12-19T17:42:34.894Z",
   "runs": [
+    {
+      "at": "2026-12-20T17:45:40.967Z",
+      "articles": [
+        {
+          "slug": "review-nexora-pacemaker-locks-mute-behind-a-9-742-step-gauntlet",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "omnivex-turns-staff-into-fantasy-draft-picks-with-tuesday-morning",
+          "provider": "gemini+groq",
+          "model": "gemini-flash-latest → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-20T07:07:11.145Z",
       "articles": [
@@ -721,29 +743,6 @@
       "quiz": null,
       "extras": {
         "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-05T21:17:29.910Z",
-      "articles": [
-        {
-          "slug": "your-watch-later-queue-is-a-894-item-digital-attic-and-its-asking-for",
-          "provider": "gemini+groq",
-          "model": "gemini-flash-latest → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "meridian-dynamics-confirms-autocorrect-was-a-12-year-engineered",
-          "provider": "gemini+groq",
-          "model": "gemini-flash-latest → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "gemini",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
