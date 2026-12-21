@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-21T00:37:34.082Z",
+    "kind": "bump",
+    "ref": "bump:66b175d919",
+    "title": "you've been scrolling for 3.7 hours #shorts",
+    "seconds": 15,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-21T00:38:57.699Z",
+    "kind": "headline",
+    "ref": "article:review-nexora-pacemaker-locks-mute-behind-a-9-742-step-gauntlet",
+    "title": "Review: NEXORA PaceMaker Locks Mute Behind a 9,742‑Step Gauntlet #shorts",
+    "seconds": 22,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-20T17:57:01.683Z",
     "kind": "bump",
     "ref": "bump:51a7b89b16",
