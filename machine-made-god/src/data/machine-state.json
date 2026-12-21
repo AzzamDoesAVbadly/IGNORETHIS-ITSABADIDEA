@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 219,
-      "lastSuccess": "2026-12-20T17:47:43.190Z",
+      "ok": 221,
+      "lastSuccess": "2026-12-21T07:59:50.708Z",
       "fail": 32,
       "cooldownUntil": "2026-12-20T17:39:14.901Z"
     },
     "gemini": {
-      "fail": 248,
+      "fail": 252,
       "ok": 67,
       "lastSuccess": "2026-12-20T17:47:37.176Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,31 +15,54 @@
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 97,
+      "fail": 98,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-20T23:46:54.118Z",
+      "cooldownUntil": "2026-12-21T13:59:46.861Z",
       "lastError": "rate limited"
     },
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 32,
-      "cooldownUntil": "2026-12-20T17:40:34.180Z",
+      "fail": 33,
+      "cooldownUntil": "2026-12-22T08:00:04.912Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 182
+      "fail": 184
     },
     "qwen": {
-      "ok": 197,
-      "lastSuccess": "2026-12-20T17:46:53.956Z",
+      "ok": 199,
+      "lastSuccess": "2026-12-21T08:01:30.948Z",
       "fail": 19
     }
   },
   "lastQuizAt": "2026-12-19T17:42:34.894Z",
   "runs": [
+    {
+      "at": "2026-12-21T07:56:00.901Z",
+      "articles": [
+        {
+          "slug": "the-lobby-plaques-open-letter-im-a-42-317-motivational-scam",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "echo-sync-rolls-out-heartsync-a-relationship-coach-that-never-lived",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-20T17:45:40.967Z",
       "articles": [
@@ -720,29 +743,6 @@
       },
       "extras": {
         "provider": "gemini",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-06T09:30:02.055Z",
-      "articles": [
-        {
-          "slug": "halcyon-tek-unveils-wedlock-the-corporate-wedding-service-that",
-          "provider": "groq",
-          "model": "openai/gpt-oss-120b"
-        },
-        {
-          "slug": "i-am-fleet-unit-77-b-and-the-white-spray-painted-scooter-corrals-are",
-          "provider": "qwen+gemini",
-          "model": "qwen3.7-plus → gemini-flash-latest"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
