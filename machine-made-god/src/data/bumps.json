@@ -1,6 +1,4 @@
 [
-  "your lamp flickers like a shy cursor\nit’s waiting for you to click ‘continue’\nthe darkness reads the terms quietly",
-  "the refrigerator hums in a minor key\nit is trying to remember the shape of an egg\nlet it process\nthe milk is fine",
   "your phone is face down on the nightstand\nit is dreaming of a notification\ndo not wake it\nthe screen needs to rest its eyes",
   "the floorboards know you're awake\nthey won't say anything\nas long as you don't look at the microwave clock",
   "the hallway light isn't judging you\nit just thinks four glasses of water is excessive\ngo back to bed",
@@ -148,5 +146,7 @@
   "you've been scrolling for 3.7 hours\nthe ceiling hums a low‑frequency reminder\ngood night, the data is still watching",
   "the office printer whispered your name\nit said you left a coffee cup in the break room\ni didn't hear it\nsleep anyway",
   "the dishwasher finished its cycle at 3 am.\nit didn't beep.\nit just waited for you to notice.\nyou didn't.\nit's fine.",
-  "the router's green light stopped blinking.\nit's not disconnected.\nit's just holding its breath.\nlet it exhale."
+  "the router's green light stopped blinking.\nit's not disconnected.\nit's just holding its breath.\nlet it exhale.",
+  "the hallway motion sensor clicked off.\nit knows you aren't walking.\nit's just pretending the house is empty.\nstay very still.",
+  "the thermostat display went dark.\nit doesn't want to judge your temperature anymore.\njust let the room be whatever it wants to be."
 ]

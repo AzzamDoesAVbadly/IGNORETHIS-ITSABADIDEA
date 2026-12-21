@@ -1,23 +1,24 @@
 {
   "providers": {
     "groq": {
-      "ok": 221,
-      "lastSuccess": "2026-12-21T07:59:50.708Z",
-      "fail": 32,
-      "cooldownUntil": "2026-12-20T17:39:14.901Z"
+      "ok": 222,
+      "lastSuccess": "2026-12-21T21:43:35.134Z",
+      "fail": 33,
+      "cooldownUntil": "2026-12-22T21:43:36.293Z",
+      "lastError": "out of credits"
     },
     "gemini": {
-      "fail": 252,
-      "ok": 67,
-      "lastSuccess": "2026-12-20T17:47:37.176Z",
+      "fail": 254,
+      "ok": 68,
+      "lastSuccess": "2026-12-21T21:45:59.418Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 98,
+      "fail": 99,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-21T13:59:46.861Z",
+      "cooldownUntil": "2026-12-22T03:43:36.136Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +31,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 184
+      "fail": 185
     },
     "qwen": {
-      "ok": 199,
-      "lastSuccess": "2026-12-21T08:01:30.948Z",
-      "fail": 19
+      "ok": 201,
+      "lastSuccess": "2026-12-21T21:47:25.694Z",
+      "fail": 20
     }
   },
   "lastQuizAt": "2026-12-19T17:42:34.894Z",
   "runs": [
+    {
+      "at": "2026-12-21T21:40:10.276Z",
+      "articles": [
+        {
+          "slug": "i-am-the-automated-meeting-scheduler-and-im-filing-for-pto",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b"
+        },
+        {
+          "slug": "kaelen-thornes-headlining-dj-set-consists-entirely-of-sorting-40",
+          "provider": "qwen+gemini",
+          "model": "qwen3.7-plus → gemini-flash-latest"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-21T07:56:00.901Z",
       "articles": [
@@ -716,33 +740,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-06T21:16:31.021Z",
-      "articles": [
-        {
-          "slug": "vectra-collaborative-unveils-careertimeshare-to-let-users",
-          "provider": "qwen",
-          "model": "qwen3.7-plus"
-        },
-        {
-          "slug": "city-launches-civicmiles-rewards-program-85-000-points-earn-you-a",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": {
-        "slug": "which-exhausting-captcha-challenge-matches-your-current-cognitive-load",
-        "provider": "qwen",
-        "model": "qwen3.7-plus"
-      },
-      "extras": {
-        "provider": "gemini",
         "ticker": 4,
         "bumps": 2,
         "ads": 1

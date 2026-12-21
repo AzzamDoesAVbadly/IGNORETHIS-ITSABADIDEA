@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-ergonomic-mouse-m",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "This Ergonomic Mouse Measures Your Cursor Jerks To Calculate Your Impending Burnout",
-    "body": "Meridian Dynamics' new peripheral tracks micro-hesitations in your clicks. It doesn't just optimize your workflow; it emails your manager when you stall.",
-    "cta": "Optimize My Grip",
-    "palette": "teal"
-  },
-  {
     "id": "vexillon-this-pillow-syncs-your-dreams-w",
     "brand": "VEXILLON",
     "headline": "This Pillow Syncs Your Dreams With Your Calendar So You Never Miss a Nap",
@@ -318,5 +310,13 @@
     "body": "The OMNIVEX Bio-Sphere analyzes your stress levels. Whisper your missed deadlines into the moss. It blooms only when you feel genuinely inadequate.",
     "cta": "Nourish The Moss",
     "palette": "sick"
+  },
+  {
+    "id": "omnibind-this-smart-stapler-only-binds-d",
+    "brand": "OMNIBIND",
+    "headline": "This Smart Stapler Only Binds Documents You Actually Plan To Read Before Friday",
+    "body": "Tired of binding reports no one reads? OmniBind Pro uses biometric hesitation to jam only papers you're avoiding. Stop committing to your unread mail.",
+    "cta": "Bind My Regrets Now",
+    "palette": "crt"
   }
 ]
