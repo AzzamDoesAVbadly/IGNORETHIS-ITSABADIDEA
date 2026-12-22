@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-automated-desk-pa",
-    "brand": "Meridian Dynamics",
-    "headline": "This Automated Desk Partition Only Lowers When You Say The Right Password",
-    "body": "The Meridian Dynamics CubicleWall Pro 4000 measures your vocal stress levels. If you sound too confident, it stays locked until 5 PM.",
-    "cta": "Upgrade My Isolation",
-    "palette": "teal"
-  },
-  {
     "id": "omnivex-this-wearable-choker-stops-your-",
     "brand": "OmniVex",
     "headline": "This Wearable Choker Stops Your Sighs Before They Ruin The Vibe",
@@ -317,6 +309,14 @@
     "headline": "This Humidifier Only Releases Mist When You Remember That Thing You Said In 2018",
     "body": "Formulated with trace amounts of exhaled dread, the Sigh-Sync adds just enough moisture to the air to make your apologies feel heavy and permanent.",
     "cta": "Breathe In The Regret",
+    "palette": "bleach"
+  },
+  {
+    "id": "meridian-dynamics-this-smart-mirror-dela",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This Smart Mirror Delays Your Reflection By 4 Seconds So You Can Finally Accept It.",
+    "body": "Stop being ambushed by your face. The Meridian Dynamics Reflect+ features a configurable latency buffer, giving your ego a head start before eye contact.",
+    "cta": "Buffer My Face",
     "palette": "bleach"
   }
 ]

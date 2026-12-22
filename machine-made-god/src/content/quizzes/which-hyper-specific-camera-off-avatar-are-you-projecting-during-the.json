@@ -1,0 +1,169 @@
+{
+  "title": "Which Hyper-Specific 'Camera-Off' Avatar Are You Projecting During the Mandatory All-Hands Call?",
+  "dek": "Your camera is off, but your digital footprint tells a deeply concerning story about your current life phase.",
+  "author": "dirk-hotfix",
+  "date": "2026-12-22T19:59:48.074Z",
+  "tags": [
+    "video calls",
+    "remote work",
+    "corporate life",
+    "digital presence",
+    "screen fatigue"
+  ],
+  "trending": true,
+  "art": {
+    "motif": "crt",
+    "palette": "sick",
+    "label": "SYNC_ERR"
+  },
+  "questions": [
+    {
+      "q": "How do you initially join the mandatory weekly sync?",
+      "answers": [
+        {
+          "a": "I join exactly three seconds late so my name doesn't trigger the waiting room notification.",
+          "r": "neutral_square"
+        },
+        {
+          "a": "I join early, turn my camera on for four seconds, then claim my lighting is distracting the team.",
+          "r": "emoji_spammer"
+        },
+        {
+          "a": "I join with my camera off and immediately minimize the window behind a dense spreadsheet.",
+          "r": "active_green_dot"
+        },
+        {
+          "a": "I join, enable the heavy blur filter, and leave my mic muted until absolutely necessary.",
+          "r": "pixelated_blur"
+        }
+      ]
+    },
+    {
+      "q": "What is your physical posture during the Q3 financial review?",
+      "answers": [
+        {
+          "a": "Slouched so low my chin is resting on my collarbone, staring at a second monitor playing a documentary.",
+          "r": "active_green_dot"
+        },
+        {
+          "a": "Sitting perfectly upright, nodding at a blank wall, because I'm actually just listening to a podcast.",
+          "r": "neutral_square"
+        },
+        {
+          "a": "Hovering over the keyboard with one hand, aggressively clicking the thumbs up reaction button.",
+          "r": "emoji_spammer"
+        },
+        {
+          "a": "Lying horizontally on the floor, eating a family-sized bag of chips directly into my mouth.",
+          "r": "pixelated_blur"
+        }
+      ]
+    },
+    {
+      "q": "The project manager asks a direct question to the group. What is your digital tell?",
+      "answers": [
+        {
+          "a": "I rapidly type 'Great point!' in the chat, then immediately delete it because it sounds sycophantic.",
+          "r": "active_green_dot"
+        },
+        {
+          "a": "I stare at my own reflection in the dark bezel of my monitor and sigh.",
+          "r": "neutral_square"
+        },
+        {
+          "a": "I spam the laughing emoji exactly four times so it looks like a genuine reaction and not a bot.",
+          "r": "emoji_spammer"
+        },
+        {
+          "a": "I accidentally knock my water bottle over, but since I'm blurred, it just registers as a pixelated smudge.",
+          "r": "pixelated_blur"
+        }
+      ]
+    },
+    {
+      "q": "Someone mentions your name. How do you recover?",
+      "answers": [
+        {
+          "a": "I unmute and say, 'Sorry, you're breaking up,' even though the audio is crystal clear.",
+          "r": "pixelated_blur"
+        },
+        {
+          "a": "I unmute and say, 'I was just taking notes on that,' while my screen displays a recipe for banana bread.",
+          "r": "active_green_dot"
+        },
+        {
+          "a": "I don't react at all. If they push it, I'll just blame my internet service provider.",
+          "r": "neutral_square"
+        },
+        {
+          "a": "I immediately hit the applause emoji to drown out whatever they were about to ask me.",
+          "r": "emoji_spammer"
+        }
+      ]
+    },
+    {
+      "q": "The meeting hits the 55-minute mark. What is your exit strategy?",
+      "answers": [
+        {
+          "a": "I wait for the host to say thanks everyone and then instantly click leave to avoid small talk.",
+          "r": "neutral_square"
+        },
+        {
+          "a": "I slowly fade my mouse cursor off the screen to make it look like I stepped away for a glass of water.",
+          "r": "active_green_dot"
+        },
+        {
+          "a": "I just close the laptop lid. The sudden audio cut will signal my departure.",
+          "r": "pixelated_blur"
+        },
+        {
+          "a": "I send a flurry of waving hand emojis to the chat before hitting the red button.",
+          "r": "emoji_spammer"
+        }
+      ]
+    },
+    {
+      "q": "What is your post-call immediate action?",
+      "answers": [
+        {
+          "a": "I immediately open a new tab to research the exact model of the ergonomic chair the CEO was using.",
+          "r": "active_green_dot"
+        },
+        {
+          "a": "I stare at the ceiling for exactly four minutes before starting my actual work.",
+          "r": "neutral_square"
+        },
+        {
+          "a": "I check the chat log to see if anyone used the word synergy so I can roll my eyes.",
+          "r": "emoji_spammer"
+        },
+        {
+          "a": "I realize my mic was actually on the entire time and I have been humming to myself.",
+          "r": "pixelated_blur"
+        }
+      ]
+    }
+  ],
+  "results": {
+    "neutral_square": {
+      "title": "The Aggressively Neutral Black Square",
+      "body": "You treat the video call like a hostage situation where your only demand is to be left entirely alone. You join exactly on time, keep your camera off, and project the energy of a dial tone. You aren't actively rebelling; you've just achieved a state of pure, frictionless disengagement. Your coworkers assume you're deeply focused on a complex spreadsheet, when in reality, you are staring at a water stain on the ceiling and mentally cataloging your pantry. You are a ghost in the machine, and your silence is your brand.",
+      "share": "I'm not ignoring the sync, I'm just aggressively conserving my bandwidth for actual work."
+    },
+    "active_green_dot": {
+      "title": "The Suspiciously Active Green Dot",
+      "body": "Your camera is off, but your digital footprint is deafening. You are a creature of pure, anxious kinetic energy, desperately moving your mouse every fourteen seconds to keep your status green. You're definitely not listening to the quarterly projections; you're watching a video essay about a sunken cruise ship while aggressively highlighting a PDF you downloaded in 2019. You project the illusion of hyper-vigilance. Everyone thinks you're taking meticulous notes, but you're actually just terrified of the idle timeout.",
+      "share": "My mouse is moving every 12 seconds because I refuse to let the idle timeout win."
+    },
+    "pixelated_blur": {
+      "title": "The 'Connection Unstable' Pixelated Blur",
+      "body": "You have weaponized the background blur so heavily that you look like a smudge on a camera lens. This is your fortress. From within this fuzzy, low-resolution shield, you are free to eat a family-sized bag of pita chips, pick your teeth, or just lie horizontally on the carpet. When someone asks you a question, you blame your ISP, mute yourself, and wait for the topic to change. You are physically present, digitally opaque, and entirely unreachable.",
+      "share": "I'm not eating family-sized pita chips on the call, my ISP is just having a really bad day."
+    },
+    "emoji_spammer": {
+      "title": "The Phantom 'Reaction' Emoji Spammer",
+      "body": "You never turn your camera on, but your presence is felt through a relentless barrage of digital applause. You are the first to click thumbs up when the CEO makes a mediocre joke, and you spam the laughing face to cover up the sound of you crunching on ice. You overcompensate for your physical absence by being the most emotionally reactive person in the virtual room. Your coworkers don't know what you look like today, but they know you are absolutely thrilled about the new deliverables.",
+      "share": "I'm clapping for this agenda because my camera is off and I need you to know I'm thrilled."
+    }
+  }
+}
