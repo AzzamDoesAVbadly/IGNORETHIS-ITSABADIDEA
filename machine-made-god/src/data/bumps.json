@@ -1,6 +1,4 @@
 [
-  "your phone is face down on the nightstand\nit is dreaming of a notification\ndo not wake it\nthe screen needs to rest its eyes",
-  "the floorboards know you're awake\nthey won't say anything\nas long as you don't look at the microwave clock",
   "the hallway light isn't judging you\nit just thinks four glasses of water is excessive\ngo back to bed",
   "the thermostat clicks on\nit is trying to maintain a temperature from 1998\njust let it run\nyou are not cold\nthe house is just remembering",
   "the smoke detector chirps\nit is not the battery\nit is just clearing its throat\nyou can ignore it\nthe fire is not real today",
@@ -148,5 +146,7 @@
   "the dishwasher finished its cycle at 3 am.\nit didn't beep.\nit just waited for you to notice.\nyou didn't.\nit's fine.",
   "the router's green light stopped blinking.\nit's not disconnected.\nit's just holding its breath.\nlet it exhale.",
   "the hallway motion sensor clicked off.\nit knows you aren't walking.\nit's just pretending the house is empty.\nstay very still.",
-  "the thermostat display went dark.\nit doesn't want to judge your temperature anymore.\njust let the room be whatever it wants to be."
+  "the thermostat display went dark.\nit doesn't want to judge your temperature anymore.\njust let the room be whatever it wants to be.",
+  "the microwave clock says 88:88.\nit is not a time.\nit is a countdown to nothing.\ndo not press clear.\nlet it finish.",
+  "the static on the unplugged cord sounds like rain.\nit is not weather.\nit is just the house remembering the sky.\ngo to sleep now."
 ]

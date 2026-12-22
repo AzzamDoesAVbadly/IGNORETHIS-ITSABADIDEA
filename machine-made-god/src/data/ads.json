@@ -1,13 +1,5 @@
 [
   {
-    "id": "vexillon-this-pillow-syncs-your-dreams-w",
-    "brand": "VEXILLON",
-    "headline": "This Pillow Syncs Your Dreams With Your Calendar So You Never Miss a Nap",
-    "body": "VEXILLON's SleepSync Pillow tracks REM cycles and nudges your agenda, waking you exactly when the next meeting starts. Comfort meets corporate compliance.",
-    "cta": "Sync My Sleep",
-    "palette": "teal"
-  },
-  {
     "id": "meridian-dynamics-this-automated-desk-pa",
     "brand": "Meridian Dynamics",
     "headline": "This Automated Desk Partition Only Lowers When You Say The Right Password",
@@ -318,5 +310,13 @@
     "body": "Tired of binding reports no one reads? OmniBind Pro uses biometric hesitation to jam only papers you're avoiding. Stop committing to your unread mail.",
     "cta": "Bind My Regrets Now",
     "palette": "crt"
+  },
+  {
+    "id": "meridian-dynamics-this-humidifier-only-r",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This Humidifier Only Releases Mist When You Remember That Thing You Said In 2018",
+    "body": "Formulated with trace amounts of exhaled dread, the Sigh-Sync adds just enough moisture to the air to make your apologies feel heavy and permanent.",
+    "cta": "Breathe In The Regret",
+    "palette": "bleach"
   }
 ]
