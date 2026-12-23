@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-23T01:37:06.622Z",
+    "kind": "bump",
+    "ref": "bump:693b0b01e1",
+    "title": "the floorboards just settled #shorts",
+    "seconds": 12,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-23T01:38:14.910Z",
+    "kind": "headline",
+    "ref": "article:review-velvet-core-dreamweave-pillow-wont-deflate-until-you-accept",
+    "title": "Review: VELVET CORE DreamWeave Pillow Won’t Deflate Until You Accept Necessary Cookies #shorts",
+    "seconds": 23,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-22T20:12:33.784Z",
     "kind": "bump",
     "ref": "bump:7b22b0beda",
