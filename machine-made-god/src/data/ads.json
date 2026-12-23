@@ -1,13 +1,5 @@
 [
   {
-    "id": "omnivex-this-wearable-choker-stops-your-",
-    "brand": "OmniVex",
-    "headline": "This Wearable Choker Stops Your Sighs Before They Ruin The Vibe",
-    "body": "OmniVex Sigh-Catcher gently inflates to compress your larynx when your lungs prepare for a heavy exhale. Keep your frustration safely trapped inside you.",
-    "cta": "Trap My Breath",
-    "palette": "sodium"
-  },
-  {
     "id": "viralux-this-desk-lamp-adjusts-its-brigh",
     "brand": "VIRALUX",
     "headline": "This Desk Lamp Adjusts Its Brightness Based on Your Unread Email Count",
@@ -318,5 +310,13 @@
     "body": "Stop being ambushed by your face. The Meridian Dynamics Reflect+ features a configurable latency buffer, giving your ego a head start before eye contact.",
     "cta": "Buffer My Face",
     "palette": "bleach"
+  },
+  {
+    "id": "aura-dyne-this-posture-pillow-refuses-to",
+    "brand": "AURA-DYNE",
+    "headline": "This Posture Pillow Refuses to Let You Sleep Until You Forgive Your Father",
+    "body": "The Somni-Spine tracks jaw tension using memory-foam guilt tech. It won't decompress your neck until you finally write the apology letter you're avoiding.",
+    "cta": "FORGIVE AND SLEEP NOW",
+    "palette": "sick"
   }
 ]

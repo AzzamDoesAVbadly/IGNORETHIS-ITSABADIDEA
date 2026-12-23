@@ -1,6 +1,4 @@
 [
-  "the smoke detector chirps\nit is not the battery\nit is just clearing its throat\nyou can ignore it\nthe fire is not real today",
-  "the dishwasher finishes its cycle\nit sits in the dark holding one clean fork\nwaiting for you to open the door\nlet it rest its heavy plastic racks",
   "the washing machine stops spinning\nit is holding your work shirts in a dark, wet loop\nit does not know how to let go\njust leave them until morning",
   "the router blinks in the hallway\nit is counting the seconds since you last checked your balance\ngo to sleep\nthe numbers will not change in the dark",
   "the smart speaker pulses faintly blue\nit heard you sigh and is drafting a sympathy playlist\njust close your eyes\nit will play the sad acoustic songs now",
@@ -148,5 +146,7 @@
   "the microwave clock says 88:88.\nit is not a time.\nit is a countdown to nothing.\ndo not press clear.\nlet it finish.",
   "the static on the unplugged cord sounds like rain.\nit is not weather.\nit is just the house remembering the sky.\ngo to sleep now.",
   "the cable box fan is working too hard.\nit is trying to cool down a memory of a show you didn't watch.\nunplug it.\nlet it forget.",
-  "the floorboards just settled.\nit was not your weight.\nit was the house adjusting to the fact that you are still awake.\njust lie there."
+  "the floorboards just settled.\nit was not your weight.\nit was the house adjusting to the fact that you are still awake.\njust lie there.",
+  "the refrigerator compressor just clicked off.\nit’s not broken.\nit’s just giving you a moment to hear your own thoughts.\nplease don't use this time.",
+  "the smoke detector chirped once.\nit isn't low on battery.\nit is just checking if you are still breathing.\nyou are.\ngo back to sleep."
 ]

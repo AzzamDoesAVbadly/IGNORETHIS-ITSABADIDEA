@@ -1,14 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 222,
-      "lastSuccess": "2026-12-21T21:43:35.134Z",
-      "fail": 33,
-      "cooldownUntil": "2026-12-22T21:43:36.293Z",
-      "lastError": "out of credits"
+      "ok": 224,
+      "lastSuccess": "2026-12-23T07:58:36.332Z",
+      "fail": 34,
+      "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
-      "fail": 262,
+      "fail": 265,
       "ok": 70,
       "lastSuccess": "2026-12-22T19:59:47.325Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -16,9 +15,9 @@
     "openrouter": {
       "ok": 4,
       "lastSuccess": "2026-10-19T13:34:54.892Z",
-      "fail": 101,
+      "fail": 102,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-23T01:54:48.371Z",
+      "cooldownUntil": "2026-12-23T13:57:10.182Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -31,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 194
+      "fail": 195
     },
     "qwen": {
-      "ok": 208,
-      "lastSuccess": "2026-12-22T20:02:33.820Z",
+      "ok": 211,
+      "lastSuccess": "2026-12-23T08:01:27.819Z",
       "fail": 20
     }
   },
   "lastQuizAt": "2026-12-22T20:01:29.280Z",
   "runs": [
+    {
+      "at": "2026-12-23T07:53:45.779Z",
+      "articles": [
+        {
+          "slug": "wellness-vendors-deep-focus-drone-puts-43-mid-level-employees-into",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        },
+        {
+          "slug": "vermicast-records-unveils-q3-rot-cycle-14-000-gallon-compost-tank-to",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-22T19:54:48.074Z",
       "articles": [
@@ -721,29 +743,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-08T12:23:56.000Z",
-      "articles": [
-        {
-          "slug": "review-meridian-dynamics-standby-smart-doormat-turns-my-hallway-into",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "vanguard-horizon-acquires-exclusive-rights-to-412-leased-laser",
-          "provider": "qwen+qwen",
-          "model": "qwen3.7-plus → qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "gemini",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
