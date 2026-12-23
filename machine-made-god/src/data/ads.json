@@ -1,13 +1,5 @@
 [
   {
-    "id": "viralux-this-desk-lamp-adjusts-its-brigh",
-    "brand": "VIRALUX",
-    "headline": "This Desk Lamp Adjusts Its Brightness Based on Your Unread Email Count",
-    "body": "VIRALUX's AmbientFlux lamp glows brighter with each new message, dimming only when you finally archive. It’s the only light that judges your inbox.",
-    "cta": "Get Your Lamp",
-    "palette": "sodium"
-  },
-  {
     "id": "vexilium-this-desk-pad-tracks-every-sigh",
     "brand": "VEXILIUM",
     "headline": "This desk pad tracks every sigh you make and trades them on a secret market",
@@ -318,5 +310,13 @@
     "body": "The Somni-Spine tracks jaw tension using memory-foam guilt tech. It won't decompress your neck until you finally write the apology letter you're avoiding.",
     "cta": "FORGIVE AND SLEEP NOW",
     "palette": "sick"
+  },
+  {
+    "id": "viralink-this-desk-lamp-adjusts-its-brig",
+    "brand": "VIRALINK",
+    "headline": "This Desk Lamp Adjusts Its Brightness to Match Your Inner Monologue",
+    "body": "VIRALINK's new lamp reads your recent search history and dims when you browse existential crisis forums, brightening only for cat videos.",
+    "cta": "Adjust Mood",
+    "palette": "teal"
   }
 ]
