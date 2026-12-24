@@ -1,13 +1,5 @@
 [
   {
-    "id": "vexilon-vexilon-sleepsync-pillow-promise",
-    "brand": "VEXILON",
-    "headline": "VEXILON SleepSync Pillow Promises to Log Your Dreams and Schedule Your Meetings",
-    "body": "the pillow records each REM cycle, cross‑references calendar invites, and emails you a concise agenda for the next nap. no dream left unmanaged.",
-    "cta": "sync your snooze",
-    "palette": "sodium"
-  },
-  {
     "id": "viridium-this-desk-organizer-says-no-to-",
     "brand": "VIRIDIUM",
     "headline": "This Desk Organizer Says 'No' to Your Clutter Before You Even Notice It",
@@ -318,5 +310,13 @@
     "body": "HALCYON-TEK's LuminaShades detect your phone's proximity and tilt their vanes to block the sun every time you leave a text on read for over four hours.",
     "cta": "Read It Now",
     "palette": "sodium"
+  },
+  {
+    "id": "nexora-nexoras-quantum-desk-mat-predicts",
+    "brand": "NEXORA",
+    "headline": "NEXORA's Quantum Desk Mat Predicts Your Next Coffee Spill Before It Happens",
+    "body": "The mat uses ambient pressure sensors to sense a wobble in your mug, flashing a soft teal glow that warns you to steady your hand before gravity wins.",
+    "cta": "Get Your Warning Mat",
+    "palette": "teal"
   }
 ]
