@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-24T01:44:28.374Z",
+    "kind": "bump",
+    "ref": "bump:56c4e3d782",
+    "title": "if the ceiling whispers, listen #shorts",
+    "seconds": 11,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-24T01:45:38.130Z",
+    "kind": "headline",
+    "ref": "article:voxpulse-deploys-echoloop-mandatory-ai-generated-self-apology-emails",
+    "title": "VoxPulse Deploys ‘EchoLoop’: Mandatory AI-Generated Self-Apology Emails For All Staff… #shorts",
+    "seconds": 24,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-23T19:48:20.048Z",
     "kind": "bump",
     "ref": "bump:a6e03c11e6",
