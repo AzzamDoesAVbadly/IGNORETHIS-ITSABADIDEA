@@ -1,13 +1,5 @@
 [
   {
-    "id": "vexilium-this-desk-pad-tracks-every-sigh",
-    "brand": "VEXILIUM",
-    "headline": "This desk pad tracks every sigh you make and trades them on a secret market",
-    "body": "Vexilium's SighSync™ turns each exhale into tradable credits, depositing them into your personal burnout account. No effort, just breathing.",
-    "cta": "Start trading sighs",
-    "palette": "hazard"
-  },
-  {
     "id": "vexilon-vexilon-sleepsync-pillow-promise",
     "brand": "VEXILON",
     "headline": "VEXILON SleepSync Pillow Promises to Log Your Dreams and Schedule Your Meetings",
@@ -318,5 +310,13 @@
     "body": "VIRALINK's new lamp reads your recent search history and dims when you browse existential crisis forums, brightening only for cat videos.",
     "cta": "Adjust Mood",
     "palette": "teal"
+  },
+  {
+    "id": "halcyon-tek-these-smart-blinds-only-adju",
+    "brand": "HALCYON-TEK",
+    "headline": "These Smart Blinds Only Adjust Their Slats When You Ignore A Text Message",
+    "body": "HALCYON-TEK's LuminaShades detect your phone's proximity and tilt their vanes to block the sun every time you leave a text on read for over four hours.",
+    "cta": "Read It Now",
+    "palette": "sodium"
   }
 ]
