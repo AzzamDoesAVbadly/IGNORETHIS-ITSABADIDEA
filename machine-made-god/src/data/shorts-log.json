@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-24T19:44:01.678Z",
+    "kind": "bump",
+    "ref": "bump:f4601cbb79",
+    "title": "the night screen flickers like a shy firefly #shorts",
+    "seconds": 15,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-24T19:44:48.697Z",
+    "kind": "headline",
+    "ref": "article:open-letter-from-the-snooze-button-after-your-14th-nine-minute",
+    "title": "Open Letter from the Snooze Button After Your 14th Nine‑Minute Extension #shorts",
+    "seconds": 19,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-24T01:44:28.374Z",
     "kind": "bump",
     "ref": "bump:56c4e3d782",
