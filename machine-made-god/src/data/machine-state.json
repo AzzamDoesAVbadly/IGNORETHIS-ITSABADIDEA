@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 233,
-      "lastSuccess": "2026-12-25T08:11:19.121Z",
+      "ok": 236,
+      "lastSuccess": "2026-12-25T19:28:55.965Z",
       "fail": 35,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
-      "fail": 270,
+      "fail": 273,
       "ok": 72,
       "lastSuccess": "2026-12-24T19:32:14.223Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,9 +15,9 @@
     "openrouter": {
       "ok": 5,
       "lastSuccess": "2026-12-25T08:09:24.732Z",
-      "fail": 106,
+      "fail": 107,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-25T14:11:14.468Z",
+      "cooldownUntil": "2026-12-26T01:22:43.245Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 202
+      "fail": 206
     },
     "qwen": {
-      "ok": 218,
-      "lastSuccess": "2026-12-25T08:11:01.819Z",
-      "fail": 20
+      "ok": 220,
+      "lastSuccess": "2026-12-25T19:26:48.525Z",
+      "fail": 21
     }
   },
   "lastQuizAt": "2026-12-22T20:01:29.280Z",
   "runs": [
+    {
+      "at": "2026-12-25T19:19:24.189Z",
+      "articles": [
+        {
+          "slug": "actress-lena-marquez-launches-sighstream-a-tiered-subscription",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        },
+        {
+          "slug": "kinetic-transit-launches-carpool-clarity-45-minutes-of-forced-eye",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-25T08:09:00.882Z",
       "articles": [
@@ -716,29 +739,6 @@
       "quiz": null,
       "extras": {
         "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-11T06:36:00.672Z",
-      "articles": [
-        {
-          "slug": "briarwood-residents-must-submit-27-page-form-for-any-social",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        },
-        {
-          "slug": "10-arm-positions-for-catching-a-falling-coworker-ranked-by-orthopedic",
-          "provider": "qwen+gemini",
-          "model": "qwen3.7-plus → gemini-flash-latest"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "gemini",
         "ticker": 4,
         "bumps": 2,
         "ads": 1

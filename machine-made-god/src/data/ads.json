@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-thermal-blanket-o",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "This Thermal Blanket Only Warms Up When It Senses You Reconsidering Your Career",
-    "body": "Meridian's micro-coil weave monitors resting guilt in real time. Features three heat settings: 'Resignation', 'Quiet Sob', and 'LinkedIn Refresh'.",
-    "cta": "Claim Your Comfort Slumber",
-    "palette": "sodium"
-  },
-  {
     "id": "vexilon-this-posture-pod-shames-you-into",
     "brand": "VEXILON",
     "headline": "This Posture Pod Shames You Into Sitting Like a Spreadsheet",
@@ -318,5 +310,13 @@
     "body": "The pod reads your subconscious sighs and releases a mist that tastes like the last thing you wanted to forget.",
     "cta": "try the pod",
     "palette": "sick"
+  },
+  {
+    "id": "meridian-dynamics-the-desk-mat-that-send",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "The Desk Mat That Sends You a Gentle Vibration When Your Pen Runs Out of Ink",
+    "body": "Embedded with micro‑sensors, the mat detects ink pressure loss and buzzes just enough to remind you before the page goes blank, saving you from awkward pauses.",
+    "cta": "Order the Vibe",
+    "palette": "bleach"
   }
 ]
