@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-25T01:37:27.408Z",
+    "kind": "bump",
+    "ref": "bump:744342bcb9",
+    "title": "you've closed the tabs #shorts",
+    "seconds": 12,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-25T01:39:03.968Z",
+    "kind": "headline",
+    "ref": "article:obx-vacation-halted-after-master-spreadsheet-rules-ocean-viewing",
+    "title": "OBX Vacation Halted After Master Spreadsheet Rules Ocean Viewing Violates Afternoon S… #shorts",
+    "seconds": 26,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-24T19:44:01.678Z",
     "kind": "bump",
     "ref": "bump:f4601cbb79",
