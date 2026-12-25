@@ -1,13 +1,5 @@
 [
   {
-    "id": "viridium-this-desk-organizer-says-no-to-",
-    "brand": "VIRIDIUM",
-    "headline": "This Desk Organizer Says 'No' to Your Clutter Before You Even Notice It",
-    "body": "Viridium's silent tray detects stray pens, redirects them into a virtual inbox, and whispers a polite reminder when you reach your 5‑item limit.",
-    "cta": "order now",
-    "palette": "teal"
-  },
-  {
     "id": "meridian-dynamics-this-thermal-blanket-o",
     "brand": "MERIDIAN DYNAMICS",
     "headline": "This Thermal Blanket Only Warms Up When It Senses You Reconsidering Your Career",
@@ -318,5 +310,13 @@
     "body": "The mat uses ambient pressure sensors to sense a wobble in your mug, flashing a soft teal glow that warns you to steady your hand before gravity wins.",
     "cta": "Get Your Warning Mat",
     "palette": "teal"
+  },
+  {
+    "id": "omnivex-this-omnivex-sleep-pod-adjusts-i",
+    "brand": "OMNIVEX",
+    "headline": "This Omnivex Sleep Pod Adjusts Its Humidity Based on Your Unspoken Regrets",
+    "body": "The pod reads your subconscious sighs and releases a mist that tastes like the last thing you wanted to forget.",
+    "cta": "try the pod",
+    "palette": "sick"
   }
 ]
