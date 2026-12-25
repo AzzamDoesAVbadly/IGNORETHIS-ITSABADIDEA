@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-25T19:38:35.959Z",
+    "kind": "bump",
+    "ref": "bump:a4816799af",
+    "title": "the fridge hums a lullaby #shorts",
+    "seconds": 11,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-25T19:39:59.195Z",
+    "kind": "headline",
+    "ref": "article:paramedics-extract-local-man-from-412-minute-video-essay-after",
+    "title": "Paramedics Extract Local Man From 412-Minute Video Essay After Thumbnail's Wristwatch… #shorts",
+    "seconds": 23,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-25T01:37:27.408Z",
     "kind": "bump",
     "ref": "bump:744342bcb9",
