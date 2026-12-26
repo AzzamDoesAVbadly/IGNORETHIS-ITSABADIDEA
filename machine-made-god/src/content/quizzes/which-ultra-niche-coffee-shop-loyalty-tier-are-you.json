@@ -1,0 +1,168 @@
+{
+  "title": "Which Ultra‑Niche Coffee‑Shop Loyalty Tier Are You?",
+  "dek": "Take this quiz to discover whether you’re the Wi‑Fi freeloader, the latte librarian, the cold‑brew analyst, or the triple‑shot power‑user of your favorite café’s app.",
+  "author": "dirk-hotfix",
+  "date": "2026-12-26T18:09:43.665Z",
+  "tags": [
+    "quiz",
+    "coffee",
+    "culture",
+    "satire"
+  ],
+  "trending": true,
+  "art": {
+    "motif": "badge",
+    "palette": "teal",
+    "label": "Coffee Tier"
+  },
+  "questions": [
+    {
+      "q": "When the coffee shop asks for your phone number, you:",
+      "answers": [
+        {
+          "a": "Skip it, you’re just here for free Wi‑Fi.",
+          "r": "freeloader"
+        },
+        {
+          "a": "Enter it carefully, you want to earn the next stamp.",
+          "r": "librarian"
+        },
+        {
+          "a": "Input it and immediately export the data to your spreadsheet.",
+          "r": "analyst"
+        },
+        {
+          "a": "Enter it, set a reminder to order before the next loyalty tier unlocks.",
+          "r": "poweruser"
+        }
+      ]
+    },
+    {
+      "q": "Your go‑to drink order looks like:",
+      "answers": [
+        {
+          "a": "Water with a splash of lemon – you’re here for the outlet.",
+          "r": "freeloader"
+        },
+        {
+          "a": "A vanilla latte with exactly 12% milk foam, because you track foam ratios.",
+          "r": "librarian"
+        },
+        {
+          "a": "A cold brew with a dash of oat milk, logged with temperature and caffeine mg.",
+          "r": "analyst"
+        },
+        {
+          "a": "A triple‑shot espresso, extra hot, with a custom QR code on the cup.",
+          "r": "poweruser"
+        }
+      ]
+    },
+    {
+      "q": "How do you react when the app shows a ‘new reward’ pop‑up?",
+      "answers": [
+        {
+          "a": "Ignore it; you’re just waiting for the free Wi‑Fi password.",
+          "r": "freeloader"
+        },
+        {
+          "a": "Read the fine print and note the required number of visits.",
+          "r": "librarian"
+        },
+        {
+          "a": "Analyze the reward’s ROI and adjust your visit schedule.",
+          "r": "analyst"
+        },
+        {
+          "a": "Plan a micro‑campaign to hit the reward a week early.",
+          "r": "poweruser"
+        }
+      ]
+    },
+    {
+      "q": "Your preferred method of paying for coffee is:",
+      "answers": [
+        {
+          "a": "Cash, because you never want the app to track you.",
+          "r": "freeloader"
+        },
+        {
+          "a": "Store credit card, to accumulate points automatically.",
+          "r": "librarian"
+        },
+        {
+          "a": "Corporate expense card, with itemized receipt attached to a spreadsheet.",
+          "r": "analyst"
+        },
+        {
+          "a": "Pre‑loaded app balance with auto‑top‑up when below $5.",
+          "r": "poweruser"
+        }
+      ]
+    },
+    {
+      "q": "When a barista asks for your name for the order, you:",
+      "answers": [
+        {
+          "a": "Give a nickname like ‘Wi‑Fi’ and hope they forget it.",
+          "r": "freeloader"
+        },
+        {
+          "a": "Give your full legal name for record‑keeping.",
+          "r": "librarian"
+        },
+        {
+          "a": "Give a code name you’ve logged in your customer database.",
+          "r": "analyst"
+        },
+        {
+          "a": "Give a name that includes your loyalty tier and a QR code.",
+          "r": "poweruser"
+        }
+      ]
+    },
+    {
+      "q": "Your reaction to the coffee shop’s new “silent hours” policy:",
+      "answers": [
+        {
+          "a": "Enjoy the quiet to nap on the couch.",
+          "r": "freeloader"
+        },
+        {
+          "a": "Schedule your visits around it to maximize stamp collection.",
+          "r": "librarian"
+        },
+        {
+          "a": "Run a regression on foot traffic vs. silent hours to optimize your timing.",
+          "r": "analyst"
+        },
+        {
+          "a": "Create a personal alarm that nudges you to order before silence starts.",
+          "r": "poweruser"
+        }
+      ]
+    }
+  ],
+  "results": {
+    "freeloader": {
+      "title": "Free‑Wi‑Fi Freeloader (Level 0)",
+      "body": "You treat the coffee shop like a public library’s Wi‑Fi zone. Your loyalty app sits untouched, your name is a vague ‘Wi‑Fi’, and you’re more interested in power outlets than espresso art. You’ll sit for hours, sipping cheap drip while scrolling endless memes, and you’ll only notice a new reward when it flashes in the corner of the screen. Your coffee budget is essentially zero, and you’ve mastered the art of looking busy while doing nothing.",
+      "share": "I’m the free‑Wi‑Fi freeloader who lives off outlet power and zero stamps."
+    },
+    "librarian": {
+      "title": "Latte Loyalty Librarian (Level 1)",
+      "body": "You meticulously collect every digital stamp, noting the exact date, time, and foam thickness of each latte. Your phone’s loyalty app is organized into folders named after coffee origins, and you’ve memorized the exact number of visits needed for the next free pastry. You politely correct baristas on the proper pronunciation of “cappuccino” and keep a spreadsheet of reward expiration dates. Your coffee habit feels like a well‑curated archive, and you take pride in your growing “brew‑bibliography.”",
+      "share": "I’m the latte loyalty librarian, cataloguing foam and freebies like a pro."
+    },
+    "analyst": {
+      "title": "Cold Brew Data Analyst (Level 2)",
+      "body": "You treat your caffeine intake like a KPI. Every order is logged with temperature, caffeine milligrams, and cost per milligram, then fed into a pivot table you update nightly. You calculate the ROI of each coffee, adjusting your visit frequency to maximize reward efficiency. When a new loyalty tier launches, you run a regression to predict the optimal purchase schedule. Your coffee shop app is practically a business intelligence dashboard, and you’ve convinced yourself that your coffee habit is a data‑driven performance optimization.",
+      "share": "I’m the cold brew data analyst, turning coffee into spreadsheets."
+    },
+    "poweruser": {
+      "title": "Triple‑Shot Power‑User (Level 3)",
+      "body": "You’re the kind of customer who has a custom QR code on every cup, an auto‑top‑up set to trigger at $4.23, and a notification that pings you the moment a new tier is within reach. You schedule your visits down to the minute, coordinate with barista shift changes, and have a spreadsheet that predicts exactly when you’ll unlock the next free drink. You’ve even drafted a proposal to the coffee shop to integrate your loyalty algorithm into their POS. Your caffeine regimen is a high‑octane, gamified experience you dominate.",
+      "share": "I’m the triple‑shot power‑user, gamifying every espresso."
+    }
+  }
+}

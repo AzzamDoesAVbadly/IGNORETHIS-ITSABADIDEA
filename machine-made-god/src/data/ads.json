@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-commuter-mug-sile",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "This Commuter Mug Silently Absorbs Workplace Resentment Before It Reaches Your Teeth",
-    "body": "Patented ceramic baffles neutralize 94% of unsaid meeting rebuttals before 10 AM. Fits standard cupholders.",
-    "cta": "Muffle My Mornings",
-    "palette": "sodium"
-  },
-  {
     "id": "nexora-this-smart-trash-can-refuses-to-o",
     "brand": "NEXORA",
     "headline": "This Smart Trash Can Refuses To Open Until You Praise Your Immediate Supervisor",
@@ -318,5 +310,13 @@
     "body": "OMNIVEX's new Hydration Sentinel coaster uses biometric grip sensors to prevent you from sipping until you've completed your mandatory wellness webinar.",
     "cta": "Sync My Thirst",
     "palette": "teal"
+  },
+  {
+    "id": "halcyon-tek-this-halcyon-tek-desk-pad-pr",
+    "brand": "HALCYON-TEK",
+    "headline": "This Halcyon-TEK Desk Pad Predicts Your Next Coffee Spill Before It Happens",
+    "body": "Engineered with micro‑gravity sensors, this mat flashes a neon warning when your mug tilts beyond 3°. Avoid caffeine casualties and keep the office floor dry.",
+    "cta": "Get the Mat",
+    "palette": "hazard"
   }
 ]

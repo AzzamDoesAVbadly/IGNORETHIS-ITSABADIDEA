@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 238,
-      "lastSuccess": "2026-12-26T07:56:21.486Z",
+      "ok": 241,
+      "lastSuccess": "2026-12-26T18:09:59.627Z",
       "fail": 36,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
-      "fail": 277,
+      "fail": 278,
       "ok": 72,
       "lastSuccess": "2026-12-24T19:32:14.223Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,31 +15,58 @@
     "openrouter": {
       "ok": 5,
       "lastSuccess": "2026-12-25T08:09:24.732Z",
-      "fail": 108,
+      "fail": 109,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-26T13:56:18.354Z",
+      "cooldownUntil": "2026-12-27T00:06:16.213Z",
       "lastError": "rate limited"
     },
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 36,
-      "cooldownUntil": "2026-12-26T08:09:27.218Z",
+      "fail": 37,
+      "cooldownUntil": "2026-12-27T18:08:23.481Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 208
+      "fail": 211
     },
     "qwen": {
-      "ok": 223,
-      "lastSuccess": "2026-12-26T08:01:08.351Z",
-      "fail": 22
+      "ok": 225,
+      "lastSuccess": "2026-12-26T18:09:51.398Z",
+      "fail": 23
     }
   },
-  "lastQuizAt": "2026-12-22T20:01:29.280Z",
+  "lastQuizAt": "2026-12-26T18:09:56.482Z",
   "runs": [
+    {
+      "at": "2026-12-26T18:04:43.665Z",
+      "articles": [
+        {
+          "slug": "aetheris-systems-launches-project-rooted-pairing-employees-with-ficus",
+          "provider": "qwen",
+          "model": "qwen3.7-plus"
+        },
+        {
+          "slug": "city-council-subpoenas-streetlights-for-harvesting-residents-dreams",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        }
+      ],
+      "quiz": {
+        "slug": "which-ultra-niche-coffee-shop-loyalty-tier-are-you",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      },
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-26T07:50:24.961Z",
       "articles": [
@@ -718,29 +745,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-12T06:32:59.797Z",
-      "articles": [
-        {
-          "slug": "8-levels-of-the-cold-plunge-ranked-by-how-fast-you-say-yes-to-anything",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "i-am-index-card-3-in-the-best-mans-pocket-and-i-am-begging-you-to",
-          "provider": "gemini+qwen",
-          "model": "gemini-flash-latest → qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "gemini",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
