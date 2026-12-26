@@ -1,13 +1,5 @@
 [
   {
-    "id": "vexilon-this-posture-pod-shames-you-into",
-    "brand": "VEXILON",
-    "headline": "This Posture Pod Shames You Into Sitting Like a Spreadsheet",
-    "body": "The VEXILON Posture Pod monitors every slouch, emits a low‑tone reprimand, and logs each correction to your personal productivity chart.",
-    "cta": "Get Shamed Now",
-    "palette": "sodium"
-  },
-  {
     "id": "meridian-dynamics-this-commuter-mug-sile",
     "brand": "MERIDIAN DYNAMICS",
     "headline": "This Commuter Mug Silently Absorbs Workplace Resentment Before It Reaches Your Teeth",
@@ -318,5 +310,13 @@
     "body": "Embedded with micro‑sensors, the mat detects ink pressure loss and buzzes just enough to remind you before the page goes blank, saving you from awkward pauses.",
     "cta": "Order the Vibe",
     "palette": "bleach"
+  },
+  {
+    "id": "omnivex-this-smart-coaster-will-lock-you",
+    "brand": "OMNIVEX",
+    "headline": "This Smart Coaster Will Lock Your Drink If Your Hydration Metrics Fall Out Of Alignment",
+    "body": "OMNIVEX's new Hydration Sentinel coaster uses biometric grip sensors to prevent you from sipping until you've completed your mandatory wellness webinar.",
+    "cta": "Sync My Thirst",
+    "palette": "teal"
   }
 ]

@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 236,
-      "lastSuccess": "2026-12-25T19:28:55.965Z",
-      "fail": 35,
+      "ok": 238,
+      "lastSuccess": "2026-12-26T07:56:21.486Z",
+      "fail": 36,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
-      "fail": 273,
+      "fail": 277,
       "ok": 72,
       "lastSuccess": "2026-12-24T19:32:14.223Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,9 +15,9 @@
     "openrouter": {
       "ok": 5,
       "lastSuccess": "2026-12-25T08:09:24.732Z",
-      "fail": 107,
+      "fail": 108,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-26T01:22:43.245Z",
+      "cooldownUntil": "2026-12-26T13:56:18.354Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,41 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 206
+      "fail": 208
     },
     "qwen": {
-      "ok": 220,
-      "lastSuccess": "2026-12-25T19:26:48.525Z",
-      "fail": 21
+      "ok": 223,
+      "lastSuccess": "2026-12-26T08:01:08.351Z",
+      "fail": 22
     }
   },
   "lastQuizAt": "2026-12-22T20:01:29.280Z",
   "runs": [
+    {
+      "at": "2026-12-26T07:50:24.961Z",
+      "articles": [
+        {
+          "slug": "8-futile-phone-harassment-techniques-that-wont-speed-up-your-two",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "open-letter-i-am-the-platinum-plaque-on-jax-vibes-wall-and-i-am",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": [
+        "quiz: every provider failed: qwen: network error: The operation was aborted due to timeout; ollama-cloud: HTTP 402: {\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: 03a77d28-eb91-4ed5-9c8b-116e83ab4b97)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n; gemini: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]; groq: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"{\\"
+      ]
+    },
     {
       "at": "2026-12-25T19:19:24.189Z",
       "articles": [
@@ -716,29 +741,6 @@
       "quiz": null,
       "extras": {
         "provider": "gemini",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-11T17:10:47.526Z",
-      "articles": [
-        {
-          "slug": "nexora-deploys-hearthnode-to-turn-employees-basements-into-data",
-          "provider": "gemini+groq",
-          "model": "gemini-flash-latest → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "microtonal-folk-band-turns-minivan-into-mobile-stage-triggers-traffic",
-          "provider": "groq",
-          "model": "openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
