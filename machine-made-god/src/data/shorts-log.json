@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-26T01:31:13.981Z",
+    "kind": "bump",
+    "ref": "bump:b5bfa6b9b6",
+    "title": "the clock ticks like a tired drum #shorts",
+    "seconds": 13,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-26T01:33:07.276Z",
+    "kind": "headline",
+    "ref": "article:kinetic-transit-launches-carpool-clarity-45-minutes-of-forced-eye",
+    "title": "KINETIC TRANSIT Launches ‘Carpool Clarity’: 45 Minutes of Forced Eye Contact and Grou… #shorts",
+    "seconds": 31,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-25T19:38:35.959Z",
     "kind": "bump",
     "ref": "bump:a4816799af",
