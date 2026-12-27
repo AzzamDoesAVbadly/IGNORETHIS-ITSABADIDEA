@@ -1,13 +1,5 @@
 [
   {
-    "id": "nexora-this-smart-trash-can-refuses-to-o",
-    "brand": "NEXORA",
-    "headline": "This Smart Trash Can Refuses To Open Until You Praise Your Immediate Supervisor",
-    "body": "The NEXORA AuraBin uses voice-recognition to ensure you are in a collaborative headspace before discarding your yogurt cup. Fosters synergy.",
-    "cta": "Initiate Synergy",
-    "palette": "teal"
-  },
-  {
     "id": "nexora-nexoras-moodsync-pillow-claims-to",
     "brand": "NEXORA",
     "headline": "NEXORA's MoodSync Pillow Claims to Align Your Dreams With Stock Market Trends",
@@ -318,5 +310,13 @@
     "body": "Engineered with micro‑gravity sensors, this mat flashes a neon warning when your mug tilts beyond 3°. Avoid caffeine casualties and keep the office floor dry.",
     "cta": "Get the Mat",
     "palette": "hazard"
+  },
+  {
+    "id": "halcyon-tek-this-sleepsync-pillow-adjust",
+    "brand": "HALCYON-TEK",
+    "headline": "This SleepSync Pillow Adjusts Its Firmness Based on Your Unread Emails",
+    "body": "Halcyon-TEK’s SleepSync Pillow reads your inbox at night, softening where you ignored messages and firming where you replied, promising dreams of inbox zero.",
+    "cta": "Try It Tonight",
+    "palette": "teal"
   }
 ]

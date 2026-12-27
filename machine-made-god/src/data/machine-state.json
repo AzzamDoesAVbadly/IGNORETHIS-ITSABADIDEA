@@ -1,23 +1,23 @@
 {
   "providers": {
     "groq": {
-      "ok": 241,
-      "lastSuccess": "2026-12-26T18:09:59.627Z",
+      "ok": 244,
+      "lastSuccess": "2026-12-27T07:51:06.517Z",
       "fail": 36,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
-      "fail": 278,
-      "ok": 72,
-      "lastSuccess": "2026-12-24T19:32:14.223Z",
+      "fail": 279,
+      "ok": 73,
+      "lastSuccess": "2026-12-27T07:51:01.081Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 5,
       "lastSuccess": "2026-12-25T08:09:24.732Z",
-      "fail": 109,
+      "fail": 110,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-27T00:06:16.213Z",
+      "cooldownUntil": "2026-12-27T13:49:17.706Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,7 +30,7 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 211
+      "fail": 213
     },
     "qwen": {
       "ok": 225,
@@ -40,6 +40,29 @@
   },
   "lastQuizAt": "2026-12-26T18:09:56.482Z",
   "runs": [
+    {
+      "at": "2026-12-27T07:49:13.713Z",
+      "articles": [
+        {
+          "slug": "local-noise-collective-releases-album-only-playable-when-laundry-is",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b"
+        },
+        {
+          "slug": "your-612-day-meditation-streak-is-watching-you-from-the-toilet",
+          "provider": "gemini+groq",
+          "model": "gemini-flash-latest → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-26T18:04:43.665Z",
       "articles": [
@@ -722,29 +745,6 @@
       },
       "extras": {
         "provider": "gemini",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-12T16:06:35.117Z",
-      "articles": [
-        {
-          "slug": "neighborhood-watch-app-sends-automated-panic-alerts-to-entire",
-          "provider": "groq",
-          "model": "openai/gpt-oss-120b"
-        },
-        {
-          "slug": "the-manage-preferences-modal-is-sending-you-a-breakup-letter",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
