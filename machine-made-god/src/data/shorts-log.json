@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-27T01:00:26.114Z",
+    "kind": "bump",
+    "ref": "bump:4582dbba3b",
+    "title": "if the night feels heavy #shorts",
+    "seconds": 12,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-27T01:01:43.762Z",
+    "kind": "headline",
+    "ref": "article:aetheris-systems-launches-project-rooted-pairing-employees-with-ficus",
+    "title": "AETHERIS SYSTEMS Launches 'Project Rooted,' Pairing Employees With Ficus Trees #shorts",
+    "seconds": 21,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-26T18:19:39.037Z",
     "kind": "bump",
     "ref": "bump:9302e56ce2",
