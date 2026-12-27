@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-27T18:42:13.690Z",
+    "kind": "bump",
+    "ref": "bump:b59a03724f",
+    "title": "the night hums in the vents #shorts",
+    "seconds": 17,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-27T18:43:27.899Z",
+    "kind": "headline",
+    "ref": "article:printer-punk-band-paper-cut-debuts-album-that-plays-when-ink-levels",
+    "title": "Printer‑Punk Band “Paper Cut” Debuts Album That Plays When Ink Levels Hit 42% #shorts",
+    "seconds": 25,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-27T01:00:26.114Z",
     "kind": "bump",
     "ref": "bump:4582dbba3b",
