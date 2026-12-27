@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 244,
-      "lastSuccess": "2026-12-27T07:51:06.517Z",
-      "fail": 36,
+      "ok": 247,
+      "lastSuccess": "2026-12-27T18:32:25.841Z",
+      "fail": 37,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
-      "fail": 279,
+      "fail": 281,
       "ok": 73,
       "lastSuccess": "2026-12-27T07:51:01.081Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,31 +15,54 @@
     "openrouter": {
       "ok": 5,
       "lastSuccess": "2026-12-25T08:09:24.732Z",
-      "fail": 110,
+      "fail": 111,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-27T13:49:17.706Z",
+      "cooldownUntil": "2026-12-28T00:29:11.810Z",
       "lastError": "rate limited"
     },
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 37,
-      "cooldownUntil": "2026-12-27T18:08:23.481Z",
+      "fail": 38,
+      "cooldownUntil": "2026-12-28T18:32:21.696Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 213
+      "fail": 215
     },
     "qwen": {
-      "ok": 225,
-      "lastSuccess": "2026-12-26T18:09:51.398Z",
+      "ok": 226,
+      "lastSuccess": "2026-12-27T18:30:13.934Z",
       "fail": 23
     }
   },
   "lastQuizAt": "2026-12-26T18:09:56.482Z",
   "runs": [
+    {
+      "at": "2026-12-27T18:29:06.382Z",
+      "articles": [
+        {
+          "slug": "8-exact-angles-cashiers-use-to-tilt-your-tip-screen-ranked-by",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "printer-punk-band-paper-cut-debuts-album-that-plays-when-ink-levels",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-27T07:49:13.713Z",
       "articles": [
@@ -718,33 +741,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-13T05:13:09.666Z",
-      "articles": [
-        {
-          "slug": "stratos-dynamics-rolls-out-caloric-feed-your-timeline-now-listens-to",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "noise-pop-trio-classifies-laundromat-dryers-as-session-musicians",
-          "provider": "groq+gemini",
-          "model": "openai/gpt-oss-120b → gemini-flash-latest"
-        }
-      ],
-      "quiz": {
-        "slug": "which-nft-leftover-you-are",
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      },
-      "extras": {
-        "provider": "gemini",
         "ticker": 4,
         "bumps": 2,
         "ads": 1

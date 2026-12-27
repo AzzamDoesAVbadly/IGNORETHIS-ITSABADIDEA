@@ -1,13 +1,5 @@
 [
   {
-    "id": "nexora-nexoras-moodsync-pillow-claims-to",
-    "brand": "NEXORA",
-    "headline": "NEXORA's MoodSync Pillow Claims to Align Your Dreams With Stock Market Trends",
-    "body": "The pillow monitors your REM cycles, then subtly adjusts ambient lighting to match the latest index graphs, so you wake up feeling bullish.",
-    "cta": "Try the bullish nap",
-    "palette": "teal"
-  },
-  {
     "id": "meridian-dynamics-this-acoustic-mousepad",
     "brand": "MERIDIAN DYNAMICS",
     "headline": "This Acoustic Mousepad Muffles The Sound Of You Realizing It's Only Tuesday",
@@ -317,6 +309,14 @@
     "headline": "This SleepSync Pillow Adjusts Its Firmness Based on Your Unread Emails",
     "body": "Halcyon-TEK’s SleepSync Pillow reads your inbox at night, softening where you ignored messages and firming where you replied, promising dreams of inbox zero.",
     "cta": "Try It Tonight",
+    "palette": "teal"
+  },
+  {
+    "id": "halcyon-tek-this-desk-clock-syncs-with-y",
+    "brand": "HALCYON-TEK",
+    "headline": "This Desk Clock Syncs With Your Brainwaves to Hide How Late It Really Is",
+    "body": "The clock reads a soothing 3:07 PM every hour, so you never have to admit the day is actually over.",
+    "cta": "set your time",
     "palette": "teal"
   }
 ]
