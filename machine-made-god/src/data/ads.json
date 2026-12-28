@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-acoustic-mousepad",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "This Acoustic Mousepad Muffles The Sound Of You Realizing It's Only Tuesday",
-    "body": "Patented micro-foam traps silent despair and converts it into mild kinetic warmth for your wrist. Ergonomic compliance guaranteed.",
-    "cta": "DAMPEN TUESDAY NOW",
-    "palette": "sodium"
-  },
-  {
     "id": "meridian-dynamics-this-water-bottle-lock",
     "brand": "MERIDIAN DYNAMICS",
     "headline": "This Water Bottle Locks Its Lid If Your Calendar Is Free But You Are Not",
@@ -317,6 +309,14 @@
     "headline": "This Desk Clock Syncs With Your Brainwaves to Hide How Late It Really Is",
     "body": "The clock reads a soothing 3:07 PM every hour, so you never have to admit the day is actually over.",
     "cta": "set your time",
+    "palette": "teal"
+  },
+  {
+    "id": "halcyon-tek-this-desk-mat-predicts-your-",
+    "brand": "HALCYON-TEK",
+    "headline": "This Desk Mat Predicts Your Next Coffee Spill Before You Even Think About It",
+    "body": "The smart polymer senses the angle of your mug and triggers a subtle vibration, nudging you away from the edge before gravity gets greedy.",
+    "cta": "Try It Now",
     "palette": "teal"
   }
 ]

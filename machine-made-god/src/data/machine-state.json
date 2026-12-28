@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 247,
-      "lastSuccess": "2026-12-27T18:32:25.841Z",
+      "ok": 249,
+      "lastSuccess": "2026-12-28T08:57:52.677Z",
       "fail": 37,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
-      "fail": 281,
+      "fail": 282,
       "ok": 73,
       "lastSuccess": "2026-12-27T07:51:01.081Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,9 +15,9 @@
     "openrouter": {
       "ok": 5,
       "lastSuccess": "2026-12-25T08:09:24.732Z",
-      "fail": 111,
+      "fail": 112,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-28T00:29:11.810Z",
+      "cooldownUntil": "2026-12-28T14:54:31.938Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 215
+      "fail": 218
     },
     "qwen": {
-      "ok": 226,
-      "lastSuccess": "2026-12-27T18:30:13.934Z",
+      "ok": 228,
+      "lastSuccess": "2026-12-28T08:57:47.520Z",
       "fail": 23
     }
   },
   "lastQuizAt": "2026-12-26T18:09:56.482Z",
   "runs": [
+    {
+      "at": "2026-12-28T08:52:49.485Z",
+      "articles": [
+        {
+          "slug": "review-the-lumi-sphere-gazering-pro-tracks-your-eye-contact-and-it",
+          "provider": "qwen",
+          "model": "qwen3.7-plus"
+        },
+        {
+          "slug": "i-am-the-1981-parliamentary-manual-and-im-the-only-one-who-knows-why",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-27T18:29:06.382Z",
       "articles": [
@@ -718,29 +741,6 @@
       "quiz": null,
       "extras": {
         "provider": "gemini",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-13T15:03:55.162Z",
-      "articles": [
-        {
-          "slug": "i-am-529-814-and-we-need-to-talk-about-your-three-digit-chunking",
-          "provider": "gemini+qwen",
-          "model": "gemini-flash-latest → qwen3.7-plus"
-        },
-        {
-          "slug": "city-council-moves-public-comment-to-municipal-drive-thru-now-serving",
-          "provider": "gemini+qwen",
-          "model": "gemini-flash-latest → qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
