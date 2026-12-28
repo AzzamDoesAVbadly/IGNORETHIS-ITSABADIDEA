@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-water-bottle-lock",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "This Water Bottle Locks Its Lid If Your Calendar Is Free But You Are Not",
-    "body": "It syncs with your schedule to deny you sips during low-impact meetings. Features a built-in disappointment chime when you skip leg day.",
-    "cta": "Request A Sip",
-    "palette": "bleach"
-  },
-  {
     "id": "vexilite-this-desk-pad-turns-every-sigh-",
     "brand": "VEXILITE",
     "headline": "This Desk Pad Turns Every Sigh Into a Sellable Stock—Your Boss Won’t Believe It",
@@ -317,6 +309,14 @@
     "headline": "This Desk Mat Predicts Your Next Coffee Spill Before You Even Think About It",
     "body": "The smart polymer senses the angle of your mug and triggers a subtle vibration, nudging you away from the edge before gravity gets greedy.",
     "cta": "Try It Now",
+    "palette": "teal"
+  },
+  {
+    "id": "halcyon-tek-this-halcyon-tek-desk-fan-on",
+    "brand": "HALCYON-TEK",
+    "headline": "This HALCYON-TEK Desk Fan Only Blows Air When Your Productivity Metrics Dip Below 84%",
+    "body": "Using biometric sweat sensors, it delivers an icy breeze to your neck the exact millisecond you start daydreaming about a weekend trip.",
+    "cta": "Cool My Neck",
     "palette": "teal"
   }
 ]

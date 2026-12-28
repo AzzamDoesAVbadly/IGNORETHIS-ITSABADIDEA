@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 249,
-      "lastSuccess": "2026-12-28T08:57:52.677Z",
-      "fail": 37,
+      "ok": 251,
+      "lastSuccess": "2026-12-28T23:28:00.492Z",
+      "fail": 38,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
-      "fail": 282,
+      "fail": 286,
       "ok": 73,
       "lastSuccess": "2026-12-27T07:51:01.081Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,31 +15,54 @@
     "openrouter": {
       "ok": 5,
       "lastSuccess": "2026-12-25T08:09:24.732Z",
-      "fail": 112,
+      "fail": 113,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-28T14:54:31.938Z",
+      "cooldownUntil": "2026-12-29T05:23:11.326Z",
       "lastError": "rate limited"
     },
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 38,
-      "cooldownUntil": "2026-12-28T18:32:21.696Z",
+      "fail": 39,
+      "cooldownUntil": "2026-12-29T23:23:11.026Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 218
+      "fail": 221
     },
     "qwen": {
-      "ok": 228,
-      "lastSuccess": "2026-12-28T08:57:47.520Z",
-      "fail": 23
+      "ok": 230,
+      "lastSuccess": "2026-12-28T23:29:00.997Z",
+      "fail": 25
     }
   },
   "lastQuizAt": "2026-12-26T18:09:56.482Z",
   "runs": [
+    {
+      "at": "2026-12-28T23:21:46.589Z",
+      "articles": [
+        {
+          "slug": "circuit-harvests-live-album-only-plays-when-self-checkout-scanners",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b"
+        },
+        {
+          "slug": "omnivex-converts-austin-hq-into-a-2-4-degree-human-slide-promises-no",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-28T08:52:49.485Z",
       "articles": [
@@ -718,29 +741,6 @@
       "quiz": null,
       "extras": {
         "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-14T04:23:33.254Z",
-      "articles": [
-        {
-          "slug": "doom-bands-refusal-to-high-pass-bass-slowly-sinks-waterfront-venue",
-          "provider": "qwen+gemini",
-          "model": "qwen3.7-plus → gemini-flash-latest"
-        },
-        {
-          "slug": "the-shared-grocery-list-thats-holding-my-relationship-together",
-          "provider": "gemini+groq",
-          "model": "gemini-flash-latest → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "gemini",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
