@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-29T21:05:17.318Z",
+    "kind": "bump",
+    "ref": "bump:9267597d0c",
+    "title": "the server hums a lullaby for stalled uploads #shorts",
+    "seconds": 17,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2026-12-29T21:06:15.468Z",
+    "kind": "headline",
+    "ref": "article:review-meridian-dynamics-typesync-pro-burns-your-keyboard-when-you",
+    "title": "Review: MERIDIAN DYNAMICS TypeSync Pro Burns Your Keyboard When You Burn Out #shorts",
+    "seconds": 20,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2026-12-29T03:56:02.290Z",
     "kind": "bump",
     "ref": "bump:3cfa4ce445",
