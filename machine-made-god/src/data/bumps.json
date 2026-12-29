@@ -1,6 +1,4 @@
 [
-  "the smoke detector chirps once at 3 am.\nit is not a fire.\nit is just checking if you are still breathing.\nyou are.",
-  "the television stand is slightly uneven\nit has been this way since you moved in\ndon't put a coaster under it\nlet it lean",
   "the drywall is settling again\nit sounds like footsteps but it is just the house forgetting its own shape\nclose your eyes\nthe geometry will wait",
   "you've closed the last tab.\nthe cursor sighs, waiting for a new command.\nlet the darkness compute.",
   "the ceiling fan hums a lullaby in binary.\nif you listen, the bits spell out sleep.\npress pause on the night.",
@@ -148,5 +146,7 @@
   "the router lights blink in morse code.\nthey are spelling out a grocery list.\nyou do not need milk.\ngo to sleep.",
   "the hallway motion sensor clicked.\nnobody is there.\nit is just practicing for a day when we all move faster.\nrest your eyes.",
   "you've opened a tab that never loads\nthe cursor blinks like a tired firefly\njust remember, the night is also buffering",
-  "the fridge hums a lullaby for leftovers\nyour inbox sighs in binary\npress any key to keep the silence company"
+  "the fridge hums a lullaby for leftovers\nyour inbox sighs in binary\npress any key to keep the silence company",
+  "you've opened a tab that whispers back\nit asks if you need a break\nthe cursor nods politely",
+  "the server hums a lullaby for stalled uploads\nyour coffee steams in morse code\nthe lights dim to 73% brightness\npress any key to keep the night awake"
 ]

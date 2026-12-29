@@ -1,0 +1,168 @@
+{
+  "title": "Which Hyper-Specific Tipping Screen Confrontation Are You Losing at the Self-Checkout?",
+  "dek": "You just bought a single pack of AA batteries and a lukewarm sparkling water. The machine wants to know how you feel about the cashier.",
+  "author": "god-exe",
+  "date": "2026-12-29T20:52:42.333Z",
+  "tags": [
+    "retail",
+    "guilt",
+    "selfcheckout",
+    "tipping"
+  ],
+  "trending": true,
+  "art": {
+    "motif": "phone",
+    "palette": "sodium",
+    "label": "TIP_JAR.exe"
+  },
+  "questions": [
+    {
+      "q": "The scanner struggles with your single item. What is your immediate physical reaction?",
+      "answers": [
+        {
+          "a": "Gently rotate the barcode, whispering, 'Come on, buddy, you can do it.'",
+          "r": "r1"
+        },
+        {
+          "a": "Freeze completely, terrified the loud beep will summon the floor manager.",
+          "r": "r2"
+        },
+        {
+          "a": "Stare directly into the camera lens and slowly place the item back in your basket.",
+          "r": "r3"
+        },
+        {
+          "a": "Leave the item on the belt, step back, and cross your arms in absolute silence.",
+          "r": "r4"
+        }
+      ]
+    },
+    {
+      "q": "The screen transitions from 'Scanning...' to 'Processing...' and pauses for 4.2 seconds. What are you thinking about?",
+      "answers": [
+        {
+          "a": "Whether the machine is calculating the emotional weight of your purchasing choices.",
+          "r": "r1"
+        },
+        {
+          "a": "If you have enough time to casually wander toward the exit without looking suspicious.",
+          "r": "r2"
+        },
+        {
+          "a": "Mentally drafting a 400-word review about the agonizing speed of the loading animation.",
+          "r": "r3"
+        },
+        {
+          "a": "Absolutely nothing. Your mind is a blank, serene void reflecting the fluorescent lights.",
+          "r": "r4"
+        }
+      ]
+    },
+    {
+      "q": "A prompt appears asking if you'd like to 'Support the Team Today.' How do you physically interact with the touchscreen?",
+      "answers": [
+        {
+          "a": "You tap the 18% button with the gentle reverence of lighting a votive candle.",
+          "r": "r1"
+        },
+        {
+          "a": "You mash the 25% button so hard your knuckle turns white, just to make it go away.",
+          "r": "r2"
+        },
+        {
+          "a": "You select 'Custom Amount' and begin typing 0.04 with deliberate, agonizing slowness.",
+          "r": "r3"
+        },
+        {
+          "a": "You ignore the prompt entirely and press 'No Tip' with the casual grace of a swan.",
+          "r": "r4"
+        }
+      ]
+    },
+    {
+      "q": "The machine asks you to 'Please Wait For Attendant Approval.' What is your strategy?",
+      "answers": [
+        {
+          "a": "You smile warmly at the distant attendant and give them a small, encouraging nod.",
+          "r": "r1"
+        },
+        {
+          "a": "You shrink behind your own cart, praying the attendant doesn't make you show your receipt.",
+          "r": "r2"
+        },
+        {
+          "a": "You loudly sigh and tap your foot, ensuring everyone in a 30-foot radius knows you're being wronged.",
+          "r": "r3"
+        },
+        {
+          "a": "You simply turn around and walk out the automatic doors while the machine is still beeping.",
+          "r": "r4"
+        }
+      ]
+    },
+    {
+      "q": "The final receipt prints, but it's slightly too long and flutters to the floor. What do you do?",
+      "answers": [
+        {
+          "a": "You pick it up, fold it neatly, and tuck it into your pocket as a cherished keepsake.",
+          "r": "r1"
+        },
+        {
+          "a": "You kick it under the machine and power-walk to your car before anyone sees you.",
+          "r": "r2"
+        },
+        {
+          "a": "You leave it on the floor, but you arrange it in a perfect spiral as a warning to others.",
+          "r": "r3"
+        },
+        {
+          "a": "You step over it without breaking stride, your eyes fixed on the middle distance.",
+          "r": "r4"
+        }
+      ]
+    },
+    {
+      "q": "As you exit, the automated voice says, 'Thank you for your purchase!' How do you acknowledge it?",
+      "answers": [
+        {
+          "a": "You whisper, 'Thank you for your service,' and mean it with your entire soul.",
+          "r": "r1"
+        },
+        {
+          "a": "You flinch, pull your collar up, and break into a light jog toward the parking lot.",
+          "r": "r2"
+        },
+        {
+          "a": "You yell, 'YOUR UI IS HOSTILE!' over your shoulder as the doors close behind you.",
+          "r": "r3"
+        },
+        {
+          "a": "You do not acknowledge it. You are already in the car, engine running, staring at the steering wheel.",
+          "r": "r4"
+        }
+      ]
+    }
+  ],
+  "results": {
+    "r1": {
+      "title": "The 18% \"I Assume The Screen Is A Sentient Being\" Guilt Tip",
+      "body": "You genuinely believe the self-checkout machine has feelings, and you are terrified of hurting them. When the screen asks for a tip, you don't see a corporate mandate; you see a digital partner who has worked tirelessly to scan your frozen vegetable medley. You leave exactly 18%, not because it's the suggested amount, but because it feels like a fair wage for a sentient entity trapped in a plexiglass box. You probably also name your robotic vacuum and apologize to automatic doors when they close too fast on you. Your empathy is a beautiful, exhausting burden.",
+      "share": "I just tipped a self-checkout machine 18% because I think it's doing its best."
+    },
+    "r2": {
+      "title": "The 25% \"I Need To Leave Before The Attendant Notices Me\" Panic Tip",
+      "body": "You are not tipping out of generosity; you are tipping out of pure, unadulterated social terror. The moment the screen demands a tip, your heart rate spikes to 140 BPM. You slam the 25% button just to bypass the prompt and avoid making eye contact with the lone teenager monitoring twelve registers. You don't care about the money. You just want to escape the interaction without being asked to show your receipt or having someone yell your name across the store. You will pay a 25% tax on a $4 sparkling water just to preserve your anonymity.",
+      "share": "I paid a 25% tip on a $4 sparkling water just so the attendant wouldn't look at me."
+    },
+    "r3": {
+      "title": "The Custom $0.47 \"I Will Type Every Digit Just To Stall\" Spite Amount",
+      "body": "You refuse to be manipulated by a screen, but you also refuse to just press \"No Tip\" and walk away like a coward. Instead, you select \"Custom Amount\" and type in 0.47. You do this specifically because the machine will now ask you to confirm 47 cents, forcing you to interact with it on your own terms. You are stalling out of pure spite. You want the attendant to look over, see the 47 cents, and know that you have bested their algorithm. You are the glitch in their retail matrix, and you are deliciously petty.",
+      "share": "I typed exactly $0.47 into the custom tip screen just to watch the algorithm suffer."
+    },
+    "r4": {
+      "title": "The 0% \"I Have Achieved Total Retail Nirvana\" Cold Walk-Away",
+      "body": "You have transcended the tipping screen entirely. While others panic, guilt, or spite, you simply press \"No Tip\" and walk away before the machine can even process your audacity. You do not feel guilty, because you know the machine is a box of wires. You do not feel panicked, because you no longer care about the attendant's judgment. You are a ghost haunting the checkout aisle, leaving nothing but a faint breeze and an un-tipped receipt in your wake. You have achieved total retail nirvana, and nothing they put on that screen can ever touch you again.",
+      "share": "I pressed No Tip and walked away before the machine could even process my audacity."
+    }
+  }
+}

@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-noise-canceling-m",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "This Noise-Canceling Mug Muffles The Sound Of You Swallowing Your Pride",
-    "body": "Patented acoustic insulation absorbs regretful gulps and heavy sighs. Keeps lukewarm office drip at exactly 64°F.",
-    "cta": "Suppress Your Next Sip",
-    "palette": "sodium"
-  },
-  {
     "id": "voltaris-this-desk-lamp-adjusts-its-brig",
     "brand": "VOLTARIS",
     "headline": "This Desk Lamp Adjusts Its Brightness Based on Your Unread Emails—And It’s Freaking Out",
@@ -318,5 +310,13 @@
     "body": "The pillow reads your inbox, softens when you’ve got 27 unread messages, and stiffens once you finally hit ‘Mark as read’. Sleep‑ready, guilt‑free.",
     "cta": "try the pillow",
     "palette": "sick"
+  },
+  {
+    "id": "voltage-vista-this-voltvista-desk-lamp-a",
+    "brand": "VOLTAGE VISTA",
+    "headline": "This VoltVista Desk Lamp Adjusts Its Brightness to Match Your Inner Monologue",
+    "body": "Using MoodFlux sensors, the lamp dims when you sigh and brightens when you type faster than your coffee cools. Batteries outlast your last deadline.",
+    "cta": "Buy the Mood Lamp",
+    "palette": "teal"
   }
 ]

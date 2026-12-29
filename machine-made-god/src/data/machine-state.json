@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 252,
-      "lastSuccess": "2026-12-29T08:55:56.282Z",
-      "fail": 39,
+      "ok": 254,
+      "lastSuccess": "2026-12-29T20:55:11.018Z",
+      "fail": 40,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
-      "fail": 287,
+      "fail": 288,
       "ok": 74,
       "lastSuccess": "2026-12-29T08:55:52.582Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,9 +15,9 @@
     "openrouter": {
       "ok": 5,
       "lastSuccess": "2026-12-25T08:09:24.732Z",
-      "fail": 114,
+      "fail": 115,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-29T14:52:38.703Z",
+      "cooldownUntil": "2026-12-30T02:49:25.554Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,40 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 222
+      "fail": 224
     },
     "qwen": {
-      "ok": 231,
-      "lastSuccess": "2026-12-29T08:53:59.069Z",
-      "fail": 26
+      "ok": 233,
+      "lastSuccess": "2026-12-29T20:55:05.435Z",
+      "fail": 27
     }
   },
-  "lastQuizAt": "2026-12-26T18:09:56.482Z",
+  "lastQuizAt": "2026-12-29T20:55:05.536Z",
   "runs": [
+    {
+      "at": "2026-12-29T20:47:42.333Z",
+      "articles": [
+        {
+          "slug": "review-meridian-dynamics-typesync-pro-burns-your-keyboard-when-you",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": {
+        "slug": "which-hyper-specific-tipping-screen-confrontation-are-you-losing-at",
+        "provider": "qwen",
+        "model": "qwen3.7-plus"
+      },
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": [
+        "article 2: every provider failed: qwen: means the same as /a/vectra-collaborative-replaces-internal-chat-with-ceiling-mounted/ (0.81); ollama-cloud: HTTP 402: {\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: 6efbf3f8-bc83-40fd-8b35-23cbdf77bf32)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n; gemini: network error: The operation was aborted due to timeout; groq: body contains links, handles or hashtags"
+      ]
+    },
     {
       "at": "2026-12-29T08:50:58.299Z",
       "articles": [
@@ -715,29 +739,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-15T10:48:25.862Z",
-      "articles": [
-        {
-          "slug": "garage-sale-or-best-offer-sign-turns-suburb-into-black-market-for",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "jaxson-vanes-true-crime-audio-network-legally-deputizes-4-2-million",
-          "provider": "qwen+gemini",
-          "model": "qwen3.7-plus → gemini-flash-latest"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
