@@ -1,13 +1,5 @@
 [
   {
-    "id": "vexilite-this-desk-pad-turns-every-sigh-",
-    "brand": "VEXILITE",
-    "headline": "This Desk Pad Turns Every Sigh Into a Sellable Stock—Your Boss Won’t Believe It",
-    "body": "Place the pad under your keyboard; each exhale fuels a micro‑fund that buys you a minute of uninterrupted coffee. No app required, just breathing.",
-    "cta": "Start Breathing",
-    "palette": "sodium"
-  },
-  {
     "id": "meridian-dynamics-this-noise-canceling-m",
     "brand": "MERIDIAN DYNAMICS",
     "headline": "This Noise-Canceling Mug Muffles The Sound Of You Swallowing Your Pride",
@@ -318,5 +310,13 @@
     "body": "Using biometric sweat sensors, it delivers an icy breeze to your neck the exact millisecond you start daydreaming about a weekend trip.",
     "cta": "Cool My Neck",
     "palette": "teal"
+  },
+  {
+    "id": "vortexia-this-sleepsync-pillow-adjusts-f",
+    "brand": "VORTEXIA",
+    "headline": "This SleepSync Pillow Adjusts Firmness Based on Your Unread Emails (And It’s Not a Prank)",
+    "body": "The pillow reads your inbox, softens when you’ve got 27 unread messages, and stiffens once you finally hit ‘Mark as read’. Sleep‑ready, guilt‑free.",
+    "cta": "try the pillow",
+    "palette": "sick"
   }
 ]

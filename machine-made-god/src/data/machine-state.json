@@ -1,23 +1,23 @@
 {
   "providers": {
     "groq": {
-      "ok": 251,
-      "lastSuccess": "2026-12-28T23:28:00.492Z",
-      "fail": 38,
+      "ok": 252,
+      "lastSuccess": "2026-12-29T08:55:56.282Z",
+      "fail": 39,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
-      "fail": 286,
-      "ok": 73,
-      "lastSuccess": "2026-12-27T07:51:01.081Z",
+      "fail": 287,
+      "ok": 74,
+      "lastSuccess": "2026-12-29T08:55:52.582Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 5,
       "lastSuccess": "2026-12-25T08:09:24.732Z",
-      "fail": 113,
+      "fail": 114,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-29T05:23:11.326Z",
+      "cooldownUntil": "2026-12-29T14:52:38.703Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,36 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 221
+      "fail": 222
     },
     "qwen": {
-      "ok": 230,
-      "lastSuccess": "2026-12-28T23:29:00.997Z",
-      "fail": 25
+      "ok": 231,
+      "lastSuccess": "2026-12-29T08:53:59.069Z",
+      "fail": 26
     }
   },
   "lastQuizAt": "2026-12-26T18:09:56.482Z",
   "runs": [
+    {
+      "at": "2026-12-29T08:50:58.299Z",
+      "articles": [
+        {
+          "slug": "9-exact-moments-you-realize-the-open-concept-floor-plan-was-a-mistake",
+          "provider": "qwen+gemini",
+          "model": "qwen3.7-plus → gemini-flash-latest"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": [
+        "article 1: every provider failed: gemini: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]; groq: body contains links, handles or hashtags; qwen: draft: contains banned phrase \"attention economy\"; openrouter: rate limited; ollama-cloud: HTTP 402: {\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: 22ca84c1-a9c6-4c35-a227-4a5253388bf1)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n"
+      ]
+    },
     {
       "at": "2026-12-28T23:21:46.589Z",
       "articles": [
@@ -713,29 +733,6 @@
           "slug": "jaxson-vanes-true-crime-audio-network-legally-deputizes-4-2-million",
           "provider": "qwen+gemini",
           "model": "qwen3.7-plus → gemini-flash-latest"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-14T16:23:36.979Z",
-      "articles": [
-        {
-          "slug": "post-rock-quintets-47-minute-rental-condo-soundtrack-forces-audience",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "4-accidental-confessions-in-the-october-hoa-newsletter-regarding-the",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
         }
       ],
       "quiz": null,
