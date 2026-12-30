@@ -1,13 +1,5 @@
 [
   {
-    "id": "voltaris-this-desk-lamp-adjusts-its-brig",
-    "brand": "VOLTARIS",
-    "headline": "This Desk Lamp Adjusts Its Brightness Based on Your Unread Emails—And It’s Freaking Out",
-    "body": "VOLTARIS's new MoodSync Lamp scans your inbox and dims when the subject line includes the word 'deadline'. Works better than coffee for staying awake.",
-    "cta": "Buy the Lamp",
-    "palette": "teal"
-  },
-  {
     "id": "dormant-systems-this-executive-stress-ba",
     "brand": "DORMANT SYSTEMS",
     "headline": "This Executive Stress Ball Silently Absorbs Your Equity Every Time You Squeeze",
@@ -318,5 +310,13 @@
     "body": "Using MoodFlux sensors, the lamp dims when you sigh and brightens when you type faster than your coffee cools. Batteries outlast your last deadline.",
     "cta": "Buy the Mood Lamp",
     "palette": "teal"
+  },
+  {
+    "id": "meridian-dynamics-the-ergonomic-wrist-re",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "The Ergonomic Wrist Rest That Hardens Into Concrete When You Hesitate Over Send",
+    "body": "Infused with non-Newtonian mood polymers. Stop overthinking your follow-up emails. Type or face the consequences.",
+    "cta": "Enforce Decisiveness",
+    "palette": "hazard"
   }
 ]

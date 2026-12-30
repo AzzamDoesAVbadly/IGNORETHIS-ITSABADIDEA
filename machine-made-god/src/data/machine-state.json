@@ -1,15 +1,15 @@
 {
   "providers": {
     "groq": {
-      "ok": 254,
-      "lastSuccess": "2026-12-29T20:55:11.018Z",
-      "fail": 40,
+      "ok": 255,
+      "lastSuccess": "2026-12-30T08:44:45.254Z",
+      "fail": 41,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
       "fail": 288,
-      "ok": 74,
-      "lastSuccess": "2026-12-29T08:55:52.582Z",
+      "ok": 77,
+      "lastSuccess": "2026-12-30T08:48:31.011Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
@@ -23,23 +23,46 @@
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 39,
-      "cooldownUntil": "2026-12-29T23:23:11.026Z",
+      "fail": 40,
+      "cooldownUntil": "2026-12-31T08:43:36.221Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 224
+      "fail": 226
     },
     "qwen": {
-      "ok": 233,
-      "lastSuccess": "2026-12-29T20:55:05.435Z",
-      "fail": 27
+      "ok": 234,
+      "lastSuccess": "2026-12-30T08:46:17.602Z",
+      "fail": 28
     }
   },
   "lastQuizAt": "2026-12-29T20:55:05.536Z",
   "runs": [
+    {
+      "at": "2026-12-30T08:42:09.565Z",
+      "articles": [
+        {
+          "slug": "8-things-floating-in-your-backyard-ice-bath-ranked-by-how-much-they",
+          "provider": "gemini+groq",
+          "model": "gemini-flash-latest → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "halcyon-tek-replaces-breakroom-appliances-with-412-item-qr-code-menus",
+          "provider": "qwen+gemini",
+          "model": "qwen3.7-plus → gemini-flash-latest"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "gemini",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-29T20:47:42.333Z",
       "articles": [
@@ -721,29 +744,6 @@
       "failures": [
         "quiz: every provider failed: ollama-cloud: HTTP 402: {\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: c873b962-23a6-4adf-96be-de7475561860)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n; qwen: network error: The operation was aborted due to timeout; gemini: network error: The operation was aborted due to timeout; groq: means the same as /quiz/which-overengineered-sleep-tracker-perk-matches-your-nighttime-persona/ (0.83)"
       ]
-    },
-    {
-      "at": "2026-12-15T20:54:49.213Z",
-      "articles": [
-        {
-          "slug": "the-basement-gfci-outlet-is-the-only-thing-stopping-your-band-from",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "review-halcyon-tek-pulseyield-bike-pays-crypto-then-fines-your-spine",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
     }
   ]
 }
