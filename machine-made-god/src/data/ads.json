@@ -1,13 +1,5 @@
 [
   {
-    "id": "dormant-systems-this-executive-stress-ba",
-    "brand": "DORMANT SYSTEMS",
-    "headline": "This Executive Stress Ball Silently Absorbs Your Equity Every Time You Squeeze",
-    "body": "Engineered with viscoelastic memory foam that calculates your net worth and settles for less. Stop fidgeting. Start yielding.",
-    "cta": "Surrender Capital",
-    "palette": "sodium"
-  },
-  {
     "id": "halcyon-tek-this-smart-window-blocks-sun",
     "brand": "HALCYON-TEK",
     "headline": "This Smart Window Blocks Sunlight Until You Finish Your To‑Do List",
@@ -318,5 +310,13 @@
     "body": "Infused with non-Newtonian mood polymers. Stop overthinking your follow-up emails. Type or face the consequences.",
     "cta": "Enforce Decisiveness",
     "palette": "hazard"
+  },
+  {
+    "id": "nexora-this-nexora-humidifier-only-mists",
+    "brand": "NEXORA",
+    "headline": "This NEXORA Humidifier Only Mists When Your Output Drops Below Threshold",
+    "body": "Stop wasting moisture. The NEXORA AeroMist 400 syncs with keystroke velocity, delivering localized hydration only when your output justifies the humidity.",
+    "cta": "Justify My Hydration",
+    "palette": "crt"
   }
 ]

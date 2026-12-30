@@ -8,16 +8,16 @@
     },
     "gemini": {
       "fail": 288,
-      "ok": 77,
-      "lastSuccess": "2026-12-30T08:48:31.011Z",
+      "ok": 79,
+      "lastSuccess": "2026-12-30T20:17:48.207Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
       "ok": 5,
       "lastSuccess": "2026-12-25T08:09:24.732Z",
-      "fail": 115,
+      "fail": 116,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-30T02:49:25.554Z",
+      "cooldownUntil": "2026-12-31T02:17:21.177Z",
       "lastError": "rate limited"
     },
     "cerebras": {
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 226
+      "fail": 227
     },
     "qwen": {
-      "ok": 234,
-      "lastSuccess": "2026-12-30T08:46:17.602Z",
+      "ok": 237,
+      "lastSuccess": "2026-12-30T20:18:35.769Z",
       "fail": 28
     }
   },
   "lastQuizAt": "2026-12-29T20:55:05.536Z",
   "runs": [
+    {
+      "at": "2026-12-30T20:14:10.738Z",
+      "articles": [
+        {
+          "slug": "review-the-resonex-tonepuck-eliminates-vinyl-jitter-by-arresting-the",
+          "provider": "gemini+qwen",
+          "model": "gemini-flash-latest → qwen3.7-plus"
+        },
+        {
+          "slug": "conspiracy-theorists-warn-spring-forward-is-a-mandatory-hotfix-to",
+          "provider": "qwen+gemini",
+          "model": "qwen3.7-plus → gemini-flash-latest"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-30T08:42:09.565Z",
       "articles": [
@@ -719,31 +742,6 @@
         "ads": 1
       },
       "failures": []
-    },
-    {
-      "at": "2026-12-16T06:33:28.396Z",
-      "articles": [
-        {
-          "slug": "8-ways-an-escape-room-gamemaster-sabotages-your-marriage-ranked-by",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "lyra-vance-debuts-commuter-loyalty-app-where-90-000-points-unlock-a",
-          "provider": "groq+gemini",
-          "model": "openai/gpt-oss-120b → gemini-flash-latest"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": [
-        "quiz: every provider failed: ollama-cloud: HTTP 402: {\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: c873b962-23a6-4adf-96be-de7475561860)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n; qwen: network error: The operation was aborted due to timeout; gemini: network error: The operation was aborted due to timeout; groq: means the same as /quiz/which-overengineered-sleep-tracker-perk-matches-your-nighttime-persona/ (0.83)"
-      ]
     }
   ]
 }
