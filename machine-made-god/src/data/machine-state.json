@@ -1,15 +1,15 @@
 {
   "providers": {
     "groq": {
-      "ok": 257,
-      "lastSuccess": "2026-12-31T08:41:16.735Z",
+      "ok": 258,
+      "lastSuccess": "2026-12-31T20:32:33.776Z",
       "fail": 42,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
       "fail": 291,
-      "ok": 79,
-      "lastSuccess": "2026-12-30T20:17:48.207Z",
+      "ok": 82,
+      "lastSuccess": "2026-12-31T20:35:11.980Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
@@ -23,8 +23,8 @@
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 40,
-      "cooldownUntil": "2026-12-31T08:43:36.221Z",
+      "fail": 41,
+      "cooldownUntil": "2027-01-01T20:32:30.773Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
@@ -33,13 +33,36 @@
       "fail": 229
     },
     "qwen": {
-      "ok": 240,
-      "lastSuccess": "2026-12-31T08:42:39.489Z",
+      "ok": 241,
+      "lastSuccess": "2026-12-31T20:34:34.367Z",
       "fail": 28
     }
   },
   "lastQuizAt": "2026-12-29T20:55:05.536Z",
   "runs": [
+    {
+      "at": "2026-12-31T20:31:55.441Z",
+      "articles": [
+        {
+          "slug": "suburban-parks-board-imposes-72-hour-permit-for-every-pickleball",
+          "provider": "gemini+groq",
+          "model": "gemini-flash-latest → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "tether-networks-launches-ghostfriction-to-auto-generate-petty-family",
+          "provider": "gemini+qwen",
+          "model": "gemini-flash-latest → qwen3.7-plus"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "gemini",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-31T08:38:04.423Z",
       "articles": [
@@ -710,29 +733,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-16T21:43:42.861Z",
-      "articles": [
-        {
-          "slug": "cortexia-to-begin-harvesting-employees-living-room-arguments-for-q3",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        },
-        {
-          "slug": "the-small-shirt-stuck-in-a-box-since-2019-is-watching-you-cry-over",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "gemini",
         "ticker": 4,
         "bumps": 2,
         "ads": 1

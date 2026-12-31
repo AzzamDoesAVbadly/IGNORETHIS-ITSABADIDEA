@@ -1,13 +1,5 @@
 [
   {
-    "id": "tepid-systems-this-ergonomic-lanyard-gen",
-    "brand": "TEPID-SYSTEMS",
-    "headline": "This Ergonomic Lanyard Gently Tightens Whenever You Think About Asking For A Raise",
-    "body": "Patented nylon weaves detect pulse spikes near senior management. Stay safely within your compensation tier forever.",
-    "cta": "Suppress Ambition Now",
-    "palette": "sodium"
-  },
-  {
     "id": "meridian-dynamics-this-smart-stapler-ref",
     "brand": "MERIDIAN DYNAMICS",
     "headline": "This Smart Stapler Refuses To Pierce Paper Until You Validate Its Existential Dread",
@@ -318,5 +310,13 @@
     "body": "Emits 14 distinct frequencies of corporate exhaustion. Automatically triggers when your cursor hovers over the reply-all button for more than four seconds.",
     "cta": "Automate Your Exhaustion",
     "palette": "crt"
+  },
+  {
+    "id": "omnivex-this-ergonomic-keyboard-tray-loc",
+    "brand": "OMNIVEX",
+    "headline": "This Ergonomic Keyboard Tray Locks Itself When You Try To Type 'Per My Last Email'",
+    "body": "Engineered with tension-sensing hinges to prevent premature hostility before 10 a.m. Ships with two replacement apology keys.",
+    "cta": "Suppress The Outburst",
+    "palette": "sodium"
   }
 ]
