@@ -1,13 +1,5 @@
 [
   {
-    "id": "halcyon-tek-this-smart-window-blocks-sun",
-    "brand": "HALCYON-TEK",
-    "headline": "This Smart Window Blocks Sunlight Until You Finish Your To‑Do List",
-    "body": "Halcyon-TEK's EchoShade only lifts its tint when your task manager shows zero pending items, forcing you to procrastinate in comfort.",
-    "cta": "Try the Shade",
-    "palette": "teal"
-  },
-  {
     "id": "tepid-systems-this-ergonomic-lanyard-gen",
     "brand": "TEPID-SYSTEMS",
     "headline": "This Ergonomic Lanyard Gently Tightens Whenever You Think About Asking For A Raise",
@@ -317,6 +309,14 @@
     "headline": "This NEXORA Humidifier Only Mists When Your Output Drops Below Threshold",
     "body": "Stop wasting moisture. The NEXORA AeroMist 400 syncs with keystroke velocity, delivering localized hydration only when your output justifies the humidity.",
     "cta": "Justify My Hydration",
+    "palette": "crt"
+  },
+  {
+    "id": "meridian-dynamics-this-meridian-dynamics",
+    "brand": "MERIDIAN DYNAMICS",
+    "headline": "This MERIDIAN DYNAMICS Device Synthesizes The Exact Sigh Your Manager Wants To Hear.",
+    "body": "Emits 14 distinct frequencies of corporate exhaustion. Automatically triggers when your cursor hovers over the reply-all button for more than four seconds.",
+    "cta": "Automate Your Exhaustion",
     "palette": "crt"
   }
 ]
