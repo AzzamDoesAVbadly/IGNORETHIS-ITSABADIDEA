@@ -1,13 +1,13 @@
 {
   "providers": {
     "groq": {
-      "ok": 258,
-      "lastSuccess": "2026-12-31T20:32:33.776Z",
+      "ok": 261,
+      "lastSuccess": "2027-01-01T08:58:54.960Z",
       "fail": 42,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
-      "fail": 291,
+      "fail": 293,
       "ok": 82,
       "lastSuccess": "2026-12-31T20:35:11.980Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -30,16 +30,39 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 229
+      "fail": 234
     },
     "qwen": {
-      "ok": 241,
-      "lastSuccess": "2026-12-31T20:34:34.367Z",
+      "ok": 243,
+      "lastSuccess": "2027-01-01T08:58:48.287Z",
       "fail": 28
     }
   },
   "lastQuizAt": "2026-12-29T20:55:05.536Z",
   "runs": [
+    {
+      "at": "2027-01-01T08:56:00.357Z",
+      "articles": [
+        {
+          "slug": "nexora-will-now-auto-deduct-14-from-your-bank-account-if-biometric",
+          "provider": "groq+qwen",
+          "model": "openai/gpt-oss-120b → qwen3.7-plus"
+        },
+        {
+          "slug": "pop-icon-lyra-sterling-deploys-v4-2-zero-friction-recycling-patch",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "groq",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2026-12-31T20:31:55.441Z",
       "articles": [
@@ -710,29 +733,6 @@
       "quiz": null,
       "extras": {
         "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-17T07:47:59.181Z",
-      "articles": [
-        {
-          "slug": "i-am-a-cassette-tape-and-my-band-still-records-on-reel-to-reel",
-          "provider": "groq",
-          "model": "openai/gpt-oss-120b"
-        },
-        {
-          "slug": "conspiracy-theorist-claims-lobby-protein-bars-are-recycled-drywall",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
         "ticker": 4,
         "bumps": 2,
         "ads": 1

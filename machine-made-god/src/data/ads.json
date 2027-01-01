@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-smart-stapler-ref",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "This Smart Stapler Refuses To Pierce Paper Until You Validate Its Existential Dread",
-    "body": "Equipped with a proprietary empathy sensor, it only fires when you type \"per my last email.\" Save your wrists and your soul. Order now before it unionizes.",
-    "cta": "Acknowledge Its Feelings",
-    "palette": "sodium"
-  },
-  {
     "id": "halcyon-tek-this-ergonomic-footrest-abso",
     "brand": "HALCYON-TEK",
     "headline": "This Ergonomic Footrest Absorbs 40% Of Your Impending Sunday Scaries",
@@ -318,5 +310,13 @@
     "body": "Engineered with tension-sensing hinges to prevent premature hostility before 10 a.m. Ships with two replacement apology keys.",
     "cta": "Suppress The Outburst",
     "palette": "sodium"
+  },
+  {
+    "id": "nexora-this-nexora-desk-lamp-adjusts-bri",
+    "brand": "NEXORA",
+    "headline": "This NEXORA Desk Lamp Adjusts Brightness to Match Your Unread Email Count",
+    "body": "When your inbox spikes, the lamp dims to a soothing amber, reminding you that unread messages are just digital shadows. No subscription required.",
+    "cta": "Try the Glow",
+    "palette": "teal"
   }
 ]
