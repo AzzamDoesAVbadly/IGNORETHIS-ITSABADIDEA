@@ -1,5 +1,21 @@
 [
   {
+    "at": "2027-01-01T21:14:35.084Z",
+    "kind": "bump",
+    "ref": "bump:bed88e73c7",
+    "title": "the night cursor blinks like a shy firefly #shorts",
+    "seconds": 15,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2027-01-01T21:15:48.601Z",
+    "kind": "headline",
+    "ref": "article:pop-icon-lyra-sterling-deploys-v4-2-zero-friction-recycling-patch",
+    "title": "Pop Icon Lyra Sterling Deploys v4.2 \"Zero‑Friction\" Recycling Patch, Bans All Emotion… #shorts",
+    "seconds": 25,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2027-01-01T02:01:01.990Z",
     "kind": "bump",
     "ref": "bump:e40d8c4137",
