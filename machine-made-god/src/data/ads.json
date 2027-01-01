@@ -1,13 +1,5 @@
 [
   {
-    "id": "halcyon-tek-this-ergonomic-footrest-abso",
-    "brand": "HALCYON-TEK",
-    "headline": "This Ergonomic Footrest Absorbs 40% Of Your Impending Sunday Scaries",
-    "body": "Patented memory-foam lattice redirects creeping dread into a mild, harmless static charge. Fits under standard cubicle desks.",
-    "cta": "DISSIPATE DREAD",
-    "palette": "sodium"
-  },
-  {
     "id": "meridian-dynamics-this-smart-humidifier-",
     "brand": "MERIDIAN DYNAMICS",
     "headline": "This Smart Humidifier Only Mists When You're About To Cry In The Shower—We Tested It",
@@ -318,5 +310,13 @@
     "body": "When your inbox spikes, the lamp dims to a soothing amber, reminding you that unread messages are just digital shadows. No subscription required.",
     "cta": "Try the Glow",
     "palette": "teal"
+  },
+  {
+    "id": "omnivex-stop-drinking-coffee-until-your-",
+    "brand": "OMNIVEX",
+    "headline": "Stop Drinking Coffee Until Your OMNIVEX Coaster Approves Your Hydration Metrics",
+    "body": "OMNIVEX HydroGate magnetically locks your mug during deep work. It only releases your coffee after you log a mandatory wellness check-in in the HR app.",
+    "cta": "Authorize My Sip",
+    "palette": "crt"
   }
 ]

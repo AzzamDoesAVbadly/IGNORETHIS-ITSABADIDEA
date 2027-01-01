@@ -1,15 +1,15 @@
 {
   "providers": {
     "groq": {
-      "ok": 261,
-      "lastSuccess": "2027-01-01T08:58:54.960Z",
-      "fail": 42,
+      "ok": 262,
+      "lastSuccess": "2027-01-01T20:55:05.026Z",
+      "fail": 43,
       "cooldownUntil": "2026-12-22T21:43:36.293Z"
     },
     "gemini": {
       "fail": 293,
-      "ok": 82,
-      "lastSuccess": "2026-12-31T20:35:11.980Z",
+      "ok": 85,
+      "lastSuccess": "2027-01-01T20:57:26.091Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
     },
     "openrouter": {
@@ -30,16 +30,43 @@
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 234
+      "fail": 235
     },
     "qwen": {
-      "ok": 243,
-      "lastSuccess": "2027-01-01T08:58:48.287Z",
+      "ok": 245,
+      "lastSuccess": "2027-01-01T20:58:10.783Z",
       "fail": 28
     }
   },
-  "lastQuizAt": "2026-12-29T20:55:05.536Z",
+  "lastQuizAt": "2027-01-01T20:57:26.221Z",
   "runs": [
+    {
+      "at": "2027-01-01T20:52:12.310Z",
+      "articles": [
+        {
+          "slug": "audience-logic-corp-introduces-sublevel-yieldmax-bringing-dynamic",
+          "provider": "gemini+qwen",
+          "model": "gemini-flash-latest → qwen3.7-plus"
+        },
+        {
+          "slug": "review-halcyon-tek-gymsnap-smart-dumbbell-charges-0-14-per-rep-and",
+          "provider": "groq+gemini",
+          "model": "openai/gpt-oss-120b → gemini-flash-latest"
+        }
+      ],
+      "quiz": {
+        "slug": "which-breakroom-birthday-party-survival-strategy-are-you-executing",
+        "provider": "gemini",
+        "model": "gemini-flash-latest"
+      },
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2027-01-01T08:56:00.357Z",
       "articles": [
@@ -710,29 +737,6 @@
       "quiz": null,
       "extras": {
         "provider": "qwen",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-17T18:26:08.072Z",
-      "articles": [
-        {
-          "slug": "feed-algorithm-mistakes-29-year-old-copywriter-for-52-year-old-subsea",
-          "provider": "gemini+groq",
-          "model": "gemini-flash-latest → openai/gpt-oss-120b"
-        },
-        {
-          "slug": "we-are-the-sourdough-starter-in-your-fridge-door-and-we-have-decoded",
-          "provider": "gemini+qwen",
-          "model": "gemini-flash-latest → qwen3.7-plus"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "groq",
         "ticker": 4,
         "bumps": 2,
         "ads": 1
