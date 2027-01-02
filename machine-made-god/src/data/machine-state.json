@@ -1,13 +1,14 @@
 {
   "providers": {
     "groq": {
-      "ok": 262,
-      "lastSuccess": "2027-01-01T20:55:05.026Z",
-      "fail": 43,
-      "cooldownUntil": "2026-12-22T21:43:36.293Z"
+      "ok": 263,
+      "lastSuccess": "2027-01-02T08:34:03.341Z",
+      "fail": 45,
+      "cooldownUntil": "2027-01-03T08:34:03.456Z",
+      "lastError": "out of credits"
     },
     "gemini": {
-      "fail": 293,
+      "fail": 296,
       "ok": 85,
       "lastSuccess": "2027-01-01T20:57:26.091Z",
       "cooldownUntil": "2026-10-19T02:13:14.889Z"
@@ -15,31 +16,54 @@
     "openrouter": {
       "ok": 5,
       "lastSuccess": "2026-12-25T08:09:24.732Z",
-      "fail": 116,
+      "fail": 117,
       "model": "google/gemma-4-31b-it:free",
-      "cooldownUntil": "2026-12-31T02:17:21.177Z",
+      "cooldownUntil": "2027-01-02T14:35:10.085Z",
       "lastError": "rate limited"
     },
     "cerebras": {
       "ok": 75,
       "lastSuccess": "2026-11-17T21:53:33.975Z",
-      "fail": 41,
-      "cooldownUntil": "2027-01-01T20:32:30.773Z",
+      "fail": 42,
+      "cooldownUntil": "2027-01-03T08:32:45.004Z",
       "lastError": "out of credits"
     },
     "ollama-cloud": {
       "ok": 78,
       "lastSuccess": "2026-11-09T22:59:20.925Z",
-      "fail": 235
+      "fail": 238
     },
     "qwen": {
-      "ok": 245,
-      "lastSuccess": "2027-01-01T20:58:10.783Z",
+      "ok": 248,
+      "lastSuccess": "2027-01-02T08:36:07.295Z",
       "fail": 28
     }
   },
   "lastQuizAt": "2027-01-01T20:57:26.221Z",
   "runs": [
+    {
+      "at": "2027-01-02T08:32:43.312Z",
+      "articles": [
+        {
+          "slug": "city-mandates-48-hour-permit-for-any-sidewalk-pause-even-to-watch-a",
+          "provider": "qwen+groq",
+          "model": "qwen3.7-plus → openai/gpt-oss-120b"
+        },
+        {
+          "slug": "i-am-the-mysterious-synth-drone-that-opens-every-true-crime-podcast",
+          "provider": "qwen",
+          "model": "qwen3.7-plus"
+        }
+      ],
+      "quiz": null,
+      "extras": {
+        "provider": "qwen",
+        "ticker": 4,
+        "bumps": 2,
+        "ads": 1
+      },
+      "failures": []
+    },
     {
       "at": "2027-01-01T20:52:12.310Z",
       "articles": [
@@ -714,29 +738,6 @@
       "quiz": null,
       "extras": {
         "provider": "groq",
-        "ticker": 4,
-        "bumps": 2,
-        "ads": 1
-      },
-      "failures": []
-    },
-    {
-      "at": "2026-12-18T07:16:09.985Z",
-      "articles": [
-        {
-          "slug": "nexora-to-cool-quantum-servers-by-submerging-sub-basement-in-40-000",
-          "provider": "groq+qwen",
-          "model": "openai/gpt-oss-120b → qwen3.7-plus"
-        },
-        {
-          "slug": "the-tentative-rsvp-button-is-the-only-one-who-actually-knows-how-much",
-          "provider": "qwen+groq",
-          "model": "qwen3.7-plus → openai/gpt-oss-120b"
-        }
-      ],
-      "quiz": null,
-      "extras": {
-        "provider": "qwen",
         "ticker": 4,
         "bumps": 2,
         "ads": 1

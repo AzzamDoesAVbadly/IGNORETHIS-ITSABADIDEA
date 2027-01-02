@@ -1,13 +1,5 @@
 [
   {
-    "id": "meridian-dynamics-this-smart-humidifier-",
-    "brand": "MERIDIAN DYNAMICS",
-    "headline": "This Smart Humidifier Only Mists When You're About To Cry In The Shower—We Tested It",
-    "body": "Featuring tear-salinity sensors, the Hygro-Core detects emotional dampness and deploys a calming mist to preserve your bathroom drywall and personal dignity.",
-    "cta": "Shield My Drywall",
-    "palette": "teal"
-  },
-  {
     "id": "meridian-sound-labs-this-white-noise-mac",
     "brand": "MERIDIAN SOUND LABS",
     "headline": "This White Noise Machine Emits The Faint Clacking Of People Working Harder Than You",
@@ -318,5 +310,13 @@
     "body": "OMNIVEX HydroGate magnetically locks your mug during deep work. It only releases your coffee after you log a mandatory wellness check-in in the HR app.",
     "cta": "Authorize My Sip",
     "palette": "crt"
+  },
+  {
+    "id": "aura-dyne-this-posture-corrector-mildly-",
+    "brand": "AURA-DYNE",
+    "headline": "This Posture Corrector Mildly Shocks You If You Slouch For More Than Four Seconds",
+    "body": "The AURA-DYNE SpineAlign band uses micro-currents to remind you to sit up. It feels like a tiny, disappointed ghost is resting on your shoulders all day.",
+    "cta": "Align My Spine Now",
+    "palette": "sodium"
   }
 ]
