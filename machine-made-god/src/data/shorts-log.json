@@ -1,5 +1,21 @@
 [
   {
+    "at": "2027-01-02T02:09:14.740Z",
+    "kind": "bump",
+    "ref": "bump:66834ebedb",
+    "title": "the street sweeper passes your window #shorts",
+    "seconds": 14,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
+    "at": "2027-01-02T02:10:35.717Z",
+    "kind": "headline",
+    "ref": "article:review-halcyon-tek-gymsnap-smart-dumbbell-charges-0-14-per-rep-and",
+    "title": "Review: HALCYON-TEK GymSnap+ Smart Dumbbell Charges $0.14 Per Rep and Locks at Peak E… #shorts",
+    "seconds": 27,
+    "error": "YouTube auth failed: Bad Request"
+  },
+  {
     "at": "2027-01-01T21:14:35.084Z",
     "kind": "bump",
     "ref": "bump:bed88e73c7",
